@@ -6,9 +6,9 @@ const layers:HTMLElement[]=[];
 let rootWasInert=false,rootAria:string|null=null,originalOverflow="";
 function updateLayers(){const root=document.getElementById('root');if(root){root.inert=layers.length>0||rootWasInert;if(layers.length)root.setAttribute('aria-hidden','true');else if(rootAria===null)root.removeAttribute('aria-hidden');else root.setAttribute('aria-hidden',rootAria);}layers.forEach((el,i)=>{el.inert=i!==layers.length-1;});}
 
-type Props = { open: boolean; onClose?: () => void; title: string; children: ReactNode; wide?: boolean; dismissible?: boolean };
+type Props = { open: boolean; onClose?: () => void; title: string; children: ReactNode; wide?: boolean; dismissible?: boolean; className?: string };
 
-export default function Modal({ open, onClose, title, children, wide, dismissible = true }: Props) {
+export default function Modal({ open, onClose, title, children, wide, dismissible = true, className = '' }: Props) {
   const dialog = useRef<HTMLDivElement>(null);
   const onCloseRef = useRef(onClose);
   useEffect(() => { onCloseRef.current = onClose; }, [onClose]);
@@ -35,7 +35,7 @@ export default function Modal({ open, onClose, title, children, wide, dismissibl
   if (!open) return null;
   return createPortal(
     <div className="fixed inset-0 z-50 grid place-items-end bg-ink/60 backdrop-blur-sm sm:place-items-center sm:p-4" onMouseDown={(e) => e.target === e.currentTarget && dismissible && onClose?.()}>
-      <div ref={dialog} data-modal-title={title} tabIndex={-1} role="dialog" aria-modal="true" aria-label={title} className={`relative max-h-[92vh] w-full overflow-y-auto rounded-t-3xl bg-cream p-6 shadow-2xl animate-rise sm:rounded-3xl sm:p-8 ${wide ? 'sm:max-w-2xl' : 'sm:max-w-md'}`}>
+      <div ref={dialog} data-modal-title={title} tabIndex={-1} role="dialog" aria-modal="true" aria-label={title} className={`relative max-h-[92vh] w-full overflow-y-auto rounded-t-3xl bg-cream p-6 shadow-2xl animate-rise sm:rounded-3xl sm:p-8 ${wide ? 'sm:max-w-2xl' : 'sm:max-w-md'} ${className}`}>
         {dismissible && (
           <button onClick={onClose} aria-label="Close" className="absolute right-4 top-4 rounded-full p-2 text-ink-soft hover:bg-ink/5">
             <X className="h-5 w-5" />
