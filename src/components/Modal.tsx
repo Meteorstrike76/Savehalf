@@ -16,8 +16,8 @@ export default function Modal({ open, onClose, title, children, wide, dismissibl
     if (!open) return;
     const previous = document.activeElement as HTMLElement | null;
     const layer=dialog.current!.parentElement!;if(!layers.length){originalOverflow=document.body.style.overflow;const root=document.getElementById('root');rootWasInert=root?.inert||false;rootAria=root?.getAttribute('aria-hidden')??null;}layers.push(layer);updateLayers();
-    const focusables = () => Array.from(dialog.current?.querySelectorAll<HTMLElement>('button:not([disabled]),a[href],input:not([disabled]),select:not([disabled]),summary,[tabindex="0"]') ?? []).filter(el=>{let parent=el.parentElement;while(parent&&parent!==dialog.current){if(parent.tagName==='DETAILS'&&!(parent as HTMLDetailsElement).open&&!parent.querySelector('summary')?.contains(el))return false;parent=parent.parentElement;}return true;});
-    const timer = window.setTimeout(() => !layer.inert&&(dialog.current?.querySelector<HTMLElement>('[autofocus],input') ?? focusables()[0] ?? dialog.current)?.focus(), 0);
+    const focusables = () => Array.from(dialog.current?.querySelectorAll<HTMLElement>('button:not([disabled]),a[href],input:not([disabled]),select:not([disabled]),summary,[tabindex="0"]') ?? []).filter(el=>{if(el.matches(':disabled'))return false;let parent=el.parentElement;while(parent&&parent!==dialog.current){if(parent.tagName==='DETAILS'&&!(parent as HTMLDetailsElement).open&&!parent.querySelector('summary')?.contains(el))return false;parent=parent.parentElement;}return true;});
+    const timer = window.setTimeout(() => !layer.inert&&(dialog.current?.querySelector<HTMLElement>('[autofocus]:not(:disabled),input:not(:disabled)') ?? focusables()[0] ?? dialog.current)?.focus(), 0);
     const onKey = (e: KeyboardEvent) => {
       if(layer.inert)return;
       if(e.key === 'Escape' && dismissible) onCloseRef.current?.();
