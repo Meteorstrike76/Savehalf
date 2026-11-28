@@ -1,0 +1,35 @@
+begin;
+do $$
+declare owner_id uuid; r jsonb; accepted boolean; baseline bigint; today date:=(now() at time zone 'Australia/Sydney')::date;
+begin
+ if has_function_privilege('anon','public.admin_activity_live()','EXECUTE') then raise exception 'Anonymous live access';end if;
+ if has_table_privilege('authenticated','admin_private.event_minutes','SELECT') then raise exception 'Direct minute access';end if;
+ perform set_config('request.jwt.claims','{}',true);
+ begin perform public.admin_activity_live();raise exception 'Non-admin accepted';exception when insufficient_privilege then null;end;
+ select a.user_id into strict owner_id from public.site_administrators a join auth.users u on u.id=a.user_id where u.email_confirmed_at is not null limit 1;
+ perform set_config('request.jwt.claims',jsonb_build_object('sub',owner_id,'aal','aal1')::text,true);
+ begin perform public.admin_activity_live();raise exception 'MFA bypass';exception when insufficient_privilege then null;end;
+ perform set_config('request.jwt.claims',jsonb_build_object('sub',owner_id,'aal','aal2')::text,true);
+ r:=public.admin_activity_live();baseline:=(r->>'events_5m')::bigint;
+ if jsonb_array_length(r->'buckets')<>30 then raise exception 'Expected 30 minute buckets';end if;
+ update admin_private.settings set value='true' where key='analytics';
+ insert into admin_private.limits(day,events,last_batch) values(today,0,null) on conflict(day) do update set last_batch=null;
+ accepted:=public.record_site_events('[{"event":"page_view","dimension":"page","entity":"home"},{"event":"catalogue_impression","dimension":"retailer","entity":"IGA"},{"event":"catalogue_open","dimension":"retailer","entity":"IGA"},{"event":"feature","dimension":"feature","entity":"suggest"}]');
+ if not accepted then raise exception 'Validated batch rejected';end if;
+ r:=public.admin_activity_live();
+ if (r->>'events_5m')::bigint<>baseline+4 or r->>'last_received_at' is null then raise exception 'Ingestion not reflected in live aggregates';end if;
+ if not exists(select 1 from jsonb_array_elements(r->'recent')e where e->>'event'='catalogue_open' and e->>'store'='IGA') then raise exception 'Catalogue attribution missing';end if;
+ update admin_private.limits set last_batch=null where day=today;
+ perform public.record_site_events('[null,{"event":"catalogue_open","dimension":null,"entity":"IGA"},{"event":"catalogue_open","dimension":"retailer","entity":"private arbitrary text"},{"event":"product_view","dimension":"product","entity":"------------------------------------"},{"event":"search","dimension":"feature","entity":"private raw search"}]');
+ r:=public.admin_activity_live();if (r->>'events_5m')::bigint<>baseline+4 then raise exception 'Invalid data recorded';end if;
+ if public.record_site_events('{}') or public.record_site_events(null) then raise exception 'Invalid payload accepted';end if;
+ update admin_private.settings set value='false' where key='analytics';
+ if public.record_site_events('[{"event":"page_view","dimension":"page","entity":"home"}]') then raise exception 'Paused ingestion accepted';end if;
+ r:=public.admin_activity_live();if r->>'ingestion_status'<>'paused' then raise exception 'Pause diagnostic incorrect';end if;
+ update admin_private.settings set value='true' where key='analytics';update admin_private.limits set events=5000,last_batch=null where day=today;
+ r:=public.admin_activity_live();if r->>'ingestion_status'<>'daily_limit' then raise exception 'Quota diagnostic incorrect';end if;
+ if public.record_site_events('[{"event":"page_view","dimension":"page","entity":"home"}]') then raise exception 'Daily quota bypass';end if;
+end$$;
+set local role authenticated;
+select jsonb_array_length(public.admin_activity_live()->'buckets')=30 as live_activity_checks_passed;
+rollback;

@@ -5,6 +5,7 @@ import { createRoot } from 'react-dom/client';
 import App from './App.tsx';
 import './index.css';
 import './NativeUi.css';
+import './components/CommunityActivity.css';
 import CloudflareAnalytics from './components/CloudflareAnalytics';
 createRoot(document.getElementById('root')!).render(
   <StrictMode>
