@@ -1,3 +1,4 @@
+import './components/AdminActivity.css';
 import SiteActivity from './components/SiteActivity';
 import { StrictMode } from 'react';
 import { createRoot } from 'react-dom/client';
