@@ -12,7 +12,8 @@ export function uploadedCatalogueCurrent(row:UploadedCatalogueItem,now=Date.now(
  if(row.validTo!==null&&(!validDay(row.validTo)||row.validTo<row.validFrom))return false;
  // Date-only advertisements run through the entire end day in the edition's zone.
  // Unverified/national editions use the site's disclosed Sydney timezone.
- const zone=row.region==='NT'?'Australia/Darwin':row.region==='TAS'?'Australia/Hobart':row.region==='VIC'?'Australia/Melbourne':'Australia/Sydney';
+ const zones:Record<string,string>={NSW:'Australia/Sydney',ACT:'Australia/Sydney',VIC:'Australia/Melbourne',TAS:'Australia/Hobart',QLD:'Australia/Brisbane',SA:'Australia/Adelaide',NT:'Australia/Darwin',WA:'Australia/Perth'};
+ const zone=zones[row.region]||'Australia/Sydney';
  const parts=new Intl.DateTimeFormat('en-AU',{timeZone:zone,year:'numeric',month:'2-digit',day:'2-digit'}).formatToParts(new Date(now));
  const part=(type:string)=>parts.find(p=>p.type===type)!.value;
  const today=`${part('year')}-${part('month')}-${part('day')}`;

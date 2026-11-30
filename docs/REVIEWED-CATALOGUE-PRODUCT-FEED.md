@@ -1,0 +1,15 @@
+# Dated catalogue product feed
+
+The reviewed PDF rows now have a `catalogue` product-feed source, separate from direct collection and seed data. The initial selected recovery contains 32 Coles TAS and 12 Woolworths NT prices from the supplied 27 November PDF. They keep their original 27 November observation timestamps, evidence images, region and price. No previous price or discount percentage is invented. Per-kilogram prices retain that basis in their title/card and a calculated per-100g unit price; an unknown whole-pack weight is never invented. Woolworths retains the explicitly labelled weekly-cycle inferred end; Coles uses its printed end.
+
+Date-only end dates include the entire final local day. The stored end is exclusive midnight at the start of the following day: Coles TAS ends at 2026-12-01T13:00:00Z, Woolworths NT at 2026-12-01T14:30:00Z. All eight Australian edition time zones are handled. Unknown-end or unknown-edition rows are not promoted into this product feed. Future dated rows can be staged but remain outside `current_deals` until their start.
+
+`current_deals` requires active status, a non-future observation and a started publication window. Catalogue-source rows require the reviewed identity, retained evidence URL and a valid explicit end. Their date window replaces the generic 72-hour recheck cutoff; other source types keep their existing freshness and Wednesday-boundary checks. ALDI keeps its evidenced-positive-reduction rule and is entirely excluded from this PDF importer.
+
+The browser checks catalogue windows every 30 seconds and on visibility changes. Expired detail panels close, and a changed public identity set invalidates cached feed/facet totals. An anonymous read-only identity view suppresses duplicate static advertisements; if feed reads fail, independently dated static cards remain available. Crops reuse the existing reviewed source coordinates and images.
+
+Run `python3 tools/catalogues/reviewed_products.py --sql /tmp/reviewed-products.sql` to inspect a prepared import. `--publish` uses the existing Supabase repository secrets, upserts by stable retailer/source identity and never renews the source observation time. GitHub's **Publish reviewed catalogue products** workflow runs after reviewed catalogue data changes on main and supports manual dispatch. Its first run must be checked for secret availability and a successful import; a job start alone is not evidence of publication.
+
+Expiry requires no scheduled writer: the database view enforces it on every read. Expired records remain retained for audit. New catalogue prices still require a new reviewed source dataset; this recovery does not claim to repair blocked direct retailer scrapers or automatically trust OCR.
+
+Validation includes 103 Python tests, PostgreSQL-compatible integration tests for dates/freshness/ALDI/public access, typed frontend checks, crop and duplicate-render checks, and a midnight test that removes the listing, closes an open detail and refreshes totals without a new upload.
