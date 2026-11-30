@@ -34,8 +34,8 @@ export function useCategoryCounts(filters:DealFilters,enabled:boolean){
     expiry=setTimeout(()=>{setSnapshot(null);refresh();},next.expiresAt-Date.now());
    }).catch(()=>{if(active&&id===request)setSnapshot(null);});
   };
-  const debounce=setTimeout(refresh,params.p_query?250:0);window.addEventListener('focus',refresh);document.addEventListener('visibilitychange',refresh);
-  return()=>{active=false;clearTimeout(debounce);clearTimeout(expiry);window.removeEventListener('focus',refresh);document.removeEventListener('visibilitychange',refresh);};
+  const debounce=setTimeout(refresh,params.p_query?250:0);window.addEventListener('focus',refresh);document.addEventListener('visibilitychange',refresh);window.addEventListener('savehalf-catalogue-window',refresh);
+  return()=>{active=false;clearTimeout(debounce);clearTimeout(expiry);window.removeEventListener('focus',refresh);document.removeEventListener('visibilitychange',refresh);window.removeEventListener('savehalf-catalogue-window',refresh);};
  },[enabled,key,hasStores]);
  // Never show a prior filter's totals during debounce, loading or an error.
  if(!enabled||!isConfigured)return null;

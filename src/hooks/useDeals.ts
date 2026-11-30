@@ -29,6 +29,8 @@ export function useDeals(filters: DealFilters, enabled=true) {
   const abortRef=useRef<AbortController|null>(null);
   const moreLock=useRef(false);
 
+  useEffect(()=>{const refresh=()=>setRetryCount(c=>c+1);window.addEventListener('savehalf-catalogue-window',refresh);return()=>window.removeEventListener('savehalf-catalogue-window',refresh);},[]);
+
   const storesKey = filters.stores.join('|');
 
   const fetchPage = useCallback(

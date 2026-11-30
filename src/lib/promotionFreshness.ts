@@ -11,3 +11,7 @@ export function promotionCurrent(store:string,checkedAt:string|undefined,now=Dat
  const today=localDay(now),boundary=today-((new Date(today).getUTCDay()+4)%7)*86400000;
  return localDay(checked)>=boundary;
 }
+
+export function cataloguePriceCurrent(d:{source?:string;publishedAt:string;promotionEndsAt?:string;lastSeenAt?:string;isActive:boolean},now=Date.now()){
+ return d.source==='catalogue'&&d.isActive&&Number.isFinite(Date.parse(d.publishedAt))&&Date.parse(d.publishedAt)<=now&&Number.isFinite(Date.parse(d.promotionEndsAt||''))&&Date.parse(d.promotionEndsAt!)>now&&Date.parse(d.promotionEndsAt!)>Date.parse(d.publishedAt)&&Number.isFinite(Date.parse(d.lastSeenAt||''))&&Date.parse(d.lastSeenAt!)<=now;
+}
