@@ -60,7 +60,8 @@ export function useDeals(filters: DealFilters, enabled=true) {
         .eq('is_active', true)
         .in('store_category', filters.stores);
 
-      q = q.neq('source_feed', 'seed').gte('last_seen_at', new Date(Date.now() - 72 * 3600000).toISOString());
+      // current_deals owns source-specific expiry; a generic age filter would hide dated catalogues early.
+      q = q.neq('source_feed', 'seed');
       if (filters.saleOnly) q = q.gt('discount_pct', 0);
       if (filters.minDiscount) q = q.gte('discount_pct', filters.minDiscount);
       if (filters.maxPrice !== undefined) q = q.lte('discount_price', filters.maxPrice);
