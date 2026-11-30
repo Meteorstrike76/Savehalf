@@ -29,4 +29,4 @@ class ReviewedProductsTests(unittest.TestCase):
 
  def test_weighted_prices_keep_the_per_kg_basis(self):
   row={**self.row,'name':'Whole chicken','unit':'kg','price':4.5};result=prepare({'rows':[row]},self.root,self.now)[0]
-  self.assertEqual(result['title'],'Whole chicken (per kg)');self.assertEqual(result['unit_basis'],'100g');self.assertEqual(result['unit_price'],0.45)
+  self.assertEqual(result['title'],'Whole chicken (per kg)');self.assertNotIn('unit_basis',result);self.assertNotIn('unit_price',result);self.assertNotIn('unit_basis',sql([result]))

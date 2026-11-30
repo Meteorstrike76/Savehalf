@@ -4,7 +4,6 @@ import json
 import re
 from datetime import datetime, timezone
 from pathlib import Path
-from decimal import Decimal
 from feed import window, ZONES
 
 STORES={'Coles','Woolworths','Big W','Kmart','Target','Best & Less'}
@@ -32,13 +31,13 @@ def prepare(batch,root,now=None):
         if p['id'] in seen:raise ValueError('Duplicate reviewed identity')
         seen.add(p['id'])
         notice=p['notice']+' PDF page '+str(p['page'])+'. '+('Expected end from weekly cycle; not printed on this page. ' if p.get('endDateBasis')=='weekly-cycle' else 'Printed catalogue end date. ')
-        rows.append(dict(title=p['name']+(' (per kg)' if p.get('unit')=='kg' else ''),unit_basis='100g' if p.get('unit')=='kg' else None,unit_price=float(Decimal(str(p['price']))/10) if p.get('unit')=='kg' else None,store_category=p['store'],category=department(p['name']),discount_price=p['price'],original_price=None,source_feed='catalogue',external_id='reviewed-catalogue:'+p['id'],published_at=start,promotion_ends_at=end,last_seen_at=p['checkedAt'],observed_region=p['region'],source_url=HOST+evidence,deal_url=HOST+evidence,image_url=HOST+evidence,offer_conditions=notice,is_active=True))
+        rows.append(dict(title=p['name']+(' (per kg)' if p.get('unit')=='kg' else ''),store_category=p['store'],category=department(p['name']),discount_price=p['price'],original_price=None,source_feed='catalogue',external_id='reviewed-catalogue:'+p['id'],published_at=start,promotion_ends_at=end,last_seen_at=p['checkedAt'],observed_region=p['region'],source_url=HOST+evidence,deal_url=HOST+evidence,image_url=HOST+evidence,offer_conditions=notice,is_active=True))
     return rows
 
 def sql(rows):
     encoded=json.dumps(rows,ensure_ascii=False).replace("'","''")
-    columns='title,store_category,category,discount_price,original_price,source_feed,external_id,published_at,promotion_ends_at,last_seen_at,observed_region,source_url,deal_url,image_url,offer_conditions,is_active,unit_basis,unit_price'
-    types='title text,store_category text,category text,discount_price numeric,original_price numeric,source_feed text,external_id text,published_at timestamptz,promotion_ends_at timestamptz,last_seen_at timestamptz,observed_region text,source_url text,deal_url text,image_url text,offer_conditions text,is_active boolean,unit_basis text,unit_price numeric'
+    columns='title,store_category,category,discount_price,original_price,source_feed,external_id,published_at,promotion_ends_at,last_seen_at,observed_region,source_url,deal_url,image_url,offer_conditions,is_active'
+    types='title text,store_category text,category text,discount_price numeric,original_price numeric,source_feed text,external_id text,published_at timestamptz,promotion_ends_at timestamptz,last_seen_at timestamptz,observed_region text,source_url text,deal_url text,image_url text,offer_conditions text,is_active boolean'
     updates=','.join(k+'=excluded.'+k for k in columns.split(',') if k not in ['store_category','external_id'])
     return "insert into public.deals ("+columns+") select "+columns+" from jsonb_to_recordset('"+encoded+"'::jsonb) as r("+types+") on conflict(store_category,external_id) do update set "+updates+";\n"
 
