@@ -1,0 +1,13 @@
+# Bounded conversational shopping assistant
+
+The assistant now has a session-only conversation layer around the existing Groq tool selector. This does not turn on a provider, change a model, increase quota or add unconstrained model-written claims. Existing consent, server authentication, selected-retailer validation, rate/circuit limits and source checks remain authoritative.
+
+The panel keeps at most eight prior question/answer summaries plus the active turn, only in component memory. Previous answers are labelled as historical, not refreshed price quotes. Closing the panel or New conversation clears context. The ordinary user can see the standalone resolved search before it is sent. The transcript is never added to provider requests, browser storage or application logs by this feature.
+
+A product query can be followed by a maximum price, selected retailer or half-price request. Follow-ups resolve through the existing typed routing plan and retain the product and remaining constraints. Missing context, an ambiguous cheaper request, unsupported tools or unselected retailers cause clarification rather than an invented item/budget. Ordinal history requires an actual product UUID from the latest result and a selected retailer. Common polite shopping introductions are reduced to concise questions. The existing server validates all requests again; client-side context is not an authorization boundary.
+
+Greetings, help and researched food/birthday/student/transport guides are answered locally. Guide content uses the same source links, research timestamps, stale-price guard and dated promotion expiry as Cheap Eats. These are research guides, not current catalogue-product evidence, and do not create source products or fabricated savings. Arbitrary open-domain conversation and unlimited multi-step agents are not introduced.
+
+Groq's official chat/text and local-tool-calling documentation describe chronological message context and tool execution. This increment deliberately resolves short shopping follow-ups locally, preserving the existing bounded provider call and its free-tier budget. A later grounded response-synthesis phase would need its own evaluation and quota verification; it is not claimed as shipped here.
+
+Validation: pure context-chain, missing/unsupported-context, ordinal-source, guide-source, injection-routing and expiry tests; production-bundle UI test for greetings with zero calls, resolved follow-up body, no transmitted transcript, source-guide rendering, reset and unchanged opt-out behaviour. Standard build/type/lint, integration/eval and UI release checks apply.
