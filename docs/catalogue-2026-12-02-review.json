@@ -1,0 +1,638 @@
+{
+  "sourceSha256": "ac1d267fd10686211a94d9c6e9f3bdc9b58ebc4414789b71de832ebd2ab273ca",
+  "publishedRows": 245,
+  "stores": {
+    "Coles": 39,
+    "FoodWorks": 96,
+    "Kmart": 32,
+    "Supercheap Auto": 27,
+    "Target": 15,
+    "The Good Guys": 36
+  },
+  "reviewedPages": [
+    58,
+    59,
+    60,
+    61,
+    62,
+    63,
+    64,
+    82,
+    83,
+    85,
+    86,
+    87,
+    88,
+    176,
+    177,
+    178,
+    181,
+    182,
+    205,
+    206,
+    207,
+    208,
+    209,
+    210,
+    211,
+    233,
+    234,
+    235,
+    236,
+    237,
+    238,
+    239,
+    263,
+    264,
+    265,
+    266,
+    267,
+    268,
+    269,
+    380,
+    381,
+    382,
+    383,
+    385,
+    386
+  ],
+  "held": [
+    {
+      "catalogue": 5,
+      "index": 1,
+      "name": "Yakima Roof Racks & Accessories",
+      "reason": "missing fixed price"
+    },
+    {
+      "catalogue": 5,
+      "index": 4,
+      "name": "Rip Curl & Skechers Ranges",
+      "reason": "missing fixed price"
+    },
+    {
+      "catalogue": 5,
+      "index": 6,
+      "name": "Penrite Everyday Full Synthetic 5W-30 & 10W-40 6L Engine Oils",
+      "reason": "missing fixed price"
+    },
+    {
+      "catalogue": 5,
+      "index": 7,
+      "name": "Penrite Anti-Freeze Anti-Boil Concentrate 5L Coolants",
+      "reason": "missing fixed price"
+    },
+    {
+      "catalogue": 5,
+      "index": 8,
+      "name": "Century Hi Performance Automotive & 4WD Batteries",
+      "reason": "missing fixed price"
+    },
+    {
+      "catalogue": 5,
+      "index": 11,
+      "name": "ToolPRO 2.75HP Silenced Air Compressor",
+      "reason": "missing fixed price"
+    },
+    {
+      "catalogue": 5,
+      "index": 13,
+      "name": "Penrite Enviro+ 5W-30 or 5W-40 5L Engine Oils",
+      "reason": "missing fixed price"
+    },
+    {
+      "catalogue": 5,
+      "index": 14,
+      "name": "Turtle Wax Ceramic Hybrid Series Detailing Range",
+      "reason": "missing fixed price"
+    },
+    {
+      "catalogue": 5,
+      "index": 16,
+      "name": "Castrol Edge Extended Performance 5L Engine Oils",
+      "reason": "missing fixed price"
+    },
+    {
+      "catalogue": 5,
+      "index": 17,
+      "name": "Renogy Selected Power Stations",
+      "reason": "missing fixed price"
+    },
+    {
+      "catalogue": 5,
+      "index": 18,
+      "name": "Chemical Guys Selected Interior Cleaners",
+      "reason": "missing fixed price"
+    },
+    {
+      "catalogue": 5,
+      "index": 22,
+      "name": "Penrite HPR Diesel 5 5W-40 10L Engine Oil",
+      "reason": "missing fixed price"
+    },
+    {
+      "catalogue": 5,
+      "index": 30,
+      "name": "Penrite Convoy Diesel 15W-40 10L Engine Oils",
+      "reason": "missing fixed price"
+    },
+    {
+      "catalogue": 5,
+      "index": 31,
+      "name": "Penrite Power Steering HPSOL, PAS & LDAS Fluids",
+      "reason": "missing fixed price"
+    },
+    {
+      "catalogue": 5,
+      "index": 32,
+      "name": "Penrite Selected 375mL Additive Fluids",
+      "reason": "missing fixed price"
+    },
+    {
+      "catalogue": 5,
+      "index": 34,
+      "name": "Penrite 10 Tenths Racing 10 10W-40 or Racing 15 15W-50 5L Engine Oils",
+      "reason": "missing fixed price"
+    },
+    {
+      "catalogue": 5,
+      "index": 35,
+      "name": "Castrol GTX 5L Engine Oils",
+      "reason": "missing fixed price"
+    },
+    {
+      "catalogue": 5,
+      "index": 38,
+      "name": "Gulf Western Syn-X 5L Engine Oils",
+      "reason": "missing fixed price"
+    },
+    {
+      "catalogue": 5,
+      "index": 39,
+      "name": "Castrol Motorcycle, Gear & Auto Transmission Fluids",
+      "reason": "missing fixed price"
+    },
+    {
+      "catalogue": 5,
+      "index": 40,
+      "name": "Gulf Western Syn-Star C2 0W-30 5L Engine Oil",
+      "reason": "missing fixed price"
+    },
+    {
+      "catalogue": 5,
+      "index": 41,
+      "name": "Gulf Western Hi-Tech Premium 5L or XP 4L 20W-50 Engine Oils",
+      "reason": "fixed price absent or too small to verify reliably"
+    },
+    {
+      "catalogue": 5,
+      "index": 43,
+      "name": "Gulf Western Selected Bulk 20L Engine Oils",
+      "reason": "missing fixed price"
+    },
+    {
+      "catalogue": 5,
+      "index": 44,
+      "name": "Rislone Selected Problem Solutions Fluids",
+      "reason": "missing fixed price"
+    },
+    {
+      "catalogue": 5,
+      "index": 46,
+      "name": "Gulf Western Gear & Auto Transmission 20L Fluids",
+      "reason": "missing fixed price"
+    },
+    {
+      "catalogue": 5,
+      "index": 47,
+      "name": "Gulf Western Hydraulic, Chain Bar & Premix Coolant 20L Fluids",
+      "reason": "missing fixed price"
+    },
+    {
+      "catalogue": 5,
+      "index": 48,
+      "name": "Bendix Ultra Premium Brake Rotors",
+      "reason": "missing fixed price"
+    },
+    {
+      "catalogue": 5,
+      "index": 49,
+      "name": "CRC Brakleen Quick Dry 350g",
+      "reason": "missing fixed price"
+    },
+    {
+      "catalogue": 5,
+      "index": 51,
+      "name": "Penrite Selected Brake Fluids",
+      "reason": "missing fixed price"
+    },
+    {
+      "catalogue": 5,
+      "index": 52,
+      "name": "K&N Advantage+ Engine Air Filters",
+      "reason": "missing fixed price"
+    },
+    {
+      "catalogue": 5,
+      "index": 53,
+      "name": "K&N Cold Air Intake Kits",
+      "reason": "missing fixed price"
+    },
+    {
+      "catalogue": 5,
+      "index": 54,
+      "name": "Ryco Service Kits",
+      "reason": "missing fixed price"
+    },
+    {
+      "catalogue": 5,
+      "index": 55,
+      "name": "Ryco Cabin Filters",
+      "reason": "missing fixed price"
+    },
+    {
+      "catalogue": 5,
+      "index": 56,
+      "name": "SCA Khaki Seat Cover",
+      "reason": "fixed price absent or too small to verify reliably"
+    },
+    {
+      "catalogue": 5,
+      "index": 57,
+      "name": "SCA Khaki Steering Wheel Cover",
+      "reason": "fixed price absent or too small to verify reliably"
+    },
+    {
+      "catalogue": 5,
+      "index": 58,
+      "name": "SCA Khaki Floor Mats",
+      "reason": "fixed price absent or too small to verify reliably"
+    },
+    {
+      "catalogue": 5,
+      "index": 60,
+      "name": "SCA Flower, Butterfly, Tiger & Dragon Interior Range",
+      "reason": "missing fixed price"
+    },
+    {
+      "catalogue": 5,
+      "index": 61,
+      "name": "Car Crew Selected Organisers & Cushions",
+      "reason": "missing fixed price"
+    },
+    {
+      "catalogue": 5,
+      "index": 63,
+      "name": "Skechers Luxury Cushions",
+      "reason": "missing fixed price"
+    },
+    {
+      "catalogue": 5,
+      "index": 65,
+      "name": "SCA Leather Look Seat Covers & Steering Wheel Covers",
+      "reason": "missing fixed price"
+    },
+    {
+      "catalogue": 5,
+      "index": 66,
+      "name": "Skechers Pet Hammock",
+      "reason": "fixed price absent or too small to verify reliably"
+    },
+    {
+      "catalogue": 5,
+      "index": 67,
+      "name": "Skechers Pet Barrier",
+      "reason": "fixed price absent or too small to verify reliably"
+    },
+    {
+      "catalogue": 5,
+      "index": 68,
+      "name": "Skechers Pet Seat Box",
+      "reason": "fixed price absent or too small to verify reliably"
+    },
+    {
+      "catalogue": 5,
+      "index": 69,
+      "name": "Skechers Pet Leash",
+      "reason": "fixed price absent or too small to verify reliably"
+    },
+    {
+      "catalogue": 5,
+      "index": 70,
+      "name": "SCA Sports Interior Range",
+      "reason": "missing fixed price"
+    },
+    {
+      "catalogue": 6,
+      "index": 3,
+      "name": "Nespresso Pixie Capsule Coffee Machine & Aeroccino 3 - Silver",
+      "reason": "printed item promotion already ended"
+    },
+    {
+      "catalogue": 6,
+      "index": 4,
+      "name": "DeLonghi Magnifica Fully Automatic Coffee Machine - Black",
+      "reason": "printed item promotion already ended"
+    },
+    {
+      "catalogue": 6,
+      "index": 8,
+      "name": "VS Sassoon 3Q Brilliance Hair Dryer",
+      "reason": "printed item promotion already ended"
+    },
+    {
+      "catalogue": 6,
+      "index": 9,
+      "name": "Ring Battery Video Doorbell 2K (Speckled Grey or Matte Mocha)",
+      "reason": "printed item promotion already ended"
+    },
+    {
+      "catalogue": 6,
+      "index": 15,
+      "name": "VS Sassoon 5Q Brilliance High Performance Hair Dryer",
+      "reason": "printed item promotion already ended"
+    },
+    {
+      "catalogue": 6,
+      "index": 16,
+      "name": "VS Sassoon DigitalAIRE Wet-to-Dry Styling Wand",
+      "reason": "printed item promotion already ended"
+    },
+    {
+      "catalogue": 6,
+      "index": 20,
+      "name": "Smeg Soda Maker (Matte Black or Matte White)",
+      "reason": "printed item promotion already ended"
+    },
+    {
+      "catalogue": 6,
+      "index": 25,
+      "name": "Philips Reverse Osmosis Pure Mineral Water Station Precision Boiling - Black",
+      "reason": "printed item promotion already ended"
+    },
+    {
+      "catalogue": 6,
+      "index": 26,
+      "name": "Philips Reverse Osmosis Pure Mineral Water Station Chilled to Boiling - Grey",
+      "reason": "printed item promotion already ended"
+    },
+    {
+      "catalogue": 6,
+      "index": 27,
+      "name": "Philips Reverse Osmosis Pure Hot Water Station Shaved Ice to Boiling",
+      "reason": "printed item promotion already ended"
+    },
+    {
+      "catalogue": 6,
+      "index": 44,
+      "name": "NutriBullet Turbo Ultimate Pack - Black",
+      "reason": "printed item promotion already ended"
+    },
+    {
+      "catalogue": 6,
+      "index": 45,
+      "name": "NutriBullet Power Core Blender Combo",
+      "reason": "printed item promotion already ended"
+    },
+    {
+      "catalogue": 6,
+      "index": 46,
+      "name": "NutriBullet Select 1200W Mixer",
+      "reason": "printed item promotion already ended"
+    },
+    {
+      "catalogue": 6,
+      "index": 47,
+      "name": "NutriBullet Smart Touch Triple Prep System",
+      "reason": "printed item promotion already ended"
+    },
+    {
+      "catalogue": 6,
+      "index": 50,
+      "name": "ASKO Kitchen Appliances (Dishwashers, Ovens, Cooktops, Rangehoods, Warming Drawers)",
+      "reason": "future range promotion without fixed price"
+    },
+    {
+      "catalogue": 6,
+      "index": 51,
+      "name": "SMEG Selected Kitchen Appliances",
+      "reason": "future range promotion without fixed price"
+    }
+  ],
+  "corrections": [
+    {
+      "catalogue": 0,
+      "index": 12,
+      "original": {
+        "name": "Nestle Milo Cereal 330-350g",
+        "price": 4.5,
+        "unit": "ea",
+        "save_from": 1.1
+      },
+      "corrected": {
+        "name": "Nestle Milo Cereal 330-350g",
+        "price": 6,
+        "unit": "ea",
+        "save_from": 1.1
+      }
+    },
+    {
+      "catalogue": 1,
+      "index": 20,
+      "original": {
+        "name": "Streets Paddle Pop Ice Cream 8pk",
+        "price": 4.95,
+        "unit": "ea",
+        "unit_price": "$0.92/100mL",
+        "promo": "1/2 Price",
+        "save_from": 4.95
+      },
+      "corrected": {
+        "name": "Streets Paddle Pop Ice Cream 8pk",
+        "price": 5,
+        "unit": "ea",
+        "unit_price": "$0.92/100mL",
+        "promo": "1/2 Price",
+        "save_from": 4.95
+      }
+    },
+    {
+      "catalogue": 3,
+      "index": 10,
+      "original": {
+        "name": "Christmas Decorations ($3 range)",
+        "price": 3.0,
+        "unit": "ea"
+      },
+      "corrected": {
+        "name": "Christmas Plush Hanging Decorations",
+        "price": 3.0,
+        "unit": "ea"
+      }
+    },
+    {
+      "catalogue": 3,
+      "index": 11,
+      "original": {
+        "name": "Santa Stop Here Sign / Decorations ($3.50 range)",
+        "price": 3.5,
+        "unit": "ea"
+      },
+      "corrected": {
+        "name": "Christmas Mugs",
+        "price": 3.5,
+        "unit": "ea"
+      }
+    },
+    {
+      "catalogue": 3,
+      "index": 28,
+      "original": {
+        "name": "Kingston Prelit Christmas Tree 1.82m (6ft, 602 tips, 150 LED)",
+        "price": 59.0,
+        "unit": "ea"
+      },
+      "corrected": {
+        "name": "Kingston Prelit Christmas Tree 1.82m (6ft, 668 tips, 150 LED)",
+        "price": 59.0,
+        "unit": "ea"
+      }
+    },
+    {
+      "catalogue": 3,
+      "index": 29,
+      "original": {
+        "name": "Pine Prelit Christmas Tree 1.82m (6ft, 668 tips, 150 LED)",
+        "price": 69.0,
+        "unit": "ea"
+      },
+      "corrected": {
+        "name": "Pine Prelit Christmas Tree 1.82m (6ft, 602 tips, 150 LED)",
+        "price": 69.0,
+        "unit": "ea"
+      }
+    },
+    {
+      "catalogue": 5,
+      "index": 9,
+      "original": {
+        "name": "CTEK 12V 5A 8-Stage MXS 5.0 Battery Charger",
+        "price": 154.9,
+        "unit": "ea",
+        "promo": "15% Off"
+      },
+      "corrected": {
+        "name": "CTEK 12V 5A 8-Stage MXS 5.0 Battery Charger",
+        "price": 154.99,
+        "unit": "ea",
+        "promo": "15% Off"
+      }
+    },
+    {
+      "catalogue": 5,
+      "index": 21,
+      "original": {
+        "name": "Penrite HPR Diesel 10 10W-40 or 15 15W-50 10L Engine Oils",
+        "price": 112.39,
+        "unit": "ea",
+        "promo": "35% Off"
+      },
+      "corrected": {
+        "name": "Penrite HPR Diesel 5 5W-40 10L Engine Oil",
+        "price": 112.39,
+        "unit": "ea",
+        "promo": "35% Off"
+      }
+    },
+    {
+      "catalogue": 5,
+      "index": 24,
+      "original": {
+        "name": "Penrite Engine Flush or Diesel Injector Cleaner 375mL",
+        "price": 16.19,
+        "unit": "ea",
+        "promo": "35% Off"
+      },
+      "corrected": {
+        "name": "Penrite Diesel Injector Cleaner 375mL",
+        "price": 16.19,
+        "unit": "ea",
+        "promo": "35% Off"
+      }
+    },
+    {
+      "catalogue": 6,
+      "index": 5,
+      "original": {
+        "sku": "AFP4580DC",
+        "name": "Sunbeam 10L Alinea Wide Ceramic Air Fryer - Black",
+        "price": 198,
+        "ends": "2026-12-02"
+      },
+      "corrected": {
+        "sku": "AFP4580DC",
+        "name": "Sunbeam 10L Alinea Wide Ceramic Air Fryer - Black",
+        "price": 199,
+        "ends": "2026-12-16"
+      }
+    },
+    {
+      "catalogue": 6,
+      "index": 14,
+      "original": {
+        "sku": "ES-RM3FXK541",
+        "name": "Panasonic Series 500 3-Blade Wet/Dry Shaver",
+        "price": 199
+      },
+      "corrected": {
+        "sku": "ES-RM3FXK541",
+        "name": "Panasonic Series 500 3-Blade Wet/Dry Shaver",
+        "price": 179
+      }
+    },
+    {
+      "catalogue": 6,
+      "index": 39,
+      "original": {
+        "sku": "BBL620SST4IAN1",
+        "name": "Breville The Fresh and Furious Blender - Sea Salt",
+        "price": 329
+      },
+      "corrected": {
+        "sku": "BBL620SST4IAN1",
+        "name": "Breville The Fresh and Furious Blender - Sea Salt",
+        "price": 198,
+        "ends": "2027-01-04"
+      }
+    },
+    {
+      "catalogue": 6,
+      "index": 41,
+      "original": {
+        "sku": "TB401",
+        "name": "Ninja Detect Power Blending Kitchen System",
+        "price": 249
+      },
+      "corrected": {
+        "sku": "TB401",
+        "name": "Ninja Detect Power Blending Kitchen System",
+        "price": 329
+      }
+    },
+    {
+      "catalogue": 6,
+      "index": 42,
+      "original": {
+        "sku": "BJE220BSS4IAN1",
+        "name": "Breville The Juice Fountain Fresh Compact",
+        "price": 198,
+        "ends": "2027-01-04"
+      },
+      "corrected": {
+        "sku": "BJE220BSS4IAN1",
+        "name": "Breville The Juice Fountain Fresh Compact",
+        "price": 249,
+        "ends": "2026-12-16"
+      }
+    }
+  ]
+}
