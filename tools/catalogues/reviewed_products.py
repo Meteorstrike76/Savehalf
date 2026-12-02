@@ -20,7 +20,7 @@ def prepare(batch,root,now=None):
     now=now or datetime.now(timezone.utc)
     rows=[];seen=set()
     for p in batch['rows']:
-        if p['store'] not in STORES or not p.get('validTo'):continue
+        if p['store'] not in STORES or not p.get('validTo') or p.get('region') not in ZONES:continue
         start,end=window({'valid_from_date':p['validFrom'],'valid_through_date':p['validTo']},p.get('region'))
         checked=datetime.fromisoformat(p['checkedAt'].replace('Z','+00:00'))
         if checked>now or datetime.fromisoformat(end)<=now:continue

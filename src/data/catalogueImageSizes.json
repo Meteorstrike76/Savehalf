@@ -1,1 +1,354 @@
-{"page-8.jpg": [1050, 1649], "page-7.jpg": [1050, 1721], "page-6.jpg": [1050, 1721], "page-51.jpg": [1050, 1568], "page-50.jpg": [1050, 1568], "page-5.jpg": [1050, 1721], "page-49.jpg": [1050, 1568], "page-45.jpg": [1050, 1568], "page-4.jpg": [1050, 1721], "page-35.jpg": [1050, 1568], "page-34.jpg": [1050, 1568], "page-3.jpg": [1050, 1721], "page-2.jpg": [1050, 1721], "page-14.jpg": [1050, 1649], "page-13.jpg": [1050, 1649], "page-128.jpg": [1050, 1086], "page-123.jpg": [1050, 1485], "page-122.jpg": [1050, 1482], "page-121.jpg": [1050, 1485], "page-120.jpg": [1050, 1485], "page-12.jpg": [1050, 1649], "page-119.jpg": [1050, 1485], "page-1.jpg": [1050, 1721], "/catalogue-evidence/2026-11-27/page-1.jpg": [1050, 1723], "/catalogue-evidence/2026-11-27/page-2.jpg": [1050, 1723], "/catalogue-evidence/2026-11-27/page-6.jpg": [1050, 1723], "/catalogue-evidence/2026-11-27/page-7.jpg": [1050, 1723], "/catalogue-evidence/2026-11-27/page-15.jpg": [1050, 1651], "/catalogue-evidence/2026-11-27/page-21.jpg": [1050, 1651], "/catalogue-evidence/2026-11-27/page-56.jpg": [1050, 1675], "/catalogue-evidence/2026-11-27/page-108.jpg": [1050, 1570], "/catalogue-evidence/2026-11-27/page-109.jpg": [1050, 1570], "/catalogue-evidence/2026-11-27/page-110.jpg": [1050, 1570], "/catalogue-evidence/2026-11-27/page-111.jpg": [1050, 1570], "/catalogue-evidence/2026-11-27/page-128.jpg": [1050, 1485], "/catalogue-evidence/2026-11-27/page-129.jpg": [1050, 1485], "/catalogue-evidence/2026-11-27/page-134.jpg": [1050, 1485], "/catalogue-evidence/2026-11-27/page-135.jpg": [1050, 1485], "/catalogue-evidence/2026-11-27/page-136.jpg": [1050, 1485], "/catalogue-evidence/2026-11-27/page-137.jpg": [1050, 1485], "/catalogue-evidence/2026-11-27/page-154.jpg": [1050, 1527], "/catalogue-evidence/2026-11-27/page-264.jpg": [1050, 1485], "/catalogue-evidence/2026-11-27/page-265.jpg": [1050, 1485]}
+{
+  "page-8.jpg": [
+    1050,
+    1649
+  ],
+  "page-7.jpg": [
+    1050,
+    1721
+  ],
+  "page-6.jpg": [
+    1050,
+    1721
+  ],
+  "page-51.jpg": [
+    1050,
+    1568
+  ],
+  "page-50.jpg": [
+    1050,
+    1568
+  ],
+  "page-5.jpg": [
+    1050,
+    1721
+  ],
+  "page-49.jpg": [
+    1050,
+    1568
+  ],
+  "page-45.jpg": [
+    1050,
+    1568
+  ],
+  "page-4.jpg": [
+    1050,
+    1721
+  ],
+  "page-35.jpg": [
+    1050,
+    1568
+  ],
+  "page-34.jpg": [
+    1050,
+    1568
+  ],
+  "page-3.jpg": [
+    1050,
+    1721
+  ],
+  "page-2.jpg": [
+    1050,
+    1721
+  ],
+  "page-14.jpg": [
+    1050,
+    1649
+  ],
+  "page-13.jpg": [
+    1050,
+    1649
+  ],
+  "page-128.jpg": [
+    1050,
+    1086
+  ],
+  "page-123.jpg": [
+    1050,
+    1485
+  ],
+  "page-122.jpg": [
+    1050,
+    1482
+  ],
+  "page-121.jpg": [
+    1050,
+    1485
+  ],
+  "page-120.jpg": [
+    1050,
+    1485
+  ],
+  "page-12.jpg": [
+    1050,
+    1649
+  ],
+  "page-119.jpg": [
+    1050,
+    1485
+  ],
+  "page-1.jpg": [
+    1050,
+    1721
+  ],
+  "/catalogue-evidence/2026-11-27/page-1.jpg": [
+    1050,
+    1723
+  ],
+  "/catalogue-evidence/2026-11-27/page-2.jpg": [
+    1050,
+    1723
+  ],
+  "/catalogue-evidence/2026-11-27/page-6.jpg": [
+    1050,
+    1723
+  ],
+  "/catalogue-evidence/2026-11-27/page-7.jpg": [
+    1050,
+    1723
+  ],
+  "/catalogue-evidence/2026-11-27/page-15.jpg": [
+    1050,
+    1651
+  ],
+  "/catalogue-evidence/2026-11-27/page-21.jpg": [
+    1050,
+    1651
+  ],
+  "/catalogue-evidence/2026-11-27/page-56.jpg": [
+    1050,
+    1675
+  ],
+  "/catalogue-evidence/2026-11-27/page-108.jpg": [
+    1050,
+    1570
+  ],
+  "/catalogue-evidence/2026-11-27/page-109.jpg": [
+    1050,
+    1570
+  ],
+  "/catalogue-evidence/2026-11-27/page-110.jpg": [
+    1050,
+    1570
+  ],
+  "/catalogue-evidence/2026-11-27/page-111.jpg": [
+    1050,
+    1570
+  ],
+  "/catalogue-evidence/2026-11-27/page-128.jpg": [
+    1050,
+    1485
+  ],
+  "/catalogue-evidence/2026-11-27/page-129.jpg": [
+    1050,
+    1485
+  ],
+  "/catalogue-evidence/2026-11-27/page-134.jpg": [
+    1050,
+    1485
+  ],
+  "/catalogue-evidence/2026-11-27/page-135.jpg": [
+    1050,
+    1485
+  ],
+  "/catalogue-evidence/2026-11-27/page-136.jpg": [
+    1050,
+    1485
+  ],
+  "/catalogue-evidence/2026-11-27/page-137.jpg": [
+    1050,
+    1485
+  ],
+  "/catalogue-evidence/2026-11-27/page-154.jpg": [
+    1050,
+    1527
+  ],
+  "/catalogue-evidence/2026-11-27/page-264.jpg": [
+    1050,
+    1485
+  ],
+  "/catalogue-evidence/2026-11-27/page-265.jpg": [
+    1050,
+    1485
+  ],
+  "/catalogue-evidence/2026-12-02/page-58.jpg": [
+    1188,
+    1584
+  ],
+  "/catalogue-evidence/2026-12-02/page-59.jpg": [
+    1188,
+    1584
+  ],
+  "/catalogue-evidence/2026-12-02/page-60.jpg": [
+    1188,
+    1584
+  ],
+  "/catalogue-evidence/2026-12-02/page-61.jpg": [
+    1188,
+    1584
+  ],
+  "/catalogue-evidence/2026-12-02/page-62.jpg": [
+    1188,
+    1584
+  ],
+  "/catalogue-evidence/2026-12-02/page-63.jpg": [
+    1188,
+    1584
+  ],
+  "/catalogue-evidence/2026-12-02/page-64.jpg": [
+    1188,
+    1584
+  ],
+  "/catalogue-evidence/2026-12-02/page-82.jpg": [
+    1085,
+    1584
+  ],
+  "/catalogue-evidence/2026-12-02/page-83.jpg": [
+    1085,
+    1584
+  ],
+  "/catalogue-evidence/2026-12-02/page-85.jpg": [
+    1085,
+    1584
+  ],
+  "/catalogue-evidence/2026-12-02/page-86.jpg": [
+    1085,
+    1584
+  ],
+  "/catalogue-evidence/2026-12-02/page-87.jpg": [
+    1085,
+    1584
+  ],
+  "/catalogue-evidence/2026-12-02/page-88.jpg": [
+    1085,
+    1584
+  ],
+  "/catalogue-evidence/2026-12-02/page-176.jpg": [
+    1120,
+    1584
+  ],
+  "/catalogue-evidence/2026-12-02/page-177.jpg": [
+    1120,
+    1584
+  ],
+  "/catalogue-evidence/2026-12-02/page-178.jpg": [
+    1120,
+    1584
+  ],
+  "/catalogue-evidence/2026-12-02/page-181.jpg": [
+    1120,
+    1584
+  ],
+  "/catalogue-evidence/2026-12-02/page-182.jpg": [
+    1120,
+    1584
+  ],
+  "/catalogue-evidence/2026-12-02/page-205.jpg": [
+    1120,
+    1584
+  ],
+  "/catalogue-evidence/2026-12-02/page-206.jpg": [
+    1120,
+    1584
+  ],
+  "/catalogue-evidence/2026-12-02/page-207.jpg": [
+    1120,
+    1584
+  ],
+  "/catalogue-evidence/2026-12-02/page-208.jpg": [
+    1120,
+    1584
+  ],
+  "/catalogue-evidence/2026-12-02/page-209.jpg": [
+    1120,
+    1584
+  ],
+  "/catalogue-evidence/2026-12-02/page-210.jpg": [
+    1120,
+    1584
+  ],
+  "/catalogue-evidence/2026-12-02/page-211.jpg": [
+    1120,
+    1584
+  ],
+  "/catalogue-evidence/2026-12-02/page-233.jpg": [
+    966,
+    1584
+  ],
+  "/catalogue-evidence/2026-12-02/page-234.jpg": [
+    966,
+    1584
+  ],
+  "/catalogue-evidence/2026-12-02/page-235.jpg": [
+    966,
+    1584
+  ],
+  "/catalogue-evidence/2026-12-02/page-236.jpg": [
+    966,
+    1584
+  ],
+  "/catalogue-evidence/2026-12-02/page-237.jpg": [
+    966,
+    1584
+  ],
+  "/catalogue-evidence/2026-12-02/page-238.jpg": [
+    966,
+    1584
+  ],
+  "/catalogue-evidence/2026-12-02/page-239.jpg": [
+    966,
+    1584
+  ],
+  "/catalogue-evidence/2026-12-02/page-263.jpg": [
+    1153,
+    1584
+  ],
+  "/catalogue-evidence/2026-12-02/page-264.jpg": [
+    1153,
+    1584
+  ],
+  "/catalogue-evidence/2026-12-02/page-265.jpg": [
+    1153,
+    1584
+  ],
+  "/catalogue-evidence/2026-12-02/page-266.jpg": [
+    1164,
+    1584
+  ],
+  "/catalogue-evidence/2026-12-02/page-267.jpg": [
+    1153,
+    1584
+  ],
+  "/catalogue-evidence/2026-12-02/page-268.jpg": [
+    1164,
+    1584
+  ],
+  "/catalogue-evidence/2026-12-02/page-269.jpg": [
+    1153,
+    1584
+  ],
+  "/catalogue-evidence/2026-12-02/page-380.jpg": [
+    1464,
+    1584
+  ],
+  "/catalogue-evidence/2026-12-02/page-381.jpg": [
+    1466,
+    1584
+  ],
+  "/catalogue-evidence/2026-12-02/page-382.jpg": [
+    1466,
+    1584
+  ],
+  "/catalogue-evidence/2026-12-02/page-383.jpg": [
+    1466,
+    1584
+  ],
+  "/catalogue-evidence/2026-12-02/page-385.jpg": [
+    1462,
+    1584
+  ],
+  "/catalogue-evidence/2026-12-02/page-386.jpg": [
+    1468,
+    1584
+  ]
+}
