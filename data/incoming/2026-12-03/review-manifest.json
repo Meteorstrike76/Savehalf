@@ -1,0 +1,3360 @@
+{
+  "source_sha256": "be4c75d3bc6a74512fbf891b491b5d5030464c6a148938d7c7270f6f1100198b",
+  "total_rows": 305,
+  "publicly_published": 0,
+  "counts": {
+    "expired": 14,
+    "future_promotion": 2,
+    "missing_price": 36,
+    "needs_source_evidence": 253
+  },
+  "rows": [
+    {
+      "retailer": "FoodWorks",
+      "edition": "14VA",
+      "item": {
+        "name": "Doritos Corn Chips 150/170g",
+        "price": 2.5,
+        "unit": "ea",
+        "promo": "1/2 Price",
+        "save_from": 2.5
+      },
+      "status": "needs_source_evidence"
+    },
+    {
+      "retailer": "FoodWorks",
+      "edition": "14VA",
+      "item": {
+        "name": "Peters Drumstick Ice Cream 4pk / Minis 6pk",
+        "price": 4.95,
+        "unit": "ea",
+        "promo": "1/2 Price",
+        "save_from": 4.95
+      },
+      "status": "needs_source_evidence"
+    },
+    {
+      "retailer": "FoodWorks",
+      "edition": "14VA",
+      "item": {
+        "name": "Golden Circle Fruit Drink 1L",
+        "price": 1.55,
+        "unit": "ea",
+        "unit_price": "$1.55/L",
+        "promo": "1/2 Price",
+        "save_from": 1.55
+      },
+      "status": "needs_source_evidence"
+    },
+    {
+      "retailer": "FoodWorks",
+      "edition": "14VA",
+      "item": {
+        "name": "Pepsi or Schweppes Soft Drink 1.25L (Ambient)",
+        "price": 2.1,
+        "unit": "ea",
+        "unit_price": "$1.68/L",
+        "save_from": 1.9
+      },
+      "status": "needs_source_evidence"
+    },
+    {
+      "retailer": "FoodWorks",
+      "edition": "14VA",
+      "item": {
+        "name": "Nescafe Sachets 8/10pk",
+        "price": 4.3,
+        "unit": "ea",
+        "save_from": 3.7
+      },
+      "status": "needs_source_evidence"
+    },
+    {
+      "retailer": "FoodWorks",
+      "edition": "14VA",
+      "item": {
+        "name": "Nestle or Allen's Chocolate Block 118-180g",
+        "price": 4.25,
+        "unit": "ea",
+        "save_from": 3.25
+      },
+      "status": "needs_source_evidence"
+    },
+    {
+      "retailer": "FoodWorks",
+      "edition": "14VA",
+      "item": {
+        "name": "Australian Sweet Delight White or Yellow Peaches",
+        "price": 5.99,
+        "unit": "kg"
+      },
+      "status": "needs_source_evidence"
+    },
+    {
+      "retailer": "FoodWorks",
+      "edition": "14VA",
+      "item": {
+        "name": "Jalna Pot Set Natural Greek Yoghourt 170g",
+        "price": 2.15,
+        "unit": "ea",
+        "unit_price": "$1.26/100g",
+        "save_from": 0.5
+      },
+      "status": "needs_source_evidence"
+    },
+    {
+      "retailer": "FoodWorks",
+      "edition": "14VA",
+      "item": {
+        "name": "Birds Eye Oven Bake Fish Fillets 425g",
+        "price": 7.0,
+        "unit": "ea",
+        "unit_price": "$16.47/kg",
+        "promo": "40% Off",
+        "save_from": 6.0
+      },
+      "status": "needs_source_evidence"
+    },
+    {
+      "retailer": "FoodWorks",
+      "edition": "14VA",
+      "item": {
+        "name": "Kettle Potato Chips 150/165g",
+        "price": 3.75,
+        "unit": "ea",
+        "promo": "30% Off",
+        "save_from": 2.25
+      },
+      "status": "needs_source_evidence"
+    },
+    {
+      "retailer": "FoodWorks",
+      "edition": "14VA",
+      "item": {
+        "name": "Kirks Soft Drink Cans 10x375mL",
+        "price": 9.0,
+        "unit": "ea",
+        "unit_price": "$2.40/L",
+        "promo": "40% Off",
+        "save_from": 7.0
+      },
+      "status": "needs_source_evidence"
+    },
+    {
+      "retailer": "FoodWorks",
+      "edition": "14VA",
+      "item": {
+        "name": "Steggles Crumbed or Southern Style Chicken Tenders 400g",
+        "price": 5.25,
+        "unit": "ea",
+        "unit_price": "$13.13/kg",
+        "promo": "1/2 Price",
+        "save_from": 5.25
+      },
+      "status": "needs_source_evidence"
+    },
+    {
+      "retailer": "FoodWorks",
+      "edition": "14VA",
+      "item": {
+        "name": "Nestle Milo Cereal 330-350g",
+        "price": 4.5,
+        "unit": "ea",
+        "save_from": 1.1
+      },
+      "status": "needs_source_evidence"
+    },
+    {
+      "retailer": "FoodWorks",
+      "edition": "14VA",
+      "item": {
+        "name": "Dare Flavoured Milk 750mL",
+        "price": 4.5,
+        "unit": "ea",
+        "unit_price": "$6.00/L",
+        "save_from": 1.0
+      },
+      "status": "needs_source_evidence"
+    },
+    {
+      "retailer": "FoodWorks",
+      "edition": "14VA",
+      "item": {
+        "name": "MasterFoods Tomato or BBQ Squeezy Sauce 475/500mL",
+        "price": 3.45,
+        "unit": "ea",
+        "save_from": 0.75
+      },
+      "status": "needs_source_evidence"
+    },
+    {
+      "retailer": "FoodWorks",
+      "edition": "14VA",
+      "item": {
+        "name": "Purina Felix Wet Cat Food 12x85g",
+        "price": 14.0,
+        "unit": "ea",
+        "unit_price": "$1.37/100g",
+        "promo": "30% Off",
+        "save_from": 6.0
+      },
+      "status": "needs_source_evidence"
+    },
+    {
+      "retailer": "FoodWorks",
+      "edition": "14VA",
+      "item": {
+        "name": "Nivea Aerosol Deodorant 250mL",
+        "price": 6.0,
+        "unit": "ea",
+        "unit_price": "$2.40/100mL",
+        "promo": "40% Off",
+        "save_from": 4.5
+      },
+      "status": "needs_source_evidence"
+    },
+    {
+      "retailer": "FoodWorks",
+      "edition": "14VA",
+      "item": {
+        "name": "Cold Power Laundry Liquid 2L",
+        "price": 16.0,
+        "unit": "ea",
+        "unit_price": "$8.00/L",
+        "promo": "30% Off",
+        "save_from": 10.0
+      },
+      "status": "needs_source_evidence"
+    },
+    {
+      "retailer": "FoodWorks",
+      "edition": "14VA",
+      "item": {
+        "name": "Cheezels or Thins Potato Wedges Snack Box 120/125g",
+        "price": 2.5,
+        "non_member_price": 3.0,
+        "unit": "ea",
+        "promo": "Truly Local Member"
+      },
+      "status": "needs_source_evidence"
+    },
+    {
+      "retailer": "FoodWorks",
+      "edition": "14VA",
+      "item": {
+        "name": "Fantastic Delites 100g",
+        "price": 1.75,
+        "non_member_price": 2.15,
+        "unit": "ea",
+        "unit_price": "$1.75/100g",
+        "promo": "Truly Local Member"
+      },
+      "status": "needs_source_evidence"
+    },
+    {
+      "retailer": "FoodWorks",
+      "edition": "14VA",
+      "item": {
+        "name": "Darrell Lea Liquorice Bag 220-280g",
+        "price": 3.25,
+        "non_member_price": 4.0,
+        "unit": "ea",
+        "promo": "Truly Local Member"
+      },
+      "status": "needs_source_evidence"
+    },
+    {
+      "retailer": "FoodWorks",
+      "edition": "14VA",
+      "item": {
+        "name": "Kraft Original Cheese Singles 12pk 216g",
+        "price": 4.15,
+        "non_member_price": 4.45,
+        "unit": "ea",
+        "unit_price": "$19.21/kg",
+        "promo": "Truly Local Member"
+      },
+      "status": "needs_source_evidence"
+    },
+    {
+      "retailer": "FoodWorks",
+      "edition": "14VA",
+      "item": {
+        "name": "Purina Fancy Feast Dry Cat Food 450g",
+        "price": 5.3,
+        "non_member_price": 5.8,
+        "unit": "ea",
+        "unit_price": "$1.18/100g",
+        "promo": "Truly Local Member"
+      },
+      "status": "needs_source_evidence"
+    },
+    {
+      "retailer": "FoodWorks",
+      "edition": "14VA",
+      "item": {
+        "name": "Ho Mai Yum Cha Mini Dim Sim 250g",
+        "price": 4.5,
+        "non_member_price": 5.0,
+        "unit": "ea",
+        "unit_price": "$1.80/100g",
+        "promo": "Truly Local Member"
+      },
+      "status": "needs_source_evidence"
+    },
+    {
+      "retailer": "FoodWorks",
+      "edition": "14VA",
+      "item": {
+        "name": "OB Finest Wafer Crackers 100g",
+        "price": 3.5,
+        "unit": "ea",
+        "unit_price": "$3.50/100g",
+        "promo": "Price Lock"
+      },
+      "status": "needs_source_evidence"
+    },
+    {
+      "retailer": "FoodWorks",
+      "edition": "14VA",
+      "item": {
+        "name": "Arnott's Family Favourites Biscuits 500g",
+        "price": 5.0,
+        "unit": "ea",
+        "unit_price": "$1.00/100g",
+        "promo": "Price Lock"
+      },
+      "status": "needs_source_evidence"
+    },
+    {
+      "retailer": "FoodWorks",
+      "edition": "14VA",
+      "item": {
+        "name": "Mother Energy Drink Cans 4x500mL (Ambient)",
+        "price": 9.9,
+        "unit": "ea",
+        "unit_price": "$4.95/L",
+        "promo": "Price Lock"
+      },
+      "status": "needs_source_evidence"
+    },
+    {
+      "retailer": "FoodWorks",
+      "edition": "14VA",
+      "item": {
+        "name": "Kellogg's Rice Bubbles 365g",
+        "price": 4.5,
+        "unit": "ea",
+        "unit_price": "$1.23/100g",
+        "promo": "Price Lock"
+      },
+      "status": "needs_source_evidence"
+    },
+    {
+      "retailer": "FoodWorks",
+      "edition": "14VA",
+      "item": {
+        "name": "Bushells Blue Label Tea Bags 50pk",
+        "price": 2.75,
+        "unit": "ea",
+        "unit_price": "$0.06/ea",
+        "promo": "Price Lock"
+      },
+      "status": "needs_source_evidence"
+    },
+    {
+      "retailer": "FoodWorks",
+      "edition": "14VA",
+      "item": {
+        "name": "Heinz Garlic Kebab, Fried Chicken or Burger Sauce 295mL",
+        "price": 4.8,
+        "unit": "ea",
+        "unit_price": "$1.63/100mL",
+        "promo": "Price Lock"
+      },
+      "status": "needs_source_evidence"
+    },
+    {
+      "retailer": "FoodWorks",
+      "edition": "14VA",
+      "item": {
+        "name": "Nestle Milo 200g",
+        "price": 5.5,
+        "unit": "ea",
+        "unit_price": "$2.75/100g",
+        "promo": "Price Lock"
+      },
+      "status": "needs_source_evidence"
+    },
+    {
+      "retailer": "FoodWorks",
+      "edition": "14VA",
+      "item": {
+        "name": "Tip Top The One Bread 700g",
+        "price": 4.8,
+        "unit": "ea",
+        "unit_price": "$0.69/100g",
+        "promo": "Price Lock"
+      },
+      "status": "needs_source_evidence"
+    },
+    {
+      "retailer": "FoodWorks",
+      "edition": "14VA",
+      "item": {
+        "name": "Abbott's Bakery Bread 680-800g",
+        "price": 5.4,
+        "unit": "ea",
+        "promo": "Price Lock"
+      },
+      "status": "needs_source_evidence"
+    },
+    {
+      "retailer": "FoodWorks",
+      "edition": "14VA",
+      "item": {
+        "name": "Burgen Bread 700g",
+        "price": 6.4,
+        "unit": "ea",
+        "unit_price": "$0.91/100g",
+        "promo": "Price Lock"
+      },
+      "status": "needs_source_evidence"
+    },
+    {
+      "retailer": "FoodWorks",
+      "edition": "14VA",
+      "item": {
+        "name": "Bref Toilet Cleaner 50g",
+        "price": 3.0,
+        "non_member_price": 3.5,
+        "unit": "ea",
+        "unit_price": "$6.00/100g",
+        "promo": "Truly Local Member"
+      },
+      "status": "needs_source_evidence"
+    },
+    {
+      "retailer": "FoodWorks",
+      "edition": "14VA",
+      "item": {
+        "name": "Grinders Ground Coffee 200g",
+        "price": 10.75,
+        "non_member_price": 11.0,
+        "unit": "ea",
+        "unit_price": "$5.38/100g",
+        "promo": "Truly Local Member"
+      },
+      "status": "needs_source_evidence"
+    },
+    {
+      "retailer": "FoodWorks",
+      "edition": "14VA",
+      "item": {
+        "name": "Pepsi or Schweppes Soft Drink Mini Cans 6x250mL (Ambient)",
+        "price": 6.5,
+        "non_member_price": 7.0,
+        "unit": "ea",
+        "unit_price": "$4.33/L",
+        "promo": "Truly Local Member"
+      },
+      "status": "needs_source_evidence"
+    },
+    {
+      "retailer": "FoodWorks",
+      "edition": "14VA",
+      "item": {
+        "name": "Birds Eye Salmon Cakes 6pk 480g",
+        "price": 6.0,
+        "non_member_price": 6.4,
+        "unit": "ea",
+        "unit_price": "$12.50/kg",
+        "promo": "Truly Local Member"
+      },
+      "status": "needs_source_evidence"
+    },
+    {
+      "retailer": "FoodWorks",
+      "edition": "14VA",
+      "item": {
+        "name": "Hans Mild Salami Striker or Pepperoni Hot Rock 15g",
+        "price": 0.8,
+        "non_member_price": 1.0,
+        "unit": "ea",
+        "unit_price": "$53.33/kg",
+        "promo": "Truly Local Member"
+      },
+      "status": "needs_source_evidence"
+    },
+    {
+      "retailer": "FoodWorks",
+      "edition": "14VA",
+      "item": {
+        "name": "Dettol Healthy Touch Instant Hand Sanitiser 50mL",
+        "price": 1.75,
+        "non_member_price": 2.25,
+        "unit": "ea",
+        "unit_price": "$3.50/100mL",
+        "promo": "Truly Local Member"
+      },
+      "status": "needs_source_evidence"
+    },
+    {
+      "retailer": "FoodWorks",
+      "edition": "14VA",
+      "item": {
+        "name": "Chum Wet Dog Food 1.2kg",
+        "price": 3.6,
+        "unit": "ea",
+        "unit_price": "$0.30/100g",
+        "promo": "Price Lock"
+      },
+      "status": "needs_source_evidence"
+    },
+    {
+      "retailer": "FoodWorks",
+      "edition": "14VA",
+      "item": {
+        "name": "Pampas Puff Pastry 1kg",
+        "price": 5.5,
+        "unit": "ea",
+        "unit_price": "$0.55/100g",
+        "promo": "Price Lock"
+      },
+      "status": "needs_source_evidence"
+    },
+    {
+      "retailer": "FoodWorks",
+      "edition": "14VA",
+      "item": {
+        "name": "Sorbent Toilet Tissue 8pk",
+        "price": 6.55,
+        "unit": "ea",
+        "unit_price": "$0.45/100 sheets",
+        "promo": "Price Lock"
+      },
+      "status": "needs_source_evidence"
+    },
+    {
+      "retailer": "FoodWorks",
+      "edition": "14VA",
+      "item": {
+        "name": "Johnson & Johnson Band-Aid Tough Strips Regular 20pk",
+        "price": 3.5,
+        "unit": "ea",
+        "unit_price": "$0.17/ea",
+        "promo": "Price Lock"
+      },
+      "status": "needs_source_evidence"
+    },
+    {
+      "retailer": "FoodWorks",
+      "edition": "14VA",
+      "item": {
+        "name": "Birds Eye Steam Fresh Vegetables 5pk 750g",
+        "price": 5.5,
+        "unit": "ea",
+        "unit_price": "$7.33/kg",
+        "promo": "Price Lock"
+      },
+      "status": "needs_source_evidence"
+    },
+    {
+      "retailer": "FoodWorks",
+      "edition": "14VA",
+      "item": {
+        "name": "Napro Palette Hair Colour 1pk",
+        "price": 9.5,
+        "unit": "ea",
+        "promo": "Price Lock"
+      },
+      "status": "needs_source_evidence"
+    },
+    {
+      "retailer": "FoodWorks",
+      "edition": "14VA",
+      "item": {
+        "name": "Peters Light & Creamy Ice Cream 1.8L",
+        "price": 6.5,
+        "unit": "ea",
+        "unit_price": "$0.36/100mL",
+        "promo": "Price Lock"
+      },
+      "status": "needs_source_evidence"
+    },
+    {
+      "retailer": "FoodWorks",
+      "edition": "14VA",
+      "item": {
+        "name": "Western Star Spreadable Tub 375g",
+        "price": 5.5,
+        "unit": "ea",
+        "unit_price": "$1.47/100g",
+        "promo": "Price Lock"
+      },
+      "status": "needs_source_evidence"
+    },
+    {
+      "retailer": "FoodWorks",
+      "edition": "14VA",
+      "item": {
+        "name": "Daily Juice Co. Fresh Chilled Orange Juice 2L",
+        "price": 5.95,
+        "unit": "ea",
+        "unit_price": "$2.98/L",
+        "promo": "Price Lock"
+      },
+      "status": "needs_source_evidence"
+    },
+    {
+      "retailer": "FoodWorks",
+      "edition": "14VA",
+      "item": {
+        "name": "Lemnos Haloumi 180g",
+        "price": 6.6,
+        "unit": "ea",
+        "unit_price": "$36.67/kg",
+        "promo": "Price Lock"
+      },
+      "status": "needs_source_evidence"
+    },
+    {
+      "retailer": "FoodWorks",
+      "edition": "14VA",
+      "item": {
+        "name": "Christmas Wrapping Paper 4pk",
+        "price": 5.0,
+        "unit": "ea"
+      },
+      "status": "needs_source_evidence"
+    },
+    {
+      "retailer": "FoodWorks",
+      "edition": "14VA",
+      "item": {
+        "name": "Toblerone Chocolate Bar 340g or Pralines 176/180g",
+        "price": 12.0,
+        "unit": "ea",
+        "promo": "40% Off",
+        "save_from": 8.0
+      },
+      "status": "needs_source_evidence"
+    },
+    {
+      "retailer": "FoodWorks",
+      "edition": "14VA",
+      "item": {
+        "name": "Lindt Lindor Sharing Pouch 110-125g",
+        "price": 10.0,
+        "unit": "ea",
+        "save_from": 4.0
+      },
+      "status": "needs_source_evidence"
+    },
+    {
+      "retailer": "FoodWorks",
+      "edition": "14VA",
+      "item": {
+        "name": "Lindt Lindor Chocolate Gift Pouch 80-125g",
+        "price": 12.0,
+        "unit": "ea",
+        "save_from": 2.0
+      },
+      "status": "needs_source_evidence"
+    },
+    {
+      "retailer": "FoodWorks",
+      "edition": "14VA",
+      "item": {
+        "name": "Cadbury Favourites Boxed Chocolates 470g",
+        "price": 13.5,
+        "unit": "ea",
+        "unit_price": "$2.87/100g",
+        "promo": "40% Off",
+        "save_from": 10.5
+      },
+      "status": "needs_source_evidence"
+    },
+    {
+      "retailer": "FoodWorks",
+      "edition": "14VA",
+      "item": {
+        "name": "Cadbury Chocolate Coated Scorched Fruit or Nut Jars 245-285g",
+        "price": 8.5,
+        "unit": "ea",
+        "save_from": 1.5
+      },
+      "status": "needs_source_evidence"
+    },
+    {
+      "retailer": "FoodWorks",
+      "edition": "14VA",
+      "item": {
+        "name": "Cadbury Christmas Stocking 180g",
+        "price": 7.0,
+        "unit": "ea",
+        "unit_price": "$3.89/100g",
+        "save_from": 1.0
+      },
+      "status": "needs_source_evidence"
+    },
+    {
+      "retailer": "FoodWorks",
+      "edition": "40NA",
+      "item": {
+        "name": "Doritos Corn Chips 150/170g",
+        "price": 2.5,
+        "unit": "ea",
+        "promo": "1/2 Price",
+        "save_from": 2.5
+      },
+      "status": "needs_source_evidence"
+    },
+    {
+      "retailer": "FoodWorks",
+      "edition": "40NA",
+      "item": {
+        "name": "Peters Drumstick Ice Cream 4pk / Minis 6pk",
+        "price": 4.95,
+        "unit": "ea",
+        "promo": "1/2 Price",
+        "save_from": 4.95
+      },
+      "status": "needs_source_evidence"
+    },
+    {
+      "retailer": "FoodWorks",
+      "edition": "40NA",
+      "item": {
+        "name": "Nestle or Allen's Chocolate Block 118-180g",
+        "price": 3.75,
+        "unit": "ea",
+        "promo": "1/2 Price",
+        "save_from": 3.75
+      },
+      "status": "needs_source_evidence"
+    },
+    {
+      "retailer": "FoodWorks",
+      "edition": "40NA",
+      "item": {
+        "name": "Golden Circle Fruit Drink 1L",
+        "price": 1.55,
+        "unit": "ea",
+        "unit_price": "$1.55/L",
+        "promo": "1/2 Price",
+        "save_from": 1.55
+      },
+      "status": "needs_source_evidence"
+    },
+    {
+      "retailer": "FoodWorks",
+      "edition": "40NA",
+      "item": {
+        "name": "Nescafe Sachets 8/10pk",
+        "price": 4.0,
+        "unit": "ea",
+        "promo": "1/2 Price",
+        "save_from": 4.0
+      },
+      "status": "needs_source_evidence"
+    },
+    {
+      "retailer": "FoodWorks",
+      "edition": "40NA",
+      "item": {
+        "name": "Pepsi or Schweppes Soft Drink 1.25L (Ambient)",
+        "price": 2.0,
+        "unit": "ea",
+        "unit_price": "$1.60/L",
+        "promo": "1/2 Price",
+        "save_from": 2.0
+      },
+      "status": "needs_source_evidence"
+    },
+    {
+      "retailer": "FoodWorks",
+      "edition": "40NA",
+      "item": {
+        "name": "Australian New Season Fresh Cherries",
+        "price": 19.99,
+        "unit": "kg"
+      },
+      "status": "needs_source_evidence"
+    },
+    {
+      "retailer": "FoodWorks",
+      "edition": "40NA",
+      "item": {
+        "name": "Toblerone Chocolate Bar 340g or Pralines 176/180g",
+        "price": 10.0,
+        "unit": "ea",
+        "promo": "1/2 Price",
+        "save_from": 10.0
+      },
+      "status": "needs_source_evidence"
+    },
+    {
+      "retailer": "FoodWorks",
+      "edition": "40NA",
+      "item": {
+        "name": "White Wings Pancake Shaker Mix 325/350g",
+        "price": 2.0,
+        "unit": "ea",
+        "promo": "1/2 Price",
+        "save_from": 2.0
+      },
+      "status": "needs_source_evidence"
+    },
+    {
+      "retailer": "FoodWorks",
+      "edition": "40NA",
+      "item": {
+        "name": "Steggles Crumbed or Southern Style Chicken Tenders 400g",
+        "price": 5.25,
+        "unit": "ea",
+        "unit_price": "$13.13/kg",
+        "promo": "1/2 Price",
+        "save_from": 5.25
+      },
+      "status": "needs_source_evidence"
+    },
+    {
+      "retailer": "FoodWorks",
+      "edition": "40NA",
+      "item": {
+        "name": "Nivea Aerosol Deodorant 250mL",
+        "price": 5.25,
+        "unit": "ea",
+        "unit_price": "$2.10/100mL",
+        "promo": "1/2 Price",
+        "save_from": 5.25
+      },
+      "status": "needs_source_evidence"
+    },
+    {
+      "retailer": "FoodWorks",
+      "edition": "40NA",
+      "item": {
+        "name": "Handee Ultra Paper Towel 2pk",
+        "price": 2.15,
+        "unit": "ea",
+        "unit_price": "$1.79/100 sheets",
+        "promo": "1/2 Price",
+        "save_from": 2.35
+      },
+      "status": "needs_source_evidence"
+    },
+    {
+      "retailer": "FoodWorks",
+      "edition": "40NA",
+      "item": {
+        "name": "Cold Power Laundry Capsules 29pk, Liquid 2L or Powder 2kg",
+        "price": 13.0,
+        "unit": "ea",
+        "promo": "1/2 Price",
+        "save_from": 13.0
+      },
+      "status": "needs_source_evidence"
+    },
+    {
+      "retailer": "FoodWorks",
+      "edition": "40NA",
+      "item": {
+        "name": "Pantene Shampoo or Conditioner 290/375mL",
+        "price": 5.0,
+        "unit": "ea",
+        "promo": "1/2 Price",
+        "save_from": 5.0
+      },
+      "status": "needs_source_evidence"
+    },
+    {
+      "retailer": "FoodWorks",
+      "edition": "40NA",
+      "item": {
+        "name": "Finish Quantum Ultimate Pro Dishwashing Tablets 46pk",
+        "price": 24.5,
+        "unit": "ea",
+        "unit_price": "$0.53/ea",
+        "promo": "1/2 Price",
+        "save_from": 24.5
+      },
+      "status": "needs_source_evidence"
+    },
+    {
+      "retailer": "FoodWorks",
+      "edition": "40NA",
+      "item": {
+        "name": "Nestle/Mars Medium Bars, Skittles Tube 30-50g or Darrell Lea Logs 110g",
+        "price": 1.5,
+        "unit": "ea",
+        "promo": "1/2 Price",
+        "save_from": 1.5
+      },
+      "status": "needs_source_evidence"
+    },
+    {
+      "retailer": "FoodWorks",
+      "edition": "40NA",
+      "item": {
+        "name": "Gatorade Sports Drink 600mL (Ambient)",
+        "price": 2.1,
+        "unit": "ea",
+        "unit_price": "$3.50/L",
+        "promo": "1/2 Price",
+        "save_from": 2.1
+      },
+      "status": "needs_source_evidence"
+    },
+    {
+      "retailer": "FoodWorks",
+      "edition": "40NA",
+      "item": {
+        "name": "Kettle Potato Chips 150/165g",
+        "price": 3.0,
+        "unit": "ea",
+        "promo": "1/2 Price",
+        "save_from": 3.0
+      },
+      "status": "needs_source_evidence"
+    },
+    {
+      "retailer": "FoodWorks",
+      "edition": "40NA",
+      "item": {
+        "name": "Kirks Soft Drink Cans 10x375mL",
+        "price": 8.0,
+        "unit": "ea",
+        "unit_price": "$2.13/L",
+        "promo": "1/2 Price",
+        "save_from": 8.0
+      },
+      "status": "needs_source_evidence"
+    },
+    {
+      "retailer": "FoodWorks",
+      "edition": "40NA",
+      "item": {
+        "name": "Schweppes Mixers 4x300mL (Ambient)",
+        "price": 4.0,
+        "unit": "ea",
+        "unit_price": "$3.33/L",
+        "promo": "1/2 Price",
+        "save_from": 4.0
+      },
+      "status": "needs_source_evidence"
+    },
+    {
+      "retailer": "FoodWorks",
+      "edition": "40NA",
+      "item": {
+        "name": "Streets Paddle Pop Ice Cream 8pk",
+        "price": 4.95,
+        "unit": "ea",
+        "unit_price": "$0.92/100mL",
+        "promo": "1/2 Price",
+        "save_from": 4.95
+      },
+      "status": "needs_source_evidence"
+    },
+    {
+      "retailer": "FoodWorks",
+      "edition": "40NA",
+      "item": {
+        "name": "Remedy Organic Kombucha 4x250mL",
+        "price": 4.95,
+        "unit": "ea",
+        "unit_price": "$4.95/L",
+        "promo": "1/2 Price",
+        "save_from": 4.95
+      },
+      "status": "needs_source_evidence"
+    },
+    {
+      "retailer": "FoodWorks",
+      "edition": "40NA",
+      "item": {
+        "name": "Birds Eye Oven Bake, Whiting or Deep Sea Dory Fish Fillets 425g",
+        "price": 6.5,
+        "unit": "ea",
+        "unit_price": "$15.29/kg",
+        "promo": "1/2 Price",
+        "save_from": 6.5
+      },
+      "status": "needs_source_evidence"
+    },
+    {
+      "retailer": "FoodWorks",
+      "edition": "40NA",
+      "item": {
+        "name": "Weis Ice Cream Bars 4/6pk",
+        "price": 5.0,
+        "unit": "ea",
+        "promo": "1/2 Price",
+        "save_from": 5.0
+      },
+      "status": "needs_source_evidence"
+    },
+    {
+      "retailer": "FoodWorks",
+      "edition": "40NA",
+      "item": {
+        "name": "Australian Sweet Corn Cobs",
+        "price": 1.29,
+        "unit": "ea"
+      },
+      "status": "needs_source_evidence"
+    },
+    {
+      "retailer": "FoodWorks",
+      "edition": "40NA",
+      "item": {
+        "name": "Australian Blueberries 125g Punnet",
+        "price": 3.99,
+        "unit": "ea",
+        "unit_price": "$31.92/kg"
+      },
+      "status": "needs_source_evidence"
+    },
+    {
+      "retailer": "FoodWorks",
+      "edition": "40NA",
+      "item": {
+        "name": "Australian Pre-Packed Mushroom Cups/Sliced 200g",
+        "price": 3.49,
+        "unit": "ea",
+        "unit_price": "$17.45/kg"
+      },
+      "status": "needs_source_evidence"
+    },
+    {
+      "retailer": "FoodWorks",
+      "edition": "40NA",
+      "item": {
+        "name": "Australian Iceberg Lettuce",
+        "price": 2.49,
+        "unit": "ea"
+      },
+      "status": "needs_source_evidence"
+    },
+    {
+      "retailer": "FoodWorks",
+      "edition": "40NA",
+      "item": {
+        "name": "Australian Pre-Packed Brown Onions 1kg",
+        "price": 2.99,
+        "unit": "ea",
+        "unit_price": "$2.99/kg"
+      },
+      "status": "needs_source_evidence"
+    },
+    {
+      "retailer": "FoodWorks",
+      "edition": "40NA",
+      "item": {
+        "name": "Best Buy Premium Billabong or Royal Orchard Blend 500g",
+        "price": 9.99,
+        "unit": "ea",
+        "unit_price": "$19.98/kg"
+      },
+      "status": "needs_source_evidence"
+    },
+    {
+      "retailer": "FoodWorks",
+      "edition": "40NA",
+      "item": {
+        "name": "Slape & Sons Premium Burger Varieties 480g",
+        "price": 7.99,
+        "unit": "ea"
+      },
+      "status": "needs_source_evidence"
+    },
+    {
+      "retailer": "FoodWorks",
+      "edition": "40NA",
+      "item": {
+        "name": "Huttons Budget Bacon 1kg",
+        "price": 10.49,
+        "unit": "ea",
+        "save_from": 1.51
+      },
+      "status": "needs_source_evidence"
+    },
+    {
+      "retailer": "FoodWorks",
+      "edition": "40NA",
+      "item": {
+        "name": "Australian Fresh Chicken Wings",
+        "price": 5.99,
+        "unit": "kg"
+      },
+      "status": "needs_source_evidence"
+    },
+    {
+      "retailer": "FoodWorks",
+      "edition": "40NA",
+      "item": {
+        "name": "Australian Beef Topside Roast",
+        "price": 19.99,
+        "unit": "kg"
+      },
+      "status": "needs_source_evidence"
+    },
+    {
+      "retailer": "FoodWorks",
+      "edition": "40NA",
+      "item": {
+        "name": "Australian Lamb Loin Chops",
+        "price": 27.99,
+        "unit": "kg"
+      },
+      "status": "needs_source_evidence"
+    },
+    {
+      "retailer": "FoodWorks",
+      "edition": "40NA",
+      "item": {
+        "name": "Global Cooked & Peeled Prawns 300g",
+        "price": 9.95,
+        "unit": "ea",
+        "unit_price": "$33.17/kg"
+      },
+      "status": "needs_source_evidence"
+    },
+    {
+      "retailer": "FoodWorks",
+      "edition": "40NA",
+      "item": {
+        "name": "Global Salmon Portions Twin Pack Skin On 250g",
+        "price": 14.95,
+        "unit": "ea",
+        "unit_price": "$59.80/kg"
+      },
+      "status": "needs_source_evidence"
+    },
+    {
+      "retailer": "FoodWorks",
+      "edition": "40NA",
+      "item": {
+        "name": "Global Southern Blue Whiting 1kg",
+        "price": 15.5,
+        "unit": "ea",
+        "unit_price": "$15.50/kg"
+      },
+      "status": "needs_source_evidence"
+    },
+    {
+      "retailer": "FoodWorks",
+      "edition": "40NA",
+      "item": {
+        "name": "Blue Wave Garlic Prawns 500g",
+        "price": 16.85,
+        "unit": "ea",
+        "unit_price": "$33.70/kg"
+      },
+      "status": "needs_source_evidence"
+    },
+    {
+      "retailer": "Coles",
+      "edition": "SA-METRO",
+      "item": {
+        "name": "Coles Pavlova 1pk",
+        "price": 7.0,
+        "unit": "ea",
+        "promo": "Every Day"
+      },
+      "status": "needs_source_evidence"
+    },
+    {
+      "retailer": "Coles",
+      "edition": "SA-METRO",
+      "item": {
+        "name": "Coles Australian Thawed Raw Jumbo Black Tiger Prawns",
+        "price": 25.0,
+        "was": 42.0,
+        "save": 17.0,
+        "unit": "kg",
+        "promo": "40% Off"
+      },
+      "status": "needs_source_evidence"
+    },
+    {
+      "retailer": "Coles",
+      "edition": "SA-METRO",
+      "item": {
+        "name": "Australian Raspberries 125g Punnet",
+        "price": 5.0,
+        "unit": "pk",
+        "unit_price": "$40.00/kg"
+      },
+      "status": "needs_source_evidence"
+    },
+    {
+      "retailer": "Coles",
+      "edition": "SA-METRO",
+      "item": {
+        "name": "Coles Beechwood Smoked Full Leg Ham",
+        "price": 7.5,
+        "unit": "kg"
+      },
+      "status": "needs_source_evidence"
+    },
+    {
+      "retailer": "Coles",
+      "edition": "SA-METRO",
+      "item": {
+        "name": "Nescafe Coffee Sachets 8-10pk",
+        "price": 4.0,
+        "was": 8.0,
+        "save": 4.0,
+        "unit": "ea",
+        "promo": "1/2 Price"
+      },
+      "status": "needs_source_evidence"
+    },
+    {
+      "retailer": "Coles",
+      "edition": "SA-METRO",
+      "item": {
+        "name": "Smith's Crinkle Cut, Red Rock Deli or Doritos Chips 290-380g",
+        "price": 4.25,
+        "was": 8.5,
+        "save": 4.25,
+        "unit": "ea",
+        "promo": "1/2 Price"
+      },
+      "status": "needs_source_evidence"
+    },
+    {
+      "retailer": "Coles",
+      "edition": "SA-METRO",
+      "item": {
+        "name": "Cobram Extra Virgin Olive Oil 750mL",
+        "price": 12.5,
+        "was": 25.0,
+        "save": 12.5,
+        "unit": "ea",
+        "unit_price": "$1.67/100mL",
+        "promo": "1/2 Price (2 weeks)"
+      },
+      "status": "needs_source_evidence"
+    },
+    {
+      "retailer": "Coles",
+      "edition": "SA-METRO",
+      "item": {
+        "name": "Toblerone 340g",
+        "price": 10.0,
+        "was": 20.0,
+        "save": 10.0,
+        "unit": "ea",
+        "unit_price": "$2.94/100g",
+        "promo": "1/2 Price"
+      },
+      "status": "needs_source_evidence"
+    },
+    {
+      "retailer": "Coles",
+      "edition": "SA-METRO",
+      "item": {
+        "name": "Cadbury Favourites 470g",
+        "price": 10.0,
+        "was": 24.0,
+        "save": 14.0,
+        "unit": "ea",
+        "unit_price": "$2.13/100g"
+      },
+      "status": "needs_source_evidence"
+    },
+    {
+      "retailer": "Coles",
+      "edition": "SA-METRO",
+      "item": {
+        "name": "Ferrero Collection Gift Box 24pk 269g",
+        "price": 17.5,
+        "was": 35.0,
+        "save": 17.5,
+        "unit": "ea",
+        "unit_price": "$6.51/100g",
+        "promo": "1/2 Price"
+      },
+      "status": "needs_source_evidence"
+    },
+    {
+      "retailer": "Coles",
+      "edition": "SA-METRO",
+      "item": {
+        "name": "U By Kotex Ultra Thin Pads Reg 14pk or Super 12pk",
+        "price": 2.8,
+        "was": 5.6,
+        "save": 2.8,
+        "unit": "ea",
+        "promo": "1/2 Price"
+      },
+      "status": "needs_source_evidence"
+    },
+    {
+      "retailer": "Coles",
+      "edition": "SA-METRO",
+      "item": {
+        "name": "Colgate Advanced Whitening & Tartar or Max Fresh Toothpaste 115g",
+        "price": 3.5,
+        "was": 7.0,
+        "save": 3.5,
+        "unit": "ea",
+        "unit_price": "$3.04/100g",
+        "promo": "1/2 Price"
+      },
+      "status": "needs_source_evidence"
+    },
+    {
+      "retailer": "Coles",
+      "edition": "SA-METRO",
+      "item": {
+        "name": "Bonds Men's Guyfront Trunk 1pk",
+        "price": 12.5,
+        "was": 25.0,
+        "save": 12.5,
+        "unit": "ea",
+        "promo": "1/2 Price"
+      },
+      "status": "needs_source_evidence"
+    },
+    {
+      "retailer": "Coles",
+      "edition": "SA-METRO",
+      "item": {
+        "name": "Cadbury Chocolate Coated Fruit or Nut Jar 250-285g",
+        "price": 6.5,
+        "was": 13.0,
+        "save": 6.5,
+        "unit": "ea",
+        "promo": "1/2 Price"
+      },
+      "status": "needs_source_evidence"
+    },
+    {
+      "retailer": "Coles",
+      "edition": "SA-METRO",
+      "item": {
+        "name": "Maltesers or Celebrations Gift Box 290-360g",
+        "price": 7.75,
+        "was": 15.5,
+        "save": 7.75,
+        "unit": "ea",
+        "promo": "1/2 Price"
+      },
+      "status": "needs_source_evidence"
+    },
+    {
+      "retailer": "Coles",
+      "edition": "SA-METRO",
+      "item": {
+        "name": "Cadbury Roses 380g",
+        "price": 10.0,
+        "was": 20.0,
+        "save": 10.0,
+        "unit": "ea",
+        "unit_price": "$2.63/100g",
+        "promo": "1/2 Price"
+      },
+      "status": "needs_source_evidence"
+    },
+    {
+      "retailer": "Coles",
+      "edition": "SA-METRO",
+      "item": {
+        "name": "Ferrero Rocher Gift Box 16pk 200g",
+        "price": 10.5,
+        "was": 21.0,
+        "save": 10.5,
+        "unit": "ea",
+        "unit_price": "$5.25/100g",
+        "promo": "1/2 Price"
+      },
+      "status": "needs_source_evidence"
+    },
+    {
+      "retailer": "Coles",
+      "edition": "SA-METRO",
+      "item": {
+        "name": "Ferrero Raffaello Gift Box 26pk 260g",
+        "price": 11.0,
+        "was": 22.0,
+        "save": 11.0,
+        "unit": "ea",
+        "unit_price": "$4.23/100g",
+        "promo": "1/2 Price"
+      },
+      "status": "needs_source_evidence"
+    },
+    {
+      "retailer": "Coles",
+      "edition": "SA-METRO",
+      "item": {
+        "name": "Cadbury Favourites 686-700g or Lindt Lindor Cornet 268-272g",
+        "price": 15.0,
+        "was": 30.0,
+        "save": 15.0,
+        "unit": "ea",
+        "promo": "1/2 Price"
+      },
+      "status": "needs_source_evidence"
+    },
+    {
+      "retailer": "Coles",
+      "edition": "SA-METRO",
+      "item": {
+        "name": "Coles Bakery French Stick",
+        "price": 1.9,
+        "unit": "ea",
+        "promo": "Every Day"
+      },
+      "status": "needs_source_evidence"
+    },
+    {
+      "retailer": "Coles",
+      "edition": "SA-METRO",
+      "item": {
+        "name": "Coles Mini Vol au Vents 12pk 80g",
+        "price": 4.55,
+        "unit": "ea",
+        "unit_price": "$5.69/100g"
+      },
+      "status": "needs_source_evidence"
+    },
+    {
+      "retailer": "Coles",
+      "edition": "SA-METRO",
+      "item": {
+        "name": "Coles Fetta 200g",
+        "price": 3.0,
+        "unit": "ea",
+        "unit_price": "$15.00/kg",
+        "promo": "Every Day"
+      },
+      "status": "needs_source_evidence"
+    },
+    {
+      "retailer": "Coles",
+      "edition": "SA-METRO",
+      "item": {
+        "name": "Coles Finest Balsamic Vinegar of Modena 250mL",
+        "price": 6.3,
+        "unit": "ea",
+        "unit_price": "$2.52/100mL",
+        "promo": "Every Day"
+      },
+      "status": "needs_source_evidence"
+    },
+    {
+      "retailer": "Coles",
+      "edition": "SA-METRO",
+      "item": {
+        "name": "Coles Finest Maple Smoked Streaky Bacon 175g or Short Cut Bacon 200g",
+        "price": 6.5,
+        "was": 7.5,
+        "save": 1.0,
+        "unit": "pk"
+      },
+      "status": "needs_source_evidence"
+    },
+    {
+      "retailer": "Coles",
+      "edition": "SA-METRO",
+      "item": {
+        "name": "Coles Charcuterie Christmas Wreath 600g",
+        "price": 25.0,
+        "unit": "ea",
+        "unit_price": "$41.67/kg"
+      },
+      "status": "needs_source_evidence"
+    },
+    {
+      "retailer": "Coles",
+      "edition": "SA-METRO",
+      "item": {
+        "name": "Coles Finest Garlic Prawn Arancini 16pk 400g",
+        "price": 10.0,
+        "unit": "ea",
+        "unit_price": "$2.50/100g"
+      },
+      "status": "needs_source_evidence"
+    },
+    {
+      "retailer": "Coles",
+      "edition": "SA-METRO",
+      "item": {
+        "name": "Coles Finest Dip 170g, Antipasto 110g or Triple Cream Brie 200g",
+        "price": 12.0,
+        "unit": "3 for $12",
+        "save_from": 1.2
+      },
+      "status": "needs_source_evidence"
+    },
+    {
+      "retailer": "Coles",
+      "edition": "SA-METRO",
+      "item": {
+        "name": "Coles Pre-Packed Antipasto 110-135g",
+        "price": 6.5,
+        "unit": "2 for $6.50",
+        "save": 1.0
+      },
+      "status": "needs_source_evidence"
+    },
+    {
+      "retailer": "Coles",
+      "edition": "SA-METRO",
+      "item": {
+        "name": "The Riverina Dairy Truffle Haloumi 160g",
+        "price": 7.0,
+        "unit": "ea",
+        "unit_price": "$43.75/kg"
+      },
+      "status": "needs_source_evidence"
+    },
+    {
+      "retailer": "Coles",
+      "edition": "SA-METRO",
+      "item": {
+        "name": "Coles Finest Truffle Prosciutto 80g or Wagyu Bresaola 70g",
+        "price": 14.0,
+        "unit": "2 for $14",
+        "save": 2.0
+      },
+      "status": "needs_source_evidence"
+    },
+    {
+      "retailer": "Coles",
+      "edition": "SA-METRO",
+      "item": {
+        "name": "Coles Christmas Brandy Baskets 6pk 96g",
+        "price": 6.5,
+        "unit": "ea",
+        "unit_price": "$6.77/100g"
+      },
+      "status": "needs_source_evidence"
+    },
+    {
+      "retailer": "Coles",
+      "edition": "SA-METRO",
+      "item": {
+        "name": "Coles Made Easy Slow Cooked Honey BBQ Beef Bites 500g",
+        "price": 13.0,
+        "was": 15.0,
+        "save": 2.0,
+        "unit": "pk",
+        "unit_price": "$26.00/kg"
+      },
+      "status": "needs_source_evidence"
+    },
+    {
+      "retailer": "Coles",
+      "edition": "SA-METRO",
+      "item": {
+        "name": "Coles Made Easy Slow Cooked Lamb Shoulder in Garlic & Herb Sauce 550g",
+        "price": 14.5,
+        "was": 16.5,
+        "save": 2.0,
+        "unit": "pk",
+        "unit_price": "$26.36/kg"
+      },
+      "status": "needs_source_evidence"
+    },
+    {
+      "retailer": "Coles",
+      "edition": "SA-METRO",
+      "item": {
+        "name": "Coles Made Easy Slow Cooked Beef Stroganoff 500g",
+        "price": 12.0,
+        "was": 14.0,
+        "save": 2.0,
+        "unit": "pk",
+        "unit_price": "$24.00/kg"
+      },
+      "status": "needs_source_evidence"
+    },
+    {
+      "retailer": "Coles",
+      "edition": "SA-METRO",
+      "item": {
+        "name": "Coles Made Easy Slow Cooked Beef Brisket in BBQ Sauce 700g",
+        "price": 14.5,
+        "was": 17.5,
+        "save": 3.0,
+        "unit": "pk",
+        "unit_price": "$20.71/kg"
+      },
+      "status": "needs_source_evidence"
+    },
+    {
+      "retailer": "Coles",
+      "edition": "SA-METRO",
+      "item": {
+        "name": "Coles Made Easy Slow Cooked Texan BBQ Pork Rib Rack 900g",
+        "price": 20.0,
+        "was": 22.0,
+        "save": 2.0,
+        "unit": "pk",
+        "unit_price": "$22.22/kg"
+      },
+      "status": "needs_source_evidence"
+    },
+    {
+      "retailer": "Coles",
+      "edition": "SA-METRO",
+      "item": {
+        "name": "Coles Beechwood Smoked Half Leg Ham",
+        "price": 8.0,
+        "unit": "kg"
+      },
+      "status": "needs_source_evidence"
+    },
+    {
+      "retailer": "Coles",
+      "edition": "SA-METRO",
+      "item": {
+        "name": "Coles Beechwood Double Smoked Half Leg Ham",
+        "price": 13.0,
+        "unit": "kg"
+      },
+      "status": "needs_source_evidence"
+    },
+    {
+      "retailer": "Coles",
+      "edition": "SA-METRO",
+      "item": {
+        "name": "Coles Finest Free Range Triple Smoked Half Leg Ham",
+        "price": 15.5,
+        "unit": "kg"
+      },
+      "status": "needs_source_evidence"
+    },
+    {
+      "retailer": "Kmart",
+      "edition": null,
+      "item": {
+        "name": "Christmas Tree Topper",
+        "price": 12.0,
+        "unit": "ea"
+      },
+      "status": "needs_source_evidence"
+    },
+    {
+      "retailer": "Kmart",
+      "edition": null,
+      "item": {
+        "name": "Reindeer Decoration",
+        "price": 12.0,
+        "unit": "ea"
+      },
+      "status": "needs_source_evidence"
+    },
+    {
+      "retailer": "Kmart",
+      "edition": null,
+      "item": {
+        "name": "Christmas Sack",
+        "price": 5.0,
+        "unit": "ea"
+      },
+      "status": "needs_source_evidence"
+    },
+    {
+      "retailer": "Kmart",
+      "edition": null,
+      "item": {
+        "name": "Christmas Divided Plate / Tumbler Set",
+        "price": 2.5,
+        "unit": "ea"
+      },
+      "status": "needs_source_evidence"
+    },
+    {
+      "retailer": "Kmart",
+      "edition": null,
+      "item": {
+        "name": "Photo Frame Tree Ornament (Gingerbread / Santa)",
+        "price": 2.0,
+        "unit": "ea"
+      },
+      "status": "needs_source_evidence"
+    },
+    {
+      "retailer": "Kmart",
+      "edition": null,
+      "item": {
+        "name": "Novelty Christmas Drinking Jar with Straw",
+        "price": 3.0,
+        "unit": "ea"
+      },
+      "status": "needs_source_evidence"
+    },
+    {
+      "retailer": "Kmart",
+      "edition": null,
+      "item": {
+        "name": "Mini Snowglobe (Gingerbread / Santa)",
+        "price": 2.0,
+        "unit": "ea"
+      },
+      "status": "needs_source_evidence"
+    },
+    {
+      "retailer": "Kmart",
+      "edition": null,
+      "item": {
+        "name": "Santa Shaped Placemat",
+        "price": 2.0,
+        "unit": "ea"
+      },
+      "status": "needs_source_evidence"
+    },
+    {
+      "retailer": "Kmart",
+      "edition": null,
+      "item": {
+        "name": "Gingerbread Hanging Decorations",
+        "price": 2.0,
+        "unit": "ea"
+      },
+      "status": "needs_source_evidence"
+    },
+    {
+      "retailer": "Kmart",
+      "edition": null,
+      "item": {
+        "name": "Christmas Pillowcase",
+        "price": 5.0,
+        "unit": "ea"
+      },
+      "status": "needs_source_evidence"
+    },
+    {
+      "retailer": "Kmart",
+      "edition": null,
+      "item": {
+        "name": "Christmas Decorations ($3 range)",
+        "price": 3.0,
+        "unit": "ea"
+      },
+      "status": "needs_source_evidence"
+    },
+    {
+      "retailer": "Kmart",
+      "edition": null,
+      "item": {
+        "name": "Santa Stop Here Sign / Decorations ($3.50 range)",
+        "price": 3.5,
+        "unit": "ea"
+      },
+      "status": "needs_source_evidence"
+    },
+    {
+      "retailer": "Kmart",
+      "edition": null,
+      "item": {
+        "name": "90cm Christmas Trees",
+        "price": 5.0,
+        "unit": "ea"
+      },
+      "status": "needs_source_evidence"
+    },
+    {
+      "retailer": "Kmart",
+      "edition": null,
+      "item": {
+        "name": "Ceramic Light-Up Decorations (House / Tree)",
+        "price": 5.0,
+        "unit": "ea"
+      },
+      "status": "needs_source_evidence"
+    },
+    {
+      "retailer": "Kmart",
+      "edition": null,
+      "item": {
+        "name": "Santa Claus Countdown Advent Calendar",
+        "price": 10.0,
+        "unit": "ea"
+      },
+      "status": "needs_source_evidence"
+    },
+    {
+      "retailer": "Kmart",
+      "edition": null,
+      "item": {
+        "name": "Bow Divided Food Container",
+        "price": 6.0,
+        "unit": "ea"
+      },
+      "status": "needs_source_evidence"
+    },
+    {
+      "retailer": "Kmart",
+      "edition": null,
+      "item": {
+        "name": "Bow Bathroom Tumbler",
+        "price": 5.0,
+        "unit": "ea"
+      },
+      "status": "needs_source_evidence"
+    },
+    {
+      "retailer": "Kmart",
+      "edition": null,
+      "item": {
+        "name": "Joy Wreath Coir Door Mat",
+        "price": 8.0,
+        "unit": "ea"
+      },
+      "status": "needs_source_evidence"
+    },
+    {
+      "retailer": "Kmart",
+      "edition": null,
+      "item": {
+        "name": "Large Bell Decorations 17cm",
+        "price": 6.0,
+        "unit": "ea"
+      },
+      "status": "needs_source_evidence"
+    },
+    {
+      "retailer": "Kmart",
+      "edition": null,
+      "item": {
+        "name": "Mini Bottle Brush Trees with Lights 2pk",
+        "price": 10.0,
+        "unit": "pk"
+      },
+      "status": "needs_source_evidence"
+    },
+    {
+      "retailer": "Kmart",
+      "edition": null,
+      "item": {
+        "name": "Nutcracker Figures",
+        "price": 12.0,
+        "unit": "ea"
+      },
+      "status": "needs_source_evidence"
+    },
+    {
+      "retailer": "Kmart",
+      "edition": null,
+      "item": {
+        "name": "Christmas Scented Candles / Snowglobe Candles",
+        "price": 10.0,
+        "unit": "ea"
+      },
+      "status": "needs_source_evidence"
+    },
+    {
+      "retailer": "Kmart",
+      "edition": null,
+      "item": {
+        "name": "Glitter Present / Bow Decorations",
+        "price": 10.0,
+        "unit": "ea"
+      },
+      "status": "needs_source_evidence"
+    },
+    {
+      "retailer": "Kmart",
+      "edition": null,
+      "item": {
+        "name": "Festive Tumbler Glasses Set of 6",
+        "price": 12.0,
+        "unit": "set"
+      },
+      "status": "needs_source_evidence"
+    },
+    {
+      "retailer": "Kmart",
+      "edition": null,
+      "item": {
+        "name": "1.82m Unlit Christmas Tree (663 tips)",
+        "price": 39.0,
+        "unit": "ea"
+      },
+      "status": "needs_source_evidence"
+    },
+    {
+      "retailer": "Kmart",
+      "edition": null,
+      "item": {
+        "name": "2.13m Prelit Christmas Tree (476 tips, 150 LED)",
+        "price": 69.0,
+        "unit": "ea"
+      },
+      "status": "needs_source_evidence"
+    },
+    {
+      "retailer": "Kmart",
+      "edition": null,
+      "item": {
+        "name": "1.82m Prelit Christmas Tree (514 tips, 150 LED)",
+        "price": 69.0,
+        "unit": "ea"
+      },
+      "status": "needs_source_evidence"
+    },
+    {
+      "retailer": "Kmart",
+      "edition": null,
+      "item": {
+        "name": "Prelit Battery Operated Trees Set of 3",
+        "price": 99.0,
+        "unit": "set"
+      },
+      "status": "needs_source_evidence"
+    },
+    {
+      "retailer": "Kmart",
+      "edition": null,
+      "item": {
+        "name": "Kingston Prelit Christmas Tree 1.82m (6ft, 602 tips, 150 LED)",
+        "price": 59.0,
+        "unit": "ea"
+      },
+      "status": "needs_source_evidence"
+    },
+    {
+      "retailer": "Kmart",
+      "edition": null,
+      "item": {
+        "name": "Pine Prelit Christmas Tree 1.82m (6ft, 668 tips, 150 LED)",
+        "price": 69.0,
+        "unit": "ea"
+      },
+      "status": "needs_source_evidence"
+    },
+    {
+      "retailer": "Kmart",
+      "edition": null,
+      "item": {
+        "name": "Snowy Prelit Christmas Tree 2.13m (7ft, 741 tips, 200 LED)",
+        "price": 139.0,
+        "unit": "ea"
+      },
+      "status": "needs_source_evidence"
+    },
+    {
+      "retailer": "Kmart",
+      "edition": null,
+      "item": {
+        "name": "Cashmere Prelit Christmas Tree 2.4m (8ft, 1364 tips, 400 LED)",
+        "price": 149.0,
+        "unit": "ea"
+      },
+      "status": "needs_source_evidence"
+    },
+    {
+      "retailer": "Target",
+      "edition": null,
+      "item": {
+        "name": "Giant Bow Tree Topper",
+        "price": 16.0,
+        "unit": "ea"
+      },
+      "status": "needs_source_evidence"
+    },
+    {
+      "retailer": "Target",
+      "edition": null,
+      "item": {
+        "name": "2.13m (7ft) Alaskan Christmas Tree",
+        "price": 129.0,
+        "unit": "ea"
+      },
+      "status": "needs_source_evidence"
+    },
+    {
+      "retailer": "Target",
+      "edition": null,
+      "item": {
+        "name": "Light-Up Glass Christmas Tree (Small)",
+        "price": 8.0,
+        "unit": "ea"
+      },
+      "status": "needs_source_evidence"
+    },
+    {
+      "retailer": "Target",
+      "edition": null,
+      "item": {
+        "name": "Light-Up Glass Christmas Tree (Large)",
+        "price": 12.0,
+        "unit": "ea"
+      },
+      "status": "needs_source_evidence"
+    },
+    {
+      "retailer": "Target",
+      "edition": null,
+      "item": {
+        "name": "Hotel Advent Calendar",
+        "price": 29.0,
+        "unit": "ea"
+      },
+      "status": "needs_source_evidence"
+    },
+    {
+      "retailer": "Target",
+      "edition": null,
+      "item": {
+        "name": "Bow Santa Sack",
+        "price": 8.0,
+        "unit": "ea"
+      },
+      "status": "needs_source_evidence"
+    },
+    {
+      "retailer": "Target",
+      "edition": null,
+      "item": {
+        "name": "2.13m (7ft) Aspen Pre-Lit Christmas Tree",
+        "price": 159.0,
+        "unit": "ea"
+      },
+      "status": "needs_source_evidence"
+    },
+    {
+      "retailer": "Target",
+      "edition": null,
+      "item": {
+        "name": "Traditional Wreath",
+        "price": 16.0,
+        "unit": "ea"
+      },
+      "status": "needs_source_evidence"
+    },
+    {
+      "retailer": "Target",
+      "edition": null,
+      "item": {
+        "name": "Santa Please Stop Here Sign",
+        "price": 12.0,
+        "unit": "ea"
+      },
+      "status": "needs_source_evidence"
+    },
+    {
+      "retailer": "Target",
+      "edition": null,
+      "item": {
+        "name": "Nutcracker Snowglobe",
+        "price": 24.0,
+        "unit": "ea"
+      },
+      "status": "needs_source_evidence"
+    },
+    {
+      "retailer": "Target",
+      "edition": null,
+      "item": {
+        "name": "Santa Mailbox",
+        "price": 16.0,
+        "unit": "ea"
+      },
+      "status": "needs_source_evidence"
+    },
+    {
+      "retailer": "Target",
+      "edition": null,
+      "item": {
+        "name": "Light-Up Bell",
+        "price": 25.0,
+        "unit": "ea"
+      },
+      "status": "needs_source_evidence"
+    },
+    {
+      "retailer": "Target",
+      "edition": null,
+      "item": {
+        "name": "Tabletop Tree",
+        "price": 8.0,
+        "unit": "ea"
+      },
+      "status": "needs_source_evidence"
+    },
+    {
+      "retailer": "Target",
+      "edition": null,
+      "item": {
+        "name": "Light-Up Star Tree Topper",
+        "price": 15.0,
+        "unit": "ea"
+      },
+      "status": "needs_source_evidence"
+    },
+    {
+      "retailer": "Target",
+      "edition": null,
+      "item": {
+        "name": "2.13m (7ft) Forest Pine Pre-Lit Christmas Tree",
+        "price": 149.0,
+        "unit": "ea"
+      },
+      "status": "needs_source_evidence"
+    },
+    {
+      "retailer": "Supercheap Auto",
+      "edition": null,
+      "item": {
+        "name": "ToolPRO 138 Piece Automotive Tool Kit",
+        "price": 169.0,
+        "unit": "ea",
+        "promo": "1/2 Price"
+      },
+      "status": "needs_source_evidence"
+    },
+    {
+      "retailer": "Supercheap Auto",
+      "edition": null,
+      "item": {
+        "name": "Yakima Roof Racks & Accessories",
+        "promo": "25% Off"
+      },
+      "status": "missing_price"
+    },
+    {
+      "retailer": "Supercheap Auto",
+      "edition": null,
+      "item": {
+        "name": "Detailers Favourites Box",
+        "price": 38.99,
+        "after_promo": 64.9,
+        "unit": "ea",
+        "promo": "45% Off"
+      },
+      "status": "needs_source_evidence"
+    },
+    {
+      "retailer": "Supercheap Auto",
+      "edition": null,
+      "item": {
+        "name": "Cloudluk Gold Sheepskin Seat Covers",
+        "price": 229.99,
+        "unit": "ea",
+        "promo": "30% Off"
+      },
+      "status": "needs_source_evidence"
+    },
+    {
+      "retailer": "Supercheap Auto",
+      "edition": null,
+      "item": {
+        "name": "Rip Curl & Skechers Ranges",
+        "promo": "20% Off"
+      },
+      "status": "missing_price"
+    },
+    {
+      "retailer": "Supercheap Auto",
+      "edition": null,
+      "item": {
+        "name": "Sony 6.2\" Apple CarPlay Head Unit",
+        "price": 299.0,
+        "unit": "ea",
+        "promo": "40% Off"
+      },
+      "status": "needs_source_evidence"
+    },
+    {
+      "retailer": "Supercheap Auto",
+      "edition": null,
+      "item": {
+        "name": "Penrite Everyday Full Synthetic 5W-30 & 10W-40 6L Engine Oils",
+        "promo": "20% Off"
+      },
+      "status": "missing_price"
+    },
+    {
+      "retailer": "Supercheap Auto",
+      "edition": null,
+      "item": {
+        "name": "Penrite Anti-Freeze Anti-Boil Concentrate 5L Coolants",
+        "promo": "20% Off"
+      },
+      "status": "missing_price"
+    },
+    {
+      "retailer": "Supercheap Auto",
+      "edition": null,
+      "item": {
+        "name": "Century Hi Performance Automotive & 4WD Batteries",
+        "promo": "15% Off"
+      },
+      "status": "missing_price"
+    },
+    {
+      "retailer": "Supercheap Auto",
+      "edition": null,
+      "item": {
+        "name": "CTEK 12V 5A 8-Stage MXS 5.0 Battery Charger",
+        "price": 154.9,
+        "unit": "ea",
+        "promo": "15% Off"
+      },
+      "status": "needs_source_evidence"
+    },
+    {
+      "retailer": "Supercheap Auto",
+      "edition": null,
+      "item": {
+        "name": "HardKorr 100Ah Deep Cycle Lithium Battery with Discharge & Bluetooth",
+        "price": 349.99,
+        "unit": "ea",
+        "promo": "20% Off"
+      },
+      "status": "needs_source_evidence"
+    },
+    {
+      "retailer": "Supercheap Auto",
+      "edition": null,
+      "item": {
+        "name": "ToolPRO 2.75HP Silenced Air Compressor",
+        "promo": "1/2 Price"
+      },
+      "status": "missing_price"
+    },
+    {
+      "retailer": "Supercheap Auto",
+      "edition": null,
+      "item": {
+        "name": "Penrite Enviro+ GF-5 5W-30 5L Engine Oil",
+        "price": 52.19,
+        "unit": "ea",
+        "promo": "45% Off"
+      },
+      "status": "needs_source_evidence"
+    },
+    {
+      "retailer": "Supercheap Auto",
+      "edition": null,
+      "item": {
+        "name": "Penrite Enviro+ 5W-30 or 5W-40 5L Engine Oils",
+        "promo": "40% Off"
+      },
+      "status": "missing_price"
+    },
+    {
+      "retailer": "Supercheap Auto",
+      "edition": null,
+      "item": {
+        "name": "Turtle Wax Ceramic Hybrid Series Detailing Range",
+        "promo": "30% Off"
+      },
+      "status": "missing_price"
+    },
+    {
+      "retailer": "Supercheap Auto",
+      "edition": null,
+      "item": {
+        "name": "SCA Vehicle Positioning Jack",
+        "price": 138.99,
+        "unit": "ea"
+      },
+      "status": "needs_source_evidence"
+    },
+    {
+      "retailer": "Supercheap Auto",
+      "edition": null,
+      "item": {
+        "name": "Castrol Edge Extended Performance 5L Engine Oils",
+        "promo": "40% Off"
+      },
+      "status": "missing_price"
+    },
+    {
+      "retailer": "Supercheap Auto",
+      "edition": null,
+      "item": {
+        "name": "Renogy Selected Power Stations",
+        "promo": "30% Off"
+      },
+      "status": "missing_price"
+    },
+    {
+      "retailer": "Supercheap Auto",
+      "edition": null,
+      "item": {
+        "name": "Chemical Guys Selected Interior Cleaners",
+        "promo": "20% Off"
+      },
+      "status": "missing_price"
+    },
+    {
+      "retailer": "Supercheap Auto",
+      "edition": null,
+      "item": {
+        "name": "Gator 2K QHD 2-Channel Dash Camera with 1080p FHD Rear Camera + GPS + WiFi",
+        "price": 169.99,
+        "unit": "ea",
+        "promo": "30% Off"
+      },
+      "status": "needs_source_evidence"
+    },
+    {
+      "retailer": "Supercheap Auto",
+      "edition": null,
+      "item": {
+        "name": "NOCO 12V 1000A Boost Plus Lithium Jump Starter",
+        "price": 147.99,
+        "unit": "ea",
+        "promo": "35% Off"
+      },
+      "status": "needs_source_evidence"
+    },
+    {
+      "retailer": "Supercheap Auto",
+      "edition": null,
+      "item": {
+        "name": "Penrite HPR Diesel 10 10W-40 or 15 15W-50 10L Engine Oils",
+        "price": 112.39,
+        "unit": "ea",
+        "promo": "35% Off"
+      },
+      "status": "needs_source_evidence"
+    },
+    {
+      "retailer": "Supercheap Auto",
+      "edition": null,
+      "item": {
+        "name": "Penrite HPR Diesel 5 5W-40 10L Engine Oil",
+        "promo": "35% Off"
+      },
+      "status": "missing_price"
+    },
+    {
+      "retailer": "Supercheap Auto",
+      "edition": null,
+      "item": {
+        "name": "Penrite Enviro+ C3 5W-30, 5W-20 & 0W-20 5L Engine Oils",
+        "price": 68.19,
+        "save": 36.8,
+        "unit": "ea",
+        "promo": "35% Off"
+      },
+      "status": "needs_source_evidence"
+    },
+    {
+      "retailer": "Supercheap Auto",
+      "edition": null,
+      "item": {
+        "name": "Penrite Engine Flush or Diesel Injector Cleaner 375mL",
+        "price": 16.19,
+        "unit": "ea",
+        "promo": "35% Off"
+      },
+      "status": "needs_source_evidence"
+    },
+    {
+      "retailer": "Supercheap Auto",
+      "edition": null,
+      "item": {
+        "name": "Penrite HPR Diesel 20W-60 10L Engine Oil",
+        "price": 105.89,
+        "unit": "ea",
+        "promo": "35% Off"
+      },
+      "status": "needs_source_evidence"
+    },
+    {
+      "retailer": "Supercheap Auto",
+      "edition": null,
+      "item": {
+        "name": "Penrite HPR 50 40W-70 5L Engine Oil",
+        "price": 58.49,
+        "unit": "ea",
+        "promo": "25% Off"
+      },
+      "status": "needs_source_evidence"
+    },
+    {
+      "retailer": "Supercheap Auto",
+      "edition": null,
+      "item": {
+        "name": "Penrite HPR 10 10W-50 5L Engine Oil",
+        "price": 64.99,
+        "unit": "ea",
+        "promo": "35% Off"
+      },
+      "status": "needs_source_evidence"
+    },
+    {
+      "retailer": "Supercheap Auto",
+      "edition": null,
+      "item": {
+        "name": "Penrite HPR 0 0W-30 5L Engine Oil",
+        "price": 75.39,
+        "unit": "ea",
+        "promo": "35% Off"
+      },
+      "status": "needs_source_evidence"
+    },
+    {
+      "retailer": "Supercheap Auto",
+      "edition": null,
+      "item": {
+        "name": "Penrite HPR 15 15W-60 5L Engine Oil",
+        "price": 55.29,
+        "unit": "ea",
+        "promo": "30% Off"
+      },
+      "status": "needs_source_evidence"
+    },
+    {
+      "retailer": "Supercheap Auto",
+      "edition": null,
+      "item": {
+        "name": "Penrite Convoy Diesel 15W-40 10L Engine Oils",
+        "promo": "Everyday Price"
+      },
+      "status": "missing_price"
+    },
+    {
+      "retailer": "Supercheap Auto",
+      "edition": null,
+      "item": {
+        "name": "Penrite Power Steering HPSOL, PAS & LDAS Fluids",
+        "promo": "25% Off"
+      },
+      "status": "missing_price"
+    },
+    {
+      "retailer": "Supercheap Auto",
+      "edition": null,
+      "item": {
+        "name": "Penrite Selected 375mL Additive Fluids",
+        "promo": "20% Off"
+      },
+      "status": "missing_price"
+    },
+    {
+      "retailer": "Supercheap Auto",
+      "edition": null,
+      "item": {
+        "name": "Penrite 10 Tenths Running In 15W-40 5L Engine Oil",
+        "price": 47.99,
+        "unit": "ea",
+        "promo": "20% Off"
+      },
+      "status": "needs_source_evidence"
+    },
+    {
+      "retailer": "Supercheap Auto",
+      "edition": null,
+      "item": {
+        "name": "Penrite 10 Tenths Racing 10 10W-40 or Racing 15 15W-50 5L Engine Oils",
+        "promo": "20% Off"
+      },
+      "status": "missing_price"
+    },
+    {
+      "retailer": "Supercheap Auto",
+      "edition": null,
+      "item": {
+        "name": "Castrol GTX 5L Engine Oils",
+        "promo": "30% Off"
+      },
+      "status": "missing_price"
+    },
+    {
+      "retailer": "Supercheap Auto",
+      "edition": null,
+      "item": {
+        "name": "Castrol Magnatec Diesel 5W-40 5L Engine Oil",
+        "price": 71.39,
+        "unit": "ea",
+        "promo": "30% Off"
+      },
+      "status": "needs_source_evidence"
+    },
+    {
+      "retailer": "Supercheap Auto",
+      "edition": null,
+      "item": {
+        "name": "Castrol Magnatec 10W-40 5L Engine Oil",
+        "price": 53.89,
+        "unit": "ea",
+        "promo": "35% Off"
+      },
+      "status": "needs_source_evidence"
+    },
+    {
+      "retailer": "Supercheap Auto",
+      "edition": null,
+      "item": {
+        "name": "Gulf Western Syn-X 5L Engine Oils",
+        "promo": "Everyday Price"
+      },
+      "status": "missing_price"
+    },
+    {
+      "retailer": "Supercheap Auto",
+      "edition": null,
+      "item": {
+        "name": "Castrol Motorcycle, Gear & Auto Transmission Fluids",
+        "promo": "25% Off"
+      },
+      "status": "missing_price"
+    },
+    {
+      "retailer": "Supercheap Auto",
+      "edition": null,
+      "item": {
+        "name": "Gulf Western Syn-Star C2 0W-30 5L Engine Oil",
+        "promo": "30% Off"
+      },
+      "status": "missing_price"
+    },
+    {
+      "retailer": "Supercheap Auto",
+      "edition": null,
+      "item": {
+        "name": "Gulf Western Hi-Tech Premium 5L or XP 4L 20W-50 Engine Oils",
+        "price": 49.59,
+        "unit": "ea",
+        "promo": "20% Off"
+      },
+      "status": "needs_source_evidence"
+    },
+    {
+      "retailer": "Supercheap Auto",
+      "edition": null,
+      "item": {
+        "name": "Gulf Western Euro Energy 5W-30 5L Engine Oil",
+        "price": 59.19,
+        "unit": "ea",
+        "promo": "25% Off"
+      },
+      "status": "needs_source_evidence"
+    },
+    {
+      "retailer": "Supercheap Auto",
+      "edition": null,
+      "item": {
+        "name": "Gulf Western Selected Bulk 20L Engine Oils",
+        "promo": "20% Off"
+      },
+      "status": "missing_price"
+    },
+    {
+      "retailer": "Supercheap Auto",
+      "edition": null,
+      "item": {
+        "name": "Rislone Selected Problem Solutions Fluids",
+        "promo": "30% Off"
+      },
+      "status": "missing_price"
+    },
+    {
+      "retailer": "Supercheap Auto",
+      "edition": null,
+      "item": {
+        "name": "Rislone Head Gasket Fix 680g",
+        "price": 69.99,
+        "unit": "ea"
+      },
+      "status": "needs_source_evidence"
+    },
+    {
+      "retailer": "Supercheap Auto",
+      "edition": null,
+      "item": {
+        "name": "Gulf Western Gear & Auto Transmission 20L Fluids",
+        "promo": "15% Off"
+      },
+      "status": "missing_price"
+    },
+    {
+      "retailer": "Supercheap Auto",
+      "edition": null,
+      "item": {
+        "name": "Gulf Western Hydraulic, Chain Bar & Premix Coolant 20L Fluids",
+        "promo": "Everyday Price"
+      },
+      "status": "missing_price"
+    },
+    {
+      "retailer": "Supercheap Auto",
+      "edition": null,
+      "item": {
+        "name": "Bendix Ultra Premium Brake Rotors",
+        "promo": "Everyday Price"
+      },
+      "status": "missing_price"
+    },
+    {
+      "retailer": "Supercheap Auto",
+      "edition": null,
+      "item": {
+        "name": "CRC Brakleen Quick Dry 350g",
+        "promo": "Multi Buy"
+      },
+      "status": "missing_price"
+    },
+    {
+      "retailer": "Supercheap Auto",
+      "edition": null,
+      "item": {
+        "name": "Calibre Disc Brake Pads",
+        "price": 59.99,
+        "unit": "ea"
+      },
+      "status": "needs_source_evidence"
+    },
+    {
+      "retailer": "Supercheap Auto",
+      "edition": null,
+      "item": {
+        "name": "Penrite Selected Brake Fluids",
+        "promo": "20% Off"
+      },
+      "status": "missing_price"
+    },
+    {
+      "retailer": "Supercheap Auto",
+      "edition": null,
+      "item": {
+        "name": "K&N Advantage+ Engine Air Filters",
+        "promo": "20% Off"
+      },
+      "status": "missing_price"
+    },
+    {
+      "retailer": "Supercheap Auto",
+      "edition": null,
+      "item": {
+        "name": "K&N Cold Air Intake Kits",
+        "promo": "25% Off"
+      },
+      "status": "missing_price"
+    },
+    {
+      "retailer": "Supercheap Auto",
+      "edition": null,
+      "item": {
+        "name": "Ryco Service Kits",
+        "promo": "10% Off"
+      },
+      "status": "missing_price"
+    },
+    {
+      "retailer": "Supercheap Auto",
+      "edition": null,
+      "item": {
+        "name": "Ryco Cabin Filters",
+        "promo": "20% Off"
+      },
+      "status": "missing_price"
+    },
+    {
+      "retailer": "Supercheap Auto",
+      "edition": null,
+      "item": {
+        "name": "SCA Khaki Seat Cover",
+        "price": 55.99,
+        "after_promo": 69.99,
+        "unit": "ea"
+      },
+      "status": "needs_source_evidence"
+    },
+    {
+      "retailer": "Supercheap Auto",
+      "edition": null,
+      "item": {
+        "name": "SCA Khaki Steering Wheel Cover",
+        "price": 20.79,
+        "after_promo": 25.99,
+        "unit": "ea"
+      },
+      "status": "needs_source_evidence"
+    },
+    {
+      "retailer": "Supercheap Auto",
+      "edition": null,
+      "item": {
+        "name": "SCA Khaki Floor Mats",
+        "price": 39.99,
+        "after_promo": 49.99,
+        "unit": "ea"
+      },
+      "status": "needs_source_evidence"
+    },
+    {
+      "retailer": "Supercheap Auto",
+      "edition": null,
+      "item": {
+        "name": "SCA Slip-on Seat Cover",
+        "price": 18.39,
+        "after_promo": 22.99,
+        "unit": "ea"
+      },
+      "status": "needs_source_evidence"
+    },
+    {
+      "retailer": "Supercheap Auto",
+      "edition": null,
+      "item": {
+        "name": "SCA Flower, Butterfly, Tiger & Dragon Interior Range",
+        "promo": "20% Off"
+      },
+      "status": "missing_price"
+    },
+    {
+      "retailer": "Supercheap Auto",
+      "edition": null,
+      "item": {
+        "name": "Car Crew Selected Organisers & Cushions",
+        "promo": "20% Off"
+      },
+      "status": "missing_price"
+    },
+    {
+      "retailer": "Supercheap Auto",
+      "edition": null,
+      "item": {
+        "name": "Altrex Number Plate Protectors",
+        "price": 54.99,
+        "unit": "ea"
+      },
+      "status": "needs_source_evidence"
+    },
+    {
+      "retailer": "Supercheap Auto",
+      "edition": null,
+      "item": {
+        "name": "Skechers Luxury Cushions",
+        "promo": "20% Off"
+      },
+      "status": "missing_price"
+    },
+    {
+      "retailer": "Supercheap Auto",
+      "edition": null,
+      "item": {
+        "name": "Dashmats",
+        "price": 59.99,
+        "unit": "ea"
+      },
+      "status": "needs_source_evidence"
+    },
+    {
+      "retailer": "Supercheap Auto",
+      "edition": null,
+      "item": {
+        "name": "SCA Leather Look Seat Covers & Steering Wheel Covers",
+        "promo": "20% Off"
+      },
+      "status": "missing_price"
+    },
+    {
+      "retailer": "Supercheap Auto",
+      "edition": null,
+      "item": {
+        "name": "Skechers Pet Hammock",
+        "price": 79.99,
+        "after_promo": 99.99,
+        "unit": "ea"
+      },
+      "status": "needs_source_evidence"
+    },
+    {
+      "retailer": "Supercheap Auto",
+      "edition": null,
+      "item": {
+        "name": "Skechers Pet Barrier",
+        "price": 31.99,
+        "after_promo": 39.99,
+        "unit": "ea"
+      },
+      "status": "needs_source_evidence"
+    },
+    {
+      "retailer": "Supercheap Auto",
+      "edition": null,
+      "item": {
+        "name": "Skechers Pet Seat Box",
+        "price": 39.99,
+        "after_promo": 49.99,
+        "unit": "ea"
+      },
+      "status": "needs_source_evidence"
+    },
+    {
+      "retailer": "Supercheap Auto",
+      "edition": null,
+      "item": {
+        "name": "Skechers Pet Leash",
+        "price": 14.39,
+        "after_promo": 17.99,
+        "unit": "ea"
+      },
+      "status": "needs_source_evidence"
+    },
+    {
+      "retailer": "Supercheap Auto",
+      "edition": null,
+      "item": {
+        "name": "SCA Sports Interior Range",
+        "promo": "20% Off"
+      },
+      "status": "missing_price"
+    },
+    {
+      "retailer": "The Good Guys",
+      "edition": null,
+      "item": {
+        "sku": "BES870SLQ",
+        "name": "Breville The Barista Express - Salted Liquorice",
+        "price": 588,
+        "ends": "2027-01-10",
+        "bonus": "1kg Fresh Beans Gift Pack via redemption"
+      },
+      "status": "needs_source_evidence"
+    },
+    {
+      "retailer": "The Good Guys",
+      "edition": null,
+      "item": {
+        "sku": "NBPB07350AK",
+        "name": "NutriBullet Stainless Steel Flip Portable Blender - Black",
+        "price": 149
+      },
+      "status": "needs_source_evidence"
+    },
+    {
+      "retailer": "The Good Guys",
+      "edition": null,
+      "item": {
+        "sku": "492459-01",
+        "name": "Dyson Supersonic Travel Hair Dryer - Ceramic Pink/Rose Gold",
+        "price": 449
+      },
+      "status": "needs_source_evidence"
+    },
+    {
+      "retailer": "The Good Guys",
+      "edition": null,
+      "item": {
+        "sku": "EN127SAE",
+        "name": "Nespresso Pixie Capsule Coffee Machine & Aeroccino 3 - Silver",
+        "price": 199
+      },
+      "status": "needs_source_evidence"
+    },
+    {
+      "retailer": "The Good Guys",
+      "edition": null,
+      "item": {
+        "sku": "ECAM12122B",
+        "name": "DeLonghi Magnifica Fully Automatic Coffee Machine - Black",
+        "price": 478,
+        "ends": "2026-12-02"
+      },
+      "status": "expired"
+    },
+    {
+      "retailer": "The Good Guys",
+      "edition": null,
+      "item": {
+        "sku": "AFP4580DC",
+        "name": "Sunbeam 10L Alinea Wide Ceramic Air Fryer - Black",
+        "price": 198,
+        "ends": "2026-12-02"
+      },
+      "status": "expired"
+    },
+    {
+      "retailer": "The Good Guys",
+      "edition": null,
+      "item": {
+        "sku": "18001488",
+        "name": "Lavazza A Modo Mio Tiny Coffee Machine - Black + 64 Capsules",
+        "price": 99
+      },
+      "status": "needs_source_evidence"
+    },
+    {
+      "retailer": "The Good Guys",
+      "edition": null,
+      "item": {
+        "sku": "255388",
+        "name": "Skullcandy Hesh 360 Wireless Headphones",
+        "price": 149
+      },
+      "status": "needs_source_evidence"
+    },
+    {
+      "retailer": "The Good Guys",
+      "edition": null,
+      "item": {
+        "sku": "VSD986A",
+        "name": "VS Sassoon 3Q Brilliance Hair Dryer",
+        "price": 98,
+        "ends": "2026-12-02"
+      },
+      "status": "expired"
+    },
+    {
+      "retailer": "The Good Guys",
+      "edition": null,
+      "item": {
+        "sku": "B0FHJ7TKZM / B0G2D1R15Q",
+        "name": "Ring Battery Video Doorbell 2K (Speckled Grey or Matte Mocha)",
+        "price": 75,
+        "ends": "2026-12-02"
+      },
+      "status": "expired"
+    },
+    {
+      "retailer": "The Good Guys",
+      "edition": null,
+      "item": {
+        "sku": "MG89",
+        "name": "Beurer Deep Tissue Massage Gun",
+        "price": 149
+      },
+      "status": "needs_source_evidence"
+    },
+    {
+      "retailer": "The Good Guys",
+      "edition": null,
+      "item": {
+        "sku": "SY-W02243",
+        "name": "Wellcare LED Mirror Speaker",
+        "price": 99
+      },
+      "status": "needs_source_evidence"
+    },
+    {
+      "retailer": "The Good Guys",
+      "edition": null,
+      "item": {
+        "sku": "888507-0100 / 888507-0200",
+        "name": "Bose QuietComfort Earbuds (Black or Smoke White)",
+        "price": 198,
+        "ends": "2026-12-24"
+      },
+      "status": "needs_source_evidence"
+    },
+    {
+      "retailer": "The Good Guys",
+      "edition": null,
+      "item": {
+        "sku": "B09B2RLBCG / B09B2PQHVC",
+        "name": "Amazon Echo Show 5 3rd Gen (Charcoal or White)",
+        "price": 119,
+        "ends": "2026-12-24",
+        "note": "Online only"
+      },
+      "status": "needs_source_evidence"
+    },
+    {
+      "retailer": "The Good Guys",
+      "edition": null,
+      "item": {
+        "sku": "ES-RM3FXK541",
+        "name": "Panasonic Series 500 3-Blade Wet/Dry Shaver",
+        "price": 199
+      },
+      "status": "needs_source_evidence"
+    },
+    {
+      "retailer": "The Good Guys",
+      "edition": null,
+      "item": {
+        "sku": "VSPSQA",
+        "name": "VS Sassoon 5Q Brilliance High Performance Hair Dryer",
+        "price": 109,
+        "ends": "2026-12-02"
+      },
+      "status": "expired"
+    },
+    {
+      "retailer": "The Good Guys",
+      "edition": null,
+      "item": {
+        "sku": "VSLE8100CA",
+        "name": "VS Sassoon DigitalAIRE Wet-to-Dry Styling Wand",
+        "price": 109,
+        "ends": "2026-12-02"
+      },
+      "status": "expired"
+    },
+    {
+      "retailer": "The Good Guys",
+      "edition": null,
+      "item": {
+        "sku": "1013811610 / 1013811611",
+        "name": "SodaStream Fresh Plus Sparkling Water Maker (Black or White)",
+        "price": 179
+      },
+      "status": "needs_source_evidence"
+    },
+    {
+      "retailer": "The Good Guys",
+      "edition": null,
+      "item": {
+        "sku": "1032111610",
+        "name": "SodaStream 60L Gas Cylinder (Swap)",
+        "price": 19,
+        "note": "In store only"
+      },
+      "status": "needs_source_evidence"
+    },
+    {
+      "retailer": "The Good Guys",
+      "edition": null,
+      "item": {
+        "sku": "1132261610",
+        "name": "SodaStream Quick Connect 60L Gas Cylinder",
+        "price": 35
+      },
+      "status": "needs_source_evidence"
+    },
+    {
+      "retailer": "The Good Guys",
+      "edition": null,
+      "item": {
+        "sku": "SKC01BLMAU / SKC01WHMAU",
+        "name": "Smeg Soda Maker (Matte Black or Matte White)",
+        "price": 209,
+        "ends": "2026-12-02"
+      },
+      "status": "expired"
+    },
+    {
+      "retailer": "The Good Guys",
+      "edition": null,
+      "item": {
+        "sku": "BCA800BSS2IAN1 / BCA800BTR2IAN1",
+        "name": "Breville The InFizz Fusion Sparkler (Stainless Steel or Black Truffle)",
+        "price": 198,
+        "ends": "2026-12-12"
+      },
+      "status": "needs_source_evidence"
+    },
+    {
+      "retailer": "The Good Guys",
+      "edition": null,
+      "item": {
+        "sku": "LWA200BSS2IAN1 / LWA200BTR2IAN1",
+        "name": "Breville The AquaStation Hot (Stainless Steel or Black Truffle)",
+        "price": 249,
+        "ends": "2026-12-31"
+      },
+      "status": "needs_source_evidence"
+    },
+    {
+      "retailer": "The Good Guys",
+      "edition": null,
+      "item": {
+        "sku": "LWA600BSS2IAN1",
+        "name": "Breville The AquaStation Ultimate 5-in-1 Station",
+        "price": 999
+      },
+      "status": "needs_source_evidence"
+    },
+    {
+      "retailer": "The Good Guys",
+      "edition": null,
+      "item": {
+        "sku": "1054311",
+        "name": "Brita 8.2L Flow Water Filter Cask - Blue",
+        "price": 99
+      },
+      "status": "needs_source_evidence"
+    },
+    {
+      "retailer": "The Good Guys",
+      "edition": null,
+      "item": {
+        "sku": "ADD6920BK/79",
+        "name": "Philips Reverse Osmosis Pure Mineral Water Station Precision Boiling - Black",
+        "price": 848,
+        "ends": "2026-12-02"
+      },
+      "status": "expired"
+    },
+    {
+      "retailer": "The Good Guys",
+      "edition": null,
+      "item": {
+        "sku": "ADD6921DG/79",
+        "name": "Philips Reverse Osmosis Pure Mineral Water Station Chilled to Boiling - Grey",
+        "price": 1038,
+        "ends": "2026-12-02"
+      },
+      "status": "expired"
+    },
+    {
+      "retailer": "The Good Guys",
+      "edition": null,
+      "item": {
+        "sku": "ADD6922DG/79",
+        "name": "Philips Reverse Osmosis Pure Hot Water Station Shaved Ice to Boiling",
+        "price": 1448,
+        "ends": "2026-12-02"
+      },
+      "status": "expired"
+    },
+    {
+      "retailer": "The Good Guys",
+      "edition": null,
+      "item": {
+        "sku": "GGSSMS2TDC",
+        "name": "Solt 2L Slushie Machine Frozen Drinks Maker",
+        "price": 279
+      },
+      "status": "needs_source_evidence"
+    },
+    {
+      "retailer": "The Good Guys",
+      "edition": null,
+      "item": {
+        "sku": "HPM1100",
+        "name": "Heller Popcorn Maker",
+        "price": 45
+      },
+      "status": "needs_source_evidence"
+    },
+    {
+      "retailer": "The Good Guys",
+      "edition": null,
+      "item": {
+        "sku": "MS-400DCRO",
+        "name": "Breville Milkshake Maker",
+        "price": 88,
+        "ends": "2027-01-16"
+      },
+      "status": "needs_source_evidence"
+    },
+    {
+      "retailer": "The Good Guys",
+      "edition": null,
+      "item": {
+        "sku": "NC300",
+        "name": "Ninja Creami Ice Cream Maker",
+        "price": 248,
+        "ends": "2026-12-30"
+      },
+      "status": "needs_source_evidence"
+    },
+    {
+      "retailer": "The Good Guys",
+      "edition": null,
+      "item": {
+        "sku": "ICE-CMB10RA",
+        "name": "Cuisinart Cool Combo Ice Cream & Snow Cone Maker",
+        "price": 149
+      },
+      "status": "needs_source_evidence"
+    },
+    {
+      "retailer": "The Good Guys",
+      "edition": null,
+      "item": {
+        "sku": "ICE-FD50XA",
+        "name": "Cuisinart Freeze Wand XL",
+        "price": 199
+      },
+      "status": "needs_source_evidence"
+    },
+    {
+      "retailer": "The Good Guys",
+      "edition": null,
+      "item": {
+        "sku": "LWM270BSS2IAN1",
+        "name": "Breville The Sweetheart Classic Waffle Maker - Brushed Stainless Steel",
+        "price": 99
+      },
+      "status": "needs_source_evidence"
+    },
+    {
+      "retailer": "The Good Guys",
+      "edition": null,
+      "item": {
+        "sku": "KP010000GY",
+        "name": "Kenwood My Pizzeria Pizza Oven",
+        "price": 148,
+        "ends": "2026-12-12"
+      },
+      "status": "needs_source_evidence"
+    },
+    {
+      "retailer": "The Good Guys",
+      "edition": null,
+      "item": {
+        "sku": "KBL635",
+        "name": "Kambrook Blitz2Go Active 600mL Blender",
+        "price": 49
+      },
+      "status": "needs_source_evidence"
+    },
+    {
+      "retailer": "The Good Guys",
+      "edition": null,
+      "item": {
+        "sku": "PBT3000BK",
+        "name": "Sunbeam Auto Clean Glass Blender 1.25L",
+        "price": 99
+      },
+      "status": "needs_source_evidence"
+    },
+    {
+      "retailer": "The Good Guys",
+      "edition": null,
+      "item": {
+        "sku": "BC100BK / BC100NV / BC100WH / BC100EM",
+        "name": "Ninja Blast Portable Blender (Black, Denim Blue, White or Forest Green)",
+        "price": 89
+      },
+      "status": "needs_source_evidence"
+    },
+    {
+      "retailer": "The Good Guys",
+      "edition": null,
+      "item": {
+        "sku": "BBL620SST4IAN1",
+        "name": "Breville The Fresh and Furious Blender - Sea Salt",
+        "price": 329
+      },
+      "status": "needs_source_evidence"
+    },
+    {
+      "retailer": "The Good Guys",
+      "edition": null,
+      "item": {
+        "sku": "BBL405",
+        "name": "Breville The Kinetix Twist Blender",
+        "price": 159,
+        "ends": "2026-12-31"
+      },
+      "status": "needs_source_evidence"
+    },
+    {
+      "retailer": "The Good Guys",
+      "edition": null,
+      "item": {
+        "sku": "TB401",
+        "name": "Ninja Detect Power Blending Kitchen System",
+        "price": 249
+      },
+      "status": "needs_source_evidence"
+    },
+    {
+      "retailer": "The Good Guys",
+      "edition": null,
+      "item": {
+        "sku": "BJE220BSS4IAN1",
+        "name": "Breville The Juice Fountain Fresh Compact",
+        "price": 198,
+        "ends": "2027-01-04"
+      },
+      "status": "needs_source_evidence"
+    },
+    {
+      "retailer": "The Good Guys",
+      "edition": null,
+      "item": {
+        "sku": "JC151ANZ",
+        "name": "Ninja NeverClog Cold Press Juicer",
+        "price": 168,
+        "ends": "2026-12-12"
+      },
+      "status": "needs_source_evidence"
+    },
+    {
+      "retailer": "The Good Guys",
+      "edition": null,
+      "item": {
+        "sku": "NBT07400-1009AK",
+        "name": "NutriBullet Turbo Ultimate Pack - Black",
+        "price": 149,
+        "ends": "2026-12-02"
+      },
+      "status": "expired"
+    },
+    {
+      "retailer": "The Good Guys",
+      "edition": null,
+      "item": {
+        "sku": "NBF07202AK",
+        "name": "NutriBullet Power Core Blender Combo",
+        "price": 98,
+        "ends": "2026-12-02"
+      },
+      "status": "expired"
+    },
+    {
+      "retailer": "The Good Guys",
+      "edition": null,
+      "item": {
+        "sku": "NB07200-1210DG",
+        "name": "NutriBullet Select 1200W Mixer",
+        "price": 178,
+        "ends": "2026-12-02"
+      },
+      "status": "expired"
+    },
+    {
+      "retailer": "The Good Guys",
+      "edition": null,
+      "item": {
+        "sku": "NBKS07100",
+        "name": "NutriBullet Smart Touch Triple Prep System",
+        "price": 229,
+        "ends": "2026-12-02"
+      },
+      "status": "expired"
+    },
+    {
+      "retailer": "The Good Guys",
+      "edition": null,
+      "item": {
+        "sku": "NB07150-0704MING / NB07150-0704LN",
+        "name": "NutriBullet 700W Series (Mineral Green or Linen)",
+        "price": 99
+      },
+      "status": "needs_source_evidence"
+    },
+    {
+      "retailer": "The Good Guys",
+      "edition": null,
+      "item": {
+        "sku": "NBJ07500AK",
+        "name": "NutriBullet Cold Press Batch Juicer",
+        "price": 349
+      },
+      "status": "needs_source_evidence"
+    },
+    {
+      "retailer": "The Good Guys",
+      "edition": null,
+      "item": {
+        "name": "ASKO Kitchen Appliances (Dishwashers, Ovens, Cooktops, Rangehoods, Warming Drawers)",
+        "promo": "15% Off",
+        "valid": "2026-12-15 to 2027-01-31"
+      },
+      "status": "future_promotion"
+    },
+    {
+      "retailer": "The Good Guys",
+      "edition": null,
+      "item": {
+        "name": "SMEG Selected Kitchen Appliances",
+        "promo": "Up to 15% Off",
+        "valid": "2026-12-17 to 2027-01-11"
+      },
+      "status": "future_promotion"
+    }
+  ]
+}
