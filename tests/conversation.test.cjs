@@ -6,3 +6,5 @@ test('greetings and sourced guide questions need no model, and injection stays o
 test('dated and stale food prices are not revived by chat',()=>{const p=conversationalReply('Pizza Hut',Date.parse('2026-12-07T01:00:00Z'));assert.equal(p.links.length,1);const stale=conversationalReply('Dominos',Date.parse('2026-12-20T00:00:00Z'));assert(stale.links.every(x=>x.text.startsWith('Recheck current price')));});
 
 test('common conversational introductions resolve to a concise shopping question',()=>{assert.equal(resolveFollowUp('Hi, can you please find me coffee under $10 please','',chosen).prompt,'coffee under $10');});
+
+test('birthday products remain product questions rather than reward guides',()=>{assert.equal(conversationalReply('birthday cake under $10'),null);assert.equal(conversationalReply('birthday candles'),null);});
