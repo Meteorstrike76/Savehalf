@@ -14,7 +14,7 @@ export default function RetailerDirectory({open,onClose}:{open:boolean;onClose:(
   <h2 className="modal-heading">More places to find a deal.</h2>
   <p className="modal-copy">{MORE_RETAILERS.length} retailer entries. Selected retailers also have dated catalogue advertisements or provider snapshots on the Products page. Coverage and freshness vary by retailer; inclusion here does not mean an automated collector is running. Open the official retailer for current local offers, stock and delivery costs.</p>
   <button className="text-button" aria-pressed={requested} onClick={()=>{setRequested(!requested);setGroup('All');setSearch('');}}>Pharmacy, beauty &amp; everyday stores</button>
-  <label className="search-box directory-search"><Search size={18}/><input aria-label="Search more retailers" placeholder="A retailer, category or something you need…" value={search} onChange={e=>setSearch(e.target.value)}/></label>
+  <label className="search-box directory-search"><Search size={18}/><input autoFocus aria-label="Search more retailers" placeholder="A retailer, category or something you need…" value={search} onChange={e=>setSearch(e.target.value)}/></label>
   <div className="directory-groups" aria-label="Retailer categories">{RETAILER_GROUPS.map(g=><button key={g} aria-pressed={g===group} onClick={()=>setGroup(g)}>{g}</button>)}</div>
   <p className="directory-count" role="status">{retailers.length} retailers · discovery only</p>
   <div className="directory-grid">{retailers.map(r=>{
