@@ -42,6 +42,7 @@ import CatalogueProductCard from '@/components/CatalogueProductCard';
 import {uploadedCatalogueItems,uploadedCatalogueCurrent,diverseCatalogueRows} from '@/lib/uploadedCatalogues';
 import CurrentRetailerOffers from '@/components/CurrentRetailerOffers';
 import {PRODUCT_TYPES,productTypes,catalogueDepartment,type ProductType} from '@/lib/productTypes';
+const CatalogueReferences=lazy(()=>import('@/components/CatalogueReferences'));
 const CatalogueAdvertisements=lazy(()=>import('@/components/CatalogueAdvertisements'));
 const RetailerExpansion=lazy(()=>import('@/components/RetailerExpansion'));
 import {MORE_RETAILERS} from '@/lib/moreRetailers';
@@ -180,6 +181,7 @@ function Feed() {
  {tab!=='saved'&&<DeferredSection label="pharmacy catalogue products"><RetailerExpansion search={search} stores={stores} category={category} min={minimum} max={budget} half={half}/></DeferredSection>}
  {tab!=='saved'&&<DeferredSection label="reviewed catalogue imports"><ReviewedImports search={search}/></DeferredSection>}
  {tab!=='saved'&&<DeferredSection label="catalogue advertisements"><CatalogueAdvertisements/></DeferredSection>}
+ {tab!=='saved'&&<DeferredSection label="additional catalogue references"><CatalogueReferences/></DeferredSection>}
  {tab!=='saved'&&<DeferredSection label="retailer community offers"><RetailerOffers search={search}/></DeferredSection>}
  </section><section className="bottom-banner"><div><Bookmark size={24}/><h3>Seen something good? Keep it.</h3><p>Your own shortlist. Ready when you are.</p></div><button className="login" onClick={()=>setTab('saved')}>Your saved finds <ArrowRight size={16}/></button></section>
  <section className="directory-entry"><div><div className="eyebrow">A LITTLE FURTHER AFIELD</div><h2>There’s more out there.</h2><p>Priceline, Chemist Warehouse, IGA, Officeworks and Sephora.<br/>Explore {MORE_RETAILERS.length} retailer entries beyond our collected catalogue.</p></div><button className="hero-button" onClick={()=>setDirectoryOpen(true)}>Explore more stores <ArrowUpRight size={18}/></button></section>

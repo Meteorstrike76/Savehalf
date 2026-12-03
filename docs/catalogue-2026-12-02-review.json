@@ -634,5 +634,7 @@
         "ends": "2026-12-16"
       }
     }
-  ]
+  ],
+  "referenceRowsPublished": 60,
+  "referencePublicationNote": "Held rows are public catalogue references with no unconfirmed prices. Ended and upcoming entries are explicitly labelled."
 }
