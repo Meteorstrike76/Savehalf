@@ -5,3 +5,9 @@
 
 .assistant-turn{border-left:3px solid #87988b;padding:2px 12px;margin:14px 0}.assistant-context{padding:12px;background:#e5eadf;border-radius:10px;overflow-wrap:anywhere}.assistant-conversation{margin:18px 0}.assistant-conversation p{overflow-wrap:anywhere}
 .deal-assistant .assistant-product-visual{float:right;width:76px;height:76px;margin:0 0 8px 10px;border-radius:8px;background:#f3f2ed}.deal-assistant .assistant-product-visual img{float:none;margin:0}.deal-assistant .assistant-product-visual .product-drawing{width:34px;height:34px}.deal-assistant .assistant-product-visual .product-photo-fallback{gap:2px}.deal-assistant .assistant-product-visual .product-photo-label{font-size:9px;text-align:center;line-height:1.2}
+
+/* Compact question chips, scoped away from primary and account actions. */
+.deal-assistant .assistant-starters{gap:6px;margin:12px 0;align-items:center}
+.deal-assistant .assistant-starters>button{flex:0 1 auto;width:auto;max-width:100%;min-height:34px;margin:0;padding:6px 10px;border:1px solid #c5cec5;border-radius:18px;background:#fffdf8;font-size:12px;font-weight:500;line-height:1.35;text-align:left;white-space:normal;overflow-wrap:anywhere}
+.deal-assistant .assistant-starters>button:hover:not(:disabled){background:#e8eee7;border-color:#81978a}
+@media(pointer:coarse){.deal-assistant .assistant-starters>button{min-height:44px}}
