@@ -47,7 +47,7 @@ function boot(url='https://savehalf.vercel.app/?utm_source=private-value',dnt=fa
   assert(s.calls.some(batch=>batch.events.some(e=>e.event==='outbound_click'&&e.entity===product.id)));
   for(const batch of s.calls){assert.equal(batch.keepalive,true);assert.equal(batch.referrerPolicy,'no-referrer');assert.equal(batch.credentials,'omit');assert.equal(batch.auth,'Bearer savehalf-ci-public-fixture');}
   assert(!JSON.stringify(s.calls).includes('private-value'));
- }finally{s.dom.window.close();}
+ }finally{await new Promise(resolve=>setTimeout(resolve,100));s.dom.window.close();}
  const declined=boot();
  try{
   await waitFor(()=>declined.button('No thanks'),'decline choice');
@@ -55,11 +55,11 @@ function boot(url='https://savehalf.vercel.app/?utm_source=private-value',dnt=fa
   declined.dom.window.dispatchEvent(new declined.dom.window.Event('pagehide'));
   assert.equal(declined.calls.length,0);
   assert.equal(declined.dom.window.localStorage.getItem('savehalf-activity-consent-v1'),'no');
- }finally{declined.dom.window.close();}
+ }finally{await new Promise(resolve=>setTimeout(resolve,100));declined.dom.window.close();}
  for(const [url,dnt] of [['https://savehalf.vercel.app/?token_hash=private',false],['https://savehalf.vercel.app/',true],['https://savehalf.vercel.app/admin',false]]){
   const excluded=boot(url,dnt);
   try{await waitFor(()=>excluded.doc.querySelector('input[type="checkbox"]'),'site rendered');assert(!excluded.button('Share anonymous counts'));assert.equal(excluded.calls.length,0);}
-  finally{excluded.dom.window.close();}
+  finally{await new Promise(resolve=>setTimeout(resolve,100));excluded.dom.window.close();}
  }
  console.log('PASS: consent choices, immediate public page event, product and retailer click payloads, keepalive, and auth/admin/privacy exclusions.');
 })().catch(error=>{console.error(error);process.exitCode=1;});

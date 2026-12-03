@@ -15,8 +15,8 @@ export function ActivityConsentPrompt(){
  return <aside className="activity-consent-prompt" aria-label="Optional anonymous activity">
   <div><strong>Help improve SaveHalf</strong><p>Share anonymous counts of page visits and deal clicks? Off unless you choose to share. Change it in the footer anytime.</p></div>
   <div className="activity-consent-actions">
-   <button type="button" onClick={()=>setActivityConsent(true)}>Share anonymous counts</button>
-   <button type="button" onClick={()=>setActivityConsent(false)}>No thanks</button>
+   <button type="button" onClick={()=>{setActivityConsent(true);setChoice('yes');}}>Share anonymous counts</button>
+   <button type="button" onClick={()=>{setActivityConsent(false);setChoice('no');}}>No thanks</button>
   </div>
  </aside>;
 }
