@@ -1,6 +1,7 @@
 export const RETAILER_GROUPS = ['All', 'Food & drink', 'Groceries', 'Tech & office', 'Fashion & sport', 'Home & auto', 'Beauty & care'] as const;
 export type RetailerGroup = typeof RETAILER_GROUPS[number];
 export const MORE_RETAILERS: {name: string; group: Exclude<RetailerGroup, 'All'>; url: string; note: string}[] = [
+ {name:'FoodWorks',group:'Groceries',url:'https://www.foodworks.com.au/',note:'Local supermarket catalogues; choose your participating store and edition'},
  {name:'IGA',group:'Groceries',url:'https://www.iga.com.au/value/',note:'Local catalogue offers; choose your IGA store to confirm prices'},
  {name:'Adore Beauty',group:'Beauty & care',url:'https://www.adorebeauty.com.au/c/specials.html',note:'Beauty specials; check codes, gifts and subscription conditions'},
  {name:'Sephora',group:'Beauty & care',url:'https://www.sephora.com.au/pages/clearance',note:'Beauty markdowns; membership and exclusions may apply'},
@@ -27,9 +28,12 @@ export const MORE_RETAILERS: {name: string; group: Exclude<RetailerGroup, 'All'>
 // These are discovery entries, not admitted catalogue collectors.
 export const REQUESTED_RETAILERS = ['Priceline','Chemist Warehouse','IGA','Officeworks','Sephora'];
 export const RETAILER_COVERAGE: Record<string,{status:string;detail:string;linkAllowed?:boolean}> = {
+ FoodWorks:{status:'Dated catalogue advertisements',detail:'Two reviewed editions are available. Region and membership conditions vary; confirm your local store.'},
+ 'The Good Guys':{status:'Dated catalogue advertisements',detail:'Selected reviewed appliances; individual promotion end dates apply. Confirm checkout prices.'},
+ 'Supercheap Auto':{status:'Dated catalogue advertisements',detail:'Reviewed product and range advertisements; check fitment and exact variants.'},
  Priceline:{status:'Source review pending',detail:'Sale page available; automated collection and reuse permissions need review. Pulse member prices can differ.'},
  'Chemist Warehouse':{status:'Permission required',detail:'Website terms prohibit crawlers and require consent for links. No direct collection is enabled.',linkAllowed:false},
  IGA:{status:'Local-store prices · permission required',detail:'Choose a local store. National prices are not assumed; republication and linking require consent.',linkAllowed:false},
- Officeworks:{status:'Source review pending',detail:'Clearance discovery only. Product-content reuse rights and local stock need confirmation.'},
+ Officeworks:{status:'Dated catalogue advertisements',detail:'Selected reviewed catalogue entries may appear on Products until their printed expiry. Confirm local stock and current pricing.'},
  Sephora:{status:'Source review pending',detail:'No admitted direct collector. Check shade, size, Beauty Pass eligibility and exclusions.'},
 };

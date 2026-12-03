@@ -1,0 +1,110 @@
+{
+  "IGA": {
+    "source": "https://www.iga.com.au/favicon.ico"
+  },
+  "Adore Beauty": {
+    "source": "https://www.adorebeauty.com.au/favicon.ico"
+  },
+  "Sephora": {
+    "image": "/retailer-logos/sephora.svg",
+    "source": "https://www.sephora.com.au/favicon.ico"
+  },
+  "McDonald's": {
+    "source": "https://www.mcdonalds.com/favicon.ico"
+  },
+  "KFC": {
+    "image": "/retailer-logos/kfc.svg",
+    "source": "https://www.kfc.com.au/favicon.ico"
+  },
+  "Hungry Jack's": {
+    "source": "https://www.hungryjacks.com.au/favicon.ico"
+  },
+  "Domino's": {
+    "image": "/retailer-logos/domino-s.svg",
+    "source": "https://www.dominos.com.au/favicon.ico"
+  },
+  "Subway": {
+    "source": "https://order.subway.com/favicon.ico"
+  },
+  "JB Hi-Fi": {
+    "image": "/retailer-logos/jb-hi-fi.svg",
+    "source": "/catalogue-evidence/2026-11-27/page-154.jpg"
+  },
+  "Officeworks": {
+    "image": "/retailer-logos/officeworks.svg",
+    "source": "/catalogue-evidence/2026-11-19/page-128.jpg"
+  },
+  "The Good Guys": {
+    "image": "/retailer-logos/the-good-guys.svg",
+    "source": "/catalogue-evidence/2026-12-02/page-263.jpg"
+  },
+  "Bing Lee": {
+    "image": "/retailer-logos/bing-lee.svg",
+    "source": "https://www.binglee.com.au/favicon.ico"
+  },
+  "Cotton On": {
+    "image": "/retailer-logos/cotton-on.svg",
+    "source": "https://cottonon.com/favicon.ico"
+  },
+  "UNIQLO": {
+    "image": "/retailer-logos/uniqlo.svg",
+    "source": "https://www.uniqlo.com/favicon.ico"
+  },
+  "rebel": {
+    "image": "/retailer-logos/rebel.svg",
+    "source": "https://www.rebelsport.com.au/favicon.ico"
+  },
+  "Kathmandu": {
+    "source": "https://www.kathmandu.com.au/favicon.ico"
+  },
+  "IKEA": {
+    "image": "/retailer-logos/ikea.svg",
+    "source": "https://www.ikea.com/favicon.ico"
+  },
+  "Supercheap Auto": {
+    "image": "/retailer-logos/supercheap-auto.svg",
+    "source": "https://www.supercheapauto.com.au/favicon.ico"
+  },
+  "Bunnings": {
+    "image": "/retailer-logos/bunnings.svg",
+    "source": "https://www.bunnings.com.au/favicon.ico"
+  },
+  "Chemist Warehouse": {
+    "image": "/retailer-logos/chemist-warehouse.svg",
+    "source": "/catalogue-evidence/2026-11-27/page-128.jpg"
+  },
+  "Priceline": {
+    "source": "https://www.priceline.com.au/favicon.ico"
+  },
+  "Coles": {
+    "image": "/retailer-logos/coles.svg",
+    "source": "https://www.coles.com.au/favicon.ico"
+  },
+  "Woolworths": {
+    "image": "/retailer-logos/woolworths.svg",
+    "source": "https://www.woolworths.com.au/favicon.ico"
+  },
+  "Aldi": {
+    "image": "/retailer-logos/aldi.svg",
+    "source": "https://www.aldi.com.au/favicon.ico"
+  },
+  "Big W": {
+    "image": "/retailer-logos/big-w.svg",
+    "source": "https://www.bigw.com.au/favicon.ico"
+  },
+  "Kmart": {
+    "image": "/retailer-logos/kmart.svg",
+    "source": "/catalogue-evidence/2026-12-02/page-58.jpg"
+  },
+  "Target": {
+    "image": "/retailer-logos/target.svg",
+    "source": "https://www.target.com.au/favicon.ico"
+  },
+  "Best & Less": {
+    "source": "https://www.bestandless.com.au/favicon.ico"
+  },
+  "FoodWorks": {
+    "image": "/retailer-logos/foodworks.svg",
+    "source": "/catalogue-evidence/2026-12-02/page-205.jpg"
+  }
+}

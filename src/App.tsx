@@ -1,3 +1,4 @@
+import RetailerBrand from '@/components/RetailerBrand';
 import RetailerProductLink from '@/components/RetailerProductLink';
 import {usePublishedCatalogues} from '@/hooks/usePublishedCatalogues';
 import {reviewedCatalogue} from '@/lib/reviewedCatalogue';
@@ -57,7 +58,7 @@ const DealRadar=lazy(()=>import('@/components/DealRadar'));
 const HouseholdTools=lazy(()=>import('@/components/HouseholdTools'));
 const money = (n:number) => new Intl.NumberFormat('en-AU',{style:'currency',currency:'AUD'}).format(n);
 function readSaved():Deal[] { try {const v=JSON.parse(localStorage.getItem('savehalf-bookmarks-v4') || '[]'); return Array.isArray(v) ? v.filter(d=>typeof d?.id==='string' && typeof d?.title==='string' && typeof d?.discountPrice==='number') : [];} catch {return [];} }
-function StoreLabel({store}:{store:StoreId}) {return <span className="store-label" style={{color:'#17283f'}}>{store==='Woolworths'?'woolworths':store==='Target'?'◎ Target':store==='Aldi'?'ALDI':store}</span>;}
+function StoreLabel({store}:{store:string}) {return <RetailerBrand store={store}/>;}
 const AdminPanel=lazy(()=>import('@/components/AdminPanel'));
 const DealSuggestions=lazy(()=>import('@/components/DealSuggestions'));
 function Feed() {
@@ -151,7 +152,7 @@ function Feed() {
  <button className="load-more" onClick={()=>setDecisionOpen(true)}>Buying decisions · delivery, multibuy & real costs <ArrowRight size={17}/></button>
  <SearchShortcuts filters={browseState} apply={applyBrowse} onWatchlist={()=>setWatchOpen(true)}/>
  {tab!=='saved'&&<a className="retailer-expansion-link" href="#more-retailer-products">Chemist Warehouse, Priceline &amp; Officeworks <ArrowRight size={17}/></a>}
- <section className="retailer-strip" aria-label="Filter by retailer"><div><span>THE STORES YOU KNOW</span><small>All in one place</small></div>{STORE_IDS.map(store=><button key={store} aria-pressed={stores.includes(store)} className={stores.includes(store)?'selected':''} onClick={()=>{setRetailerScope('All');setStores(prev=>prev.includes(store)?prev.filter(x=>x!==store):[...prev,store]);}}><StoreLabel store={store}/></button>)}</section>
+ <section className="retailer-strip" aria-label="Filter by retailer"><div><span>THE STORES YOU KNOW</span><small>All in one place</small></div>{Array.from(new Set<string>([...STORE_IDS,...uploadedCatalogueItems.map(p=>p.store)])).map(store=><button key={store} aria-pressed={retailerScope===store||(retailerScope==='All'&&stores.includes(store as StoreId))} className={retailerScope===store||(retailerScope==='All'&&stores.includes(store as StoreId))?'selected':''} onClick={()=>{if(STORE_IDS.includes(store as StoreId)){setRetailerScope('All');setStores(prev=>prev.includes(store as StoreId)?prev.filter(x=>x!==store):[...prev,store as StoreId]);}else{setRetailerScope(store);setStores([...STORE_IDS]);}setCatalogueLimit(24);}}><StoreLabel store={store}/></button>)}</section>
  <section className="planning-tools" aria-label="Budget tools"><button className="meal-entry" onClick={()=>setWeekOpen(true)}><ChefHat size={23}/><span><b>Plan my week</b><small>Seven dinners. Your budget. One shopping list.</small></span><ArrowRight size={17}/></button><button className="meal-entry" onClick={()=>setMealOpen(true)}><ChefHat size={23}/><span><b>Turn your shop into dinner.</b><small>Cheap recipes, pantry ingredients and where to buy.</small></span><span className="meal-entry-action">{mealFoods.length?`Plan with ${mealFoods.length} foods`:"Plan a cheap meal"} <ArrowRight size={17}/></span></button>
  <button className="eats-entry" onClick={()=>setEatsOpen(true)}><span className="eyebrow">SYDNEY CHEAP EATS</span><span><b>Lunch money, well spent.</b><small>Budget bites, birthday rewards, student discounts and everyday savings.</small></span><ArrowUpRight size={23}/></button>
  </section>
