@@ -15,7 +15,7 @@ test('card visuals distinguish real photos, catalogue crops and category illustr
  const root=createRoot(document.getElementById('root'));
  const Card=exported('CatalogueProductCard'),Image=exported('ProductImage');
  const crop=batch.find(p=>p.id.startsWith('pdf-20261202-')&&p.box.join(',')!=='0,0,1,1');
- const illustrative=batch.find(p=>p.name==='Coles Pavlova 1pk');
+ const illustrative={...batch.find(p=>p.name==='Coles Pavlova 1pk'),box:[0,0,1,1]};
  const find=q=>document.querySelector(q);
  const render=async(type,props)=>React.act(()=>root.render(React.createElement(type,props)));
  const emit=async(el,type)=>React.act(()=>el.dispatchEvent(new dom.window.Event(type)));

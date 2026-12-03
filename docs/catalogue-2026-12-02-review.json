@@ -636,5 +636,15 @@
     }
   ],
   "referenceRowsPublished": 60,
-  "referencePublicationNote": "Held rows are public catalogue references with no unconfirmed prices. Ended and upcoming entries are explicitly labelled."
+  "referencePublicationNote": "Held rows are public catalogue references with no unconfirmed prices. Ended and upcoming entries are explicitly labelled.",
+  "productImageReview": {
+    "rows": 243,
+    "source": "Existing 45 reviewed catalogue pages",
+    "method": "Visually matched product panels; styled scenes and multiple variants retain catalogue context. Prices and observation dates unchanged.",
+    "fallbacks": [
+      "pdf-20261202-6-18",
+      "pdf-20261202-6-19"
+    ],
+    "additionalExistingCrop": "pdf-20261119-128-3"
+  }
 }

@@ -8,7 +8,9 @@ function Fallback({title,category,store,sample=false,label='Image unavailable'}:
  return <div className="product-photo-fallback"><ProductIllustration title={title} category={category} store={store}/>{!sample&&<span className="product-photo-label">{label}</span>}</div>;
 }
 
-export default function ProductImage({imageUrl,...props}:VisualProps&{imageUrl:string|null}){
+export default function ProductImage({imageUrl,externalId,...props}:VisualProps&{imageUrl:string|null;externalId?:string|null}){
+ const reviewed=externalId?.startsWith('reviewed-catalogue:')?uploadedCatalogueItems.find(p=>p.id===externalId.slice('reviewed-catalogue:'.length)):undefined;
+ if(reviewed)return <CatalogueProductVisual key={reviewed.id} item={reviewed}/>;
  const evidence = imageUrl?.match(/^(?:https:\/\/savehalf\.vercel\.app)?(\/catalogue-evidence\/\d{4}-\d{2}-\d{2}\/page-\d+\.jpg)$/)?.[1];
  if(evidence){
   const item=uploadedCatalogueItems.find(p=>p.name===props.title.replace(/ \(per kg\)$/,'')&&p.evidence===evidence);
