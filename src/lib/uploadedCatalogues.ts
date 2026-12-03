@@ -1,4 +1,4 @@
-import batch from '@/data/uploadedCatalogueItems.json';
+import batch from '../data/uploadedCatalogueItems.json';
 export type UploadedCatalogueItem = (typeof batch.rows)[number] & {priceLabel?:string;edition?:string;endDateBasis?:string;startDateBasis?:string;conditionEvidence?:string};
 export const uploadedCatalogueItems = batch.rows;
 function validDay(value:unknown):value is string {

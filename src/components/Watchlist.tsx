@@ -1,10 +1,11 @@
 import {ArrowUpRight,ShoppingBag,Eye} from 'lucide-react';
 import Modal from './Modal';
-import {freshPrice,targetMet,type Watch} from '@/lib/watchlist';
+import {freshPrice,targetMet,type Watch,type WatchProduct} from '@/lib/watchlist';
+import {isStoreId} from '@/lib/stores';
 import type {Deal} from '@/lib/supabase';
 const money=(n:number)=>new Intl.NumberFormat('en-AU',{style:'currency',currency:'AUD'}).format(n);
-type Props={open:boolean;onClose:()=>void;watches:Watch[];busy:boolean;notice:string;refresh:()=>Promise<void>;setTarget:(id:string,target:string)=>void;remove:(deal:Deal)=>void;addToList:(deal:Deal)=>void};
-export default function Watchlist({open,onClose,watches,busy,notice,refresh,setTarget,remove,addToList}:Props){
+type Props={open:boolean;onClose:()=>void;watches:Watch[];busy:boolean;notice:string;refresh:()=>Promise<void>;setTarget:(id:string,target:string)=>void;remove:(deal:WatchProduct)=>void;addToList:(deal:Deal)=>void;onHistory?:(deal:WatchProduct)=>void};
+export default function Watchlist({open,onClose,watches,busy,notice,refresh,setTarget,remove,addToList,onHistory}:Props){
  return <Modal open={open} onClose={onClose} title="My watchlist" wide><div className="eyebrow">YOUR NEXT GOOD FIND</div><h2 className="modal-heading">Worth keeping an eye on.</h2><p className="modal-copy">Up to 50 watches saved on this device. Set a target price; matches appear when you open this panel. Prices refresh at most once every five minutes. No background notifications.</p>
  <div className="watch-summary"><span><Eye size={18}/>{watches.length} watched · {watches.filter(w=>targetMet(w)).length} at target</span><button disabled={busy||!watches.length} onClick={()=>void refresh()}>{busy?'Checking…':'Check collected prices'}</button></div>
  {notice&&<p className="watch-notice" role="status">{notice}</p>}
@@ -15,6 +16,6 @@ export default function Watchlist({open,onClose,watches,busy,notice,refresh,setT
  {w.status==='unavailable'&&<p className="watch-check">No fresh matching variant returned. It may have expired, changed or be unavailable in our coverage.</p>}
  <label className="watch-target">My target (AUD)<input type="number" min="0.01" max="5000" step="0.01" aria-label={`Target price for ${w.deal.title}`} placeholder="Any price" value={w.target} onChange={e=>setTarget(w.deal.id,e.target.value)}/></label>
  {targetMet(w)&&<p className="watch-match">At or below your target · confirm at retailer</p>}
- <div className="watch-actions"><button onClick={()=>addToList(w.deal)}><ShoppingBag size={15}/>Add to list</button>{typeof w.deal.dealUrl==='string'&&/^https:\/\//.test(w.deal.dealUrl)&&w.deal.source!=='sample'&&<a href={w.deal.dealUrl} target="_blank" rel="noopener noreferrer">Check retailer <ArrowUpRight size={14}/></a>}<button onClick={()=>remove(w.deal)} aria-label={`Stop watching ${w.deal.title}`}>Remove</button></div></article>;})}</div>
+ <div className="watch-actions">{isStoreId(w.deal.store)&&!['catalogue-ad','provider'].includes(w.deal.source||'')&&<button onClick={()=>{if(isStoreId(w.deal.store))addToList({...w.deal,store:w.deal.store});}}><ShoppingBag size={15}/>Add to list</button>}{onHistory&&<button onClick={()=>onHistory(w.deal)}>Price chart</button>}{typeof w.deal.dealUrl==='string'&&/^https:\/\//.test(w.deal.dealUrl)&&w.deal.source!=='sample'&&<a href={w.deal.dealUrl} target="_blank" rel="noopener noreferrer">Check retailer <ArrowUpRight size={14}/></a>}<button onClick={()=>remove(w.deal)} aria-label={`Stop watching ${w.deal.title}`}>Remove</button></div></article>;})}</div>
  </Modal>;
 }

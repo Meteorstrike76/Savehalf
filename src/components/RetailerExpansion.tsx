@@ -1,3 +1,4 @@
+import type {Watch,WatchProduct} from '@/lib/watchlist';
 import {useState} from 'react';
 import {ArrowUpRight} from 'lucide-react';
 import ProviderProducts from './ProviderProducts';
@@ -6,7 +7,7 @@ import type {StoreId} from '@/lib/stores';
 const pharmacyStores = ['Chemist Warehouse', 'Priceline'] as const;
 type Selection = 'All pharmacy' | typeof pharmacyStores[number] | 'Officeworks';
 
-export default function RetailerExpansion(props:{search:string;stores:StoreId[];category:string;min:string;max:string;half:boolean}) {
+export default function RetailerExpansion(props:{search:string;stores:StoreId[];category:string;min:string;max:string;half:boolean;onWatch?:(p:WatchProduct)=>void;watches?:Watch[];onHistory?:(p:WatchProduct)=>void}) {
  const [selected,setSelected]=useState<Selection>('All pharmacy');
  const [resetCategory,setResetCategory]=useState(false);
  return <section id="more-retailer-products" className="retailer-expansion" aria-label="Chemist Warehouse, Priceline and Officeworks" tabIndex={-1}>

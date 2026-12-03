@@ -1,0 +1,179 @@
+{
+  "source": "https://pub.libre.net.au/datasets/woolworths-raw-prices/",
+  "license": "https://pub.libre.net.au/datasets/woolworths-raw-prices/LICENSE",
+  "licenseId": "CC0-1.0",
+  "store": "Woolworths",
+  "archiveStore": "1002",
+  "currency": "AUD",
+  "identityNote": "Archive identifies retailer SKU only; historical pack size and product name are not provided. Current names are discovery labels, not proof of an unchanged variant.",
+  "archives": [
+    {
+      "url": "https://pub.libre.net.au/datasets/woolworths-raw-prices/2024-03-09.jsonl.zst",
+      "bytes": 524288,
+      "sha256": "c93a799cc6061493c1381a892aadf64c3c1a000cd0546f077272337d643ec4c0"
+    },
+    {
+      "url": "https://pub.libre.net.au/datasets/woolworths-raw-prices/2024-03-16.jsonl.zst",
+      "bytes": 524288,
+      "sha256": "55e8ec5effc1af537d39d23d0d091b3d35c5382cfeaacd5e9e3d4df34e5fb655"
+    },
+    {
+      "url": "https://pub.libre.net.au/datasets/woolworths-raw-prices/2024-03-23.jsonl.zst",
+      "bytes": 524288,
+      "sha256": "4aff6cb1a4a9cb0cc28bb41e59db36f48379f8f72ec4af13270d7ff9aedb6911"
+    },
+    {
+      "url": "https://pub.libre.net.au/datasets/woolworths-raw-prices/2024-04-06.jsonl.zst",
+      "bytes": 524288,
+      "sha256": "5172e6266645f3a80f028b964db8cda2c4aba5c793ee33d56bb8a99896ed2a29"
+    },
+    {
+      "url": "https://pub.libre.net.au/datasets/woolworths-raw-prices/2024-11-18.jsonl.zst",
+      "bytes": 524288,
+      "sha256": "0e6436b44441ee33beea0b3a18476591c8d90e0f5e67706ecd75be022a9ff4c2"
+    },
+    {
+      "url": "https://pub.libre.net.au/datasets/woolworths-raw-prices/2024-11-23.jsonl.zst",
+      "bytes": 524288,
+      "sha256": "185db0c1ec8b18ef4f80870bb6a9dfb608b7bb2a176b40f01bc3e6a28bb8f124"
+    }
+  ],
+  "products": {
+    "249085": [
+      {
+        "at": 1711196732000,
+        "price": 8.5,
+        "archive": "2024-03-23"
+      },
+      {
+        "at": 1712366593000,
+        "price": 8.5,
+        "archive": "2024-04-06"
+      },
+      {
+        "at": 1731934726000,
+        "price": 8.0,
+        "archive": "2024-11-18"
+      },
+      {
+        "at": 1732320508000,
+        "price": 8.0,
+        "archive": "2024-11-23"
+      }
+    ],
+    "253784": [
+      {
+        "at": 1711196732000,
+        "price": 4.9,
+        "archive": "2024-03-23"
+      },
+      {
+        "at": 1712366593000,
+        "price": 4.9,
+        "archive": "2024-04-06"
+      },
+      {
+        "at": 1731934726000,
+        "price": 4.75,
+        "archive": "2024-11-18"
+      },
+      {
+        "at": 1732320508000,
+        "price": 4.75,
+        "archive": "2024-11-23"
+      }
+    ],
+    "253791": [
+      {
+        "at": 1711196732000,
+        "price": 4.9,
+        "archive": "2024-03-23"
+      },
+      {
+        "at": 1712366593000,
+        "price": 4.9,
+        "archive": "2024-04-06"
+      },
+      {
+        "at": 1731934726000,
+        "price": 4.75,
+        "archive": "2024-11-18"
+      },
+      {
+        "at": 1732320508000,
+        "price": 4.75,
+        "archive": "2024-11-23"
+      }
+    ],
+    "253798": [
+      {
+        "at": 1711196732000,
+        "price": 4.9,
+        "archive": "2024-03-23"
+      },
+      {
+        "at": 1712366593000,
+        "price": 4.9,
+        "archive": "2024-04-06"
+      },
+      {
+        "at": 1731934726000,
+        "price": 4.75,
+        "archive": "2024-11-18"
+      },
+      {
+        "at": 1732320508000,
+        "price": 4.75,
+        "archive": "2024-11-23"
+      }
+    ],
+    "284967": [
+      {
+        "at": 1731934726000,
+        "price": 5.5,
+        "archive": "2024-11-18"
+      },
+      {
+        "at": 1732320509000,
+        "price": 5.5,
+        "archive": "2024-11-23"
+      }
+    ],
+    "918070": [
+      {
+        "at": 1731934734000,
+        "price": 4.0,
+        "archive": "2024-11-18"
+      },
+      {
+        "at": 1732320517000,
+        "price": 4.0,
+        "archive": "2024-11-23"
+      }
+    ],
+    "918681": [
+      {
+        "at": 1731934734000,
+        "price": 3.85,
+        "archive": "2024-11-18"
+      },
+      {
+        "at": 1732320517000,
+        "price": 3.85,
+        "archive": "2024-11-23"
+      }
+    ],
+    "919545": [
+      {
+        "at": 1731934734000,
+        "price": 4.0,
+        "archive": "2024-11-18"
+      },
+      {
+        "at": 1732320517000,
+        "price": 4.0,
+        "archive": "2024-11-23"
+      }
+    ]
+  }
+}
