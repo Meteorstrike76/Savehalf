@@ -105,6 +105,12 @@ html{scroll-behavior:smooth;scroll-padding-top:28px}.wrap{max-width:1320px}.topl
 .current-retailer-offers{padding:clamp(16px,3vw,28px);margin-block:16px 24px;border:1px solid var(--border,#d6d0c3);background:#f5f2e8}
 .current-retailer-offers h2{font-size:clamp(22px,4vw,30px);line-height:1.15;margin:6px 0}
 .current-retailer-offers p{line-height:1.5}
-.current-retailer-offers .radar-card-top span:first-child,.current-retailer-offers .radar-card a{display:inline-flex;align-items:center;gap:6px}
-.current-retailer-offers .radar-card a{text-decoration:underline}
-.current-retailer-offers .radar-grid{margin-top:12px}
+.direct-offer-card-top span:first-child,.direct-offer-card a{display:inline-flex;align-items:center;gap:6px}
+.direct-offer-card a{text-decoration:underline}
+.direct-offer-grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:16px;margin-top:12px}
+.direct-offer-card{display:flex;flex-direction:column;background:#fffdf8;border:1px solid #d8cdbf;padding:clamp(14px,3vw,20px);overflow-wrap:anywhere}
+.direct-offer-card-top{display:flex;justify-content:space-between;gap:12px;font-size:11px;color:#665e55}
+.direct-offer-card h3{font-size:17px;line-height:1.35;margin:8px 0}
+.direct-offer-card small{color:#665e55;margin:5px 0 12px}
+.direct-offer-card a:focus-visible{outline:3px solid #ab422f;outline-offset:3px}
+@media(max-width:700px){.direct-offer-grid{grid-template-columns:1fr}}

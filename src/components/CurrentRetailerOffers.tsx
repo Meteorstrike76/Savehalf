@@ -1,4 +1,4 @@
-import { useEffect, useRef } from 'react';
+import { useEffect, useState } from 'react';
 import { ArrowUpRight, Coffee, Laptop, Shirt, ShoppingBasket, Sofa } from 'lucide-react';
 import { catalogueDate } from '@/lib/browseUx';
 import { currentRetailerOffers, type RetailerOffer } from '@/lib/retailerOffers';
@@ -9,10 +9,10 @@ const icons = {
 } satisfies Record<RetailerOffer['category'], typeof Coffee>;
 
 export default function CurrentRetailerOffers({ now }: { now: number }) {
-  const details = useRef<HTMLDetailsElement>(null);
+  const [expanded, setExpanded] = useState(() => window.location.hash === '#current-retailer-offers');
   useEffect(() => {
     const reveal = () => {
-      if (window.location.hash === '#current-retailer-offers' && details.current) details.current.open = true;
+      if (window.location.hash === '#current-retailer-offers') setExpanded(true);
     };
     reveal();
     window.addEventListener('hashchange', reveal);
@@ -24,13 +24,13 @@ export default function CurrentRetailerOffers({ now }: { now: number }) {
     <span className="eyebrow">FROM RETAILER WEBSITES</span>
     <h2 id="current-retailer-offers-title">Current retailer offers</h2>
     <p>Retailer-advertised prices and promotions, separate from verified product price reductions. Check your store, stock and final price.</p>
-    <details ref={details} className="browse-explainer"><summary>Browse {offers.length} current offers</summary>
-    <div className="radar-grid">
+    <details open={expanded} onToggle={event=>setExpanded(event.currentTarget.open)} className="browse-explainer"><summary>Browse {offers.length} current offers</summary>
+    {expanded && <div className="direct-offer-grid">
       {offers.map(offer => {
         const Icon = icons[offer.category];
         const checked = new Date(offer.checkedAt).toLocaleDateString('en-AU', {timeZone:'Australia/Sydney',day:'numeric',month:'short',year:'numeric'});
-        return <article key={offer.id} className="radar-card">
-          <div className="radar-card-top"><span><Icon size={17} aria-hidden="true"/> {offer.retailer}</span><span>{offer.category}</span></div>
+        return <article key={offer.id} className="direct-offer-card">
+          <div className="direct-offer-card-top"><span><Icon size={17} aria-hidden="true"/> {offer.retailer}</span><span>{offer.category}</span></div>
           <h3>{offer.title}</h3>
           <strong>{offer.priceText}</strong>
           <p>{offer.availability}. {offer.terms}</p>
@@ -38,7 +38,7 @@ export default function CurrentRetailerOffers({ now }: { now: number }) {
           <div><a href={offer.sourceUrl} target="_blank" rel="noopener noreferrer">Check retailer offer<span className="sr-only">: {offer.title} (opens in a new tab)</span> <ArrowUpRight size={14} aria-hidden="true"/></a></div>
         </article>;
       })}
-    </div>
+    </div>}
     </details>
   </section>;
 }
