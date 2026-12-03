@@ -1,0 +1,9 @@
+# Retailer logo sharpness
+
+Replaced 25 bundled logo assets on 4 December 2026. Several previous `.svg` files contained 16–32px PNG favicons. Wrapping them in SVG preserved their low resolution. Current assets use genuine vector paths or native PNGs with sufficient pixels for their rendered size at 3x device density. Raster files are copied from source without enlargement. Wider wordmarks have a 56×28px contain box; symbols retain 28×28px. White artwork has a dark neutral background for contrast.
+
+Each entry in `src/data/retailerLogos.json` records the source, format, native dimensions and layout shape. Content-hashed filenames avoid reusing cached low-resolution files. Retailer names remain visible, images are decorative, and missing/failed assets retain readable initials. Provider product cards now use the shared retailer badge too.
+
+Sources are official retailer headers, published app icons, brand pages or parent-company artwork wherever available. Officeworks uses its official 600px organisation icon. Coles, Woolworths, ALDI, FoodWorks, JB Hi-Fi, UNIQLO, Supercheap Auto and Bunnings use larger official icons. KFC uses the primary mark from its official global brand-assets page. Cotton On uses its own inline header vector. Kmart's vector is from Wikimedia Commons and was checked against the parent's current logo at https://www.wesfarmers.com.au/our-businesses/kmart-group. Target uses parent-company artwork; Bing Lee and Sephora use Wikimedia source files. Source links are recorded per asset. Logos identify retailers; SaveHalf remains independent.
+
+The asset test rejects bitmap wrappers, external SVG resources and raster images that lack the pixels needed for 3x rendering. Browser checks cover narrow layouts, 3x rendering, successful local image loads and provider cards. No paid logo service, new runtime image dependency or product-image changes are included.

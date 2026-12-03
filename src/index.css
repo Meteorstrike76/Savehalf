@@ -119,9 +119,9 @@ html{scroll-behavior:smooth;scroll-padding-top:28px}.wrap{max-width:1320px}.topl
 
 .card-actions:has(>a){flex-wrap:wrap;gap:8px}.card-actions> a{display:inline-flex;align-items:center;min-height:44px;max-width:100%;font-size:12px;text-decoration:underline;overflow-wrap:anywhere}
 
-.retailer-brand{display:inline-flex;align-items:center;gap:8px;vertical-align:middle;line-height:1.3}.retailer-brand img{display:block;width:28px;height:28px;object-fit:contain;flex-shrink:0;border-radius:4px}.retailer-brand-initial{display:inline-grid;place-items:center;width:28px;height:28px;flex-shrink:0;border:1px solid #d7dfd7;border-radius:6px;background:#edf2ed;color:#304c3d;font-size:10px;font-weight:700}.retailer-strip{overflow-x:auto;max-width:100%;justify-content:flex-start;gap:20px}.retailer-strip>button,.retailer-strip>div{flex-shrink:0}.directory-card strong .retailer-brand{font-size:inherit;color:inherit}
+.retailer-brand{max-width:100%;display:inline-flex;align-items:center;gap:8px;vertical-align:middle;line-height:1.3}.retailer-brand img{display:block;width:28px;height:28px;object-fit:contain;flex-shrink:0;border-radius:4px}.retailer-brand-initial{display:inline-grid;place-items:center;width:28px;height:28px;flex-shrink:0;border:1px solid #d7dfd7;border-radius:6px;background:#edf2ed;color:#304c3d;font-size:10px;font-weight:700}.retailer-strip{overflow-x:auto;max-width:100%;justify-content:flex-start;gap:20px}.retailer-strip>button,.retailer-strip>div{flex-shrink:0}.directory-card strong .retailer-brand{font-size:inherit;color:inherit}
 
-.retailer-brand-initial:before{content:attr(data-initials)}
+.retailer-brand[data-shape="wordmark"] img{width:56px}.retailer-brand>span:last-child{min-width:0;overflow-wrap:normal}.retailer-brand-initial:before{content:attr(data-initials)}
 
 /* Recorded-price controls share native form affordances and fit narrow screens. */
 .range-chart{margin-block:20px;padding:18px;background:var(--cream,#f8f6f0);border:1px solid #d5d9d3;border-radius:18px;color:#234238}
