@@ -8,3 +8,9 @@
 .admin-activity button{margin:0!important}.admin-activity .activity-filter-panel p{margin:0!important}
 
 .admin-activity{font-size:13px}.admin-activity button{font-size:12px}.activity-controls label{font-size:11px}.activity-filter-note{font-size:10px!important}.activity-metrics dt{font-size:12px}.activity-metrics small{font-size:10px}.activity-panel-heading h5,.activity-coverage h5{font-size:15px}.activity-panel-heading p{font-size:11px}.activity-table table{font-size:12px}.activity-table th{font-size:11px}.activity-sync{font-size:10px}.activity-timeline strong{font-size:12px}.activity-timeline li span:not(.activity-timeline-dot){font-size:11px}.activity-timeline time{font-size:10px}
+
+.activity-consent-prompt{display:flex;align-items:center;justify-content:space-between;gap:12px 20px;flex-wrap:wrap;padding:12px 16px;margin:12px 0;border:1px solid #bfc6b5;background:#f2f4ec;color:#273425}
+.activity-consent-prompt p{margin:2px 0 0;font-size:.85rem;line-height:1.4}
+.activity-consent-actions{display:flex;gap:8px;flex-wrap:wrap}
+.activity-consent-actions button{appearance:none;border:1px solid #5a6851;background:#fffdf8;color:#263422;padding:7px 10px;min-height:44px;font-size:.85rem;font-weight:600;border-radius:4px}
+.activity-consent-actions button:focus-visible{outline:2px solid #273425;outline-offset:2px}
