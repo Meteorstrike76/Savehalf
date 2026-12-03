@@ -1,3 +1,4 @@
+import {isProviderStore} from './providerCatalog';
 import {promotionCurrent,cataloguePriceCurrent} from './promotionFreshness';
 import type {Deal} from './supabase';
 import {uploadedCatalogueCurrent,type UploadedCatalogueItem} from './uploadedCatalogues';
@@ -9,7 +10,7 @@ export type WatchProduct=Omit<Deal,'store'> & {store:string;catalogueEntry?:Uplo
 export type Watch={deal:WatchProduct;target:string;previousPrice:number|null;status:'fresh'|'unavailable'|'unchecked'|'sample'};
 export function validDeal(d:unknown):d is WatchProduct{
  if(!d||typeof d!=='object')return false;const x=d as WatchProduct;
- return typeof x.id==='string'&&x.id.length<=120&&typeof x.title==='string'&&x.title.length>=3&&x.title.length<=200&&(isStoreId(x.store)||x.source==='catalogue-ad'&&!!x.catalogueEntry&&x.catalogueEntry.store===x.store||x.source==='provider'&&['Chemist Warehouse','Priceline'].includes(x.store))&&CATEGORIES.includes(x.category)&&Number.isFinite(x.discountPrice)&&x.discountPrice>0&&x.discountPrice<=5000;
+ return typeof x.id==='string'&&x.id.length<=120&&typeof x.title==='string'&&x.title.length>=3&&x.title.length<=200&&(isStoreId(x.store)||x.source==='catalogue-ad'&&!!x.catalogueEntry&&x.catalogueEntry.store===x.store||x.source==='provider'&&isProviderStore(x.store))&&CATEGORIES.includes(x.category)&&Number.isFinite(x.discountPrice)&&x.discountPrice>0&&x.discountPrice<=5000;
 }
 export function freshPrice(d:WatchProduct,now=Date.now()){if(d.source==='catalogue-ad'){const p=d.catalogueEntry;return !!p&&typeof p.store==='string'&&typeof p.evidence==='string'&&p.store===d.store&&p.name===d.title&&p.price===d.discountPrice&&uploadedCatalogueCurrent(p,now);}if(d.source==='provider')return !!d.retrievedAt&&providerFresh({source_updated_at:d.lastSeenAt||'',retrieved_at:d.retrievedAt},now);if(d.source==='catalogue')return cataloguePriceCurrent(d,now);return (!d.promotionEndsAt||Date.parse(d.promotionEndsAt)>now)&&promotionCurrent(d.store,d.lastSeenAt,now)&&d.source!=='sample'&&d.source!=='seed'&&d.isActive===true&&typeof d.lastSeenAt==='string'&&Number.isFinite(Date.parse(d.lastSeenAt))&&Date.parse(d.lastSeenAt)<=now&&now-Date.parse(d.lastSeenAt)<=72*3600000;}
 export function watchTargetError(value:string){

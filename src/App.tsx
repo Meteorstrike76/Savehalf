@@ -41,6 +41,7 @@ import Watchlist from '@/components/Watchlist';
 import {useWatchlist} from '@/hooks/useWatchlist';
 import RetailerDirectory from '@/components/RetailerDirectory';
 const RetailerOffers=lazy(()=>import('@/components/RetailerOffers'));
+const AdditionalProviderProducts=lazy(()=>import('@/components/AdditionalProviderProducts'));
 const ProviderProducts=lazy(()=>import('@/components/ProviderProducts'));
 const ReviewedImports=lazy(()=>import('@/components/ReviewedImports'));
 import CatalogueProductCard from '@/components/CatalogueProductCard';
@@ -190,6 +191,7 @@ function Feed() {
  {tab!=='saved'&&!(needsLocalCounts&&facetRows)&&feed.hasMore&&<button className="load-more" disabled={feed.loadingMore} onClick={()=>void feed.loadMore()}>{feed.loadingMore?'Loading…':'Discover more finds'} <ArrowRight size={17}/></button>}
  {tab!=='saved'&&<DeferredSection label="provider catalogue snapshots"><ProviderProducts onWatch={toggleWatch} watches={watch.watches} onHistory={openListingHistory} search={search} stores={stores} category={category} min={minimum} max={budget} half={half}/></DeferredSection>}
  {tab!=='saved'&&<DeferredSection label="pharmacy catalogue products"><RetailerExpansion onWatch={toggleWatch} watches={watch.watches} onHistory={openListingHistory} search={search} stores={stores} category={category} min={minimum} max={budget} half={half}/></DeferredSection>}
+ {tab!=='saved'&&<DeferredSection label="additional provider retailers"><AdditionalProviderProducts onWatch={toggleWatch} watches={watch.watches} onHistory={openListingHistory} search={search} stores={stores} category={category} min={minimum} max={budget} half={half}/></DeferredSection>}
  {tab!=='saved'&&<DeferredSection label="reviewed catalogue imports"><ReviewedImports search={search}/></DeferredSection>}
  {tab!=='saved'&&<DeferredSection label="catalogue advertisements"><CatalogueAdvertisements/></DeferredSection>}
  {tab!=='saved'&&<DeferredSection label="additional catalogue references"><CatalogueReferences/></DeferredSection>}

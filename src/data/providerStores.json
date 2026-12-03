@@ -1,0 +1,12 @@
+{
+ "coles":{"name":"Coles","domain":"coles.com.au"},
+ "woolworths":{"name":"Woolworths","domain":"woolworths.com.au"},
+ "big_w":{"name":"Big W","domain":"bigw.com.au"},
+ "kmart":{"name":"Kmart","domain":"kmart.com.au"},
+ "chemist_warehouse":{"name":"Chemist Warehouse","domain":"chemistwarehouse.com.au"},
+ "priceline":{"name":"Priceline","domain":"priceline.com.au"},
+ "officeworks":{"name":"Officeworks","domain":"officeworks.com.au"},
+ "jb_hifi":{"name":"JB Hi-Fi","domain":"jbhifi.com.au"},
+ "bing_lee":{"name":"Bing Lee","domain":"binglee.com.au"},
+ "the_good_guys":{"name":"The Good Guys","domain":"thegoodguys.com.au"}
+}
