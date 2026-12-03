@@ -15,6 +15,17 @@ export const isConfigured = Boolean(url && key);
 // Placeholder values keep the app renderable (showing a setup notice) when env vars are missing.
 export const supabase = createClient(url || 'http://localhost:54321', key || 'missing-anon-key', {
   auth: { persistSession: true, autoRefreshToken: true, detectSessionInUrl: true },
+  global: {fetch(input,init){
+    const target=new URL(typeof input==='string'?input:input instanceof URL?input.href:input.url);
+    if(url&&target.origin===new URL(url).origin&&target.pathname==='/rest/v1/rpc/record_site_events'&&init?.method==='POST'){
+      // Let the already consented tiny batch complete when the visitor leaves.
+      const headers=new Headers(init.headers);
+      // This aggregate RPC needs no shopper session; send only the public anon API key.
+      headers.set('Authorization',`Bearer ${key}`);
+      return globalThis.fetch(input,{...init,headers,keepalive:true,referrerPolicy:'no-referrer',credentials:'omit'});
+    }
+    return globalThis.fetch(input,init);
+  }},
 });
 
 export interface Deal {
