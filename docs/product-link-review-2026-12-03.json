@@ -1,0 +1,341 @@
+{
+  "reviewedAt": "2026-12-03T05:36:51.915731+00:00",
+  "matchedListings": 56,
+  "variantLinks": 9,
+  "scope": "Product identity links only; catalogue prices and expiry unchanged. Search fallbacks remain for unmatched regional, multi-variant and unavailable pages. HTTP blocks are not bypassed.",
+  "httpChecks": [
+    {
+      "catalogueId": "pdf-20261202-6-0",
+      "url": "https://www.thegoodguys.com.au/breville-the-barista-express-salted-liquorice-bes870slq",
+      "httpCheck": 200,
+      "pageTitle": "Breville Barista Express Salted Liquorice (Black) BES870SLQ"
+    },
+    {
+      "catalogueId": "pdf-20261202-6-1",
+      "url": "https://www.thegoodguys.com.au/nutribullet-stainless-steel-flip-portable-blender-black-nbpb07350ak",
+      "httpCheck": 200,
+      "pageTitle": "NUTRIBULLET Stainless Steel Flip Portable Blender Black NBPB07350AK"
+    },
+    {
+      "catalogueId": "pdf-20261202-6-2",
+      "url": "https://www.thegoodguys.com.au/dyson-supersonic-travel-hair-dryer-ceramic-pink-rose-gold-492459-01",
+      "httpCheck": 200,
+      "pageTitle": "Dyson Supersonic Travel Hair Dryer Ceramic Pink / Rose Gold 492459-01"
+    },
+    {
+      "catalogueId": "pdf-20261202-6-5",
+      "url": "https://www.thegoodguys.com.au/sunbeam-10-litre-alinea-wide-ceramic-air-fryer-black-afp4580dc",
+      "httpCheck": 200,
+      "pageTitle": "Sunbeam 10 Litre Alinea Wide Ceramic Air Fryer Black AFP4580DC"
+    },
+    {
+      "catalogueId": "pdf-20261202-6-7",
+      "url": "https://www.thegoodguys.com.au/skullcandy-hesh-360-wireless-headphones-255388",
+      "httpCheck": 200,
+      "pageTitle": "Skullcandy Hesh 360 Wireless Headphones 255388"
+    },
+    {
+      "catalogueId": "pdf-20261202-6-10",
+      "url": "https://www.thegoodguys.com.au/beurer-deep-tissue-massage-gun-mg89",
+      "httpCheck": 200,
+      "pageTitle": "Beurer Deep Tissue Massage Gun Black MG89"
+    },
+    {
+      "catalogueId": "pdf-20261202-6-12",
+      "url": "https://www.thegoodguys.com.au/bose-quietcomfort-earbuds-888507-0100",
+      "httpCheck": 200,
+      "pageTitle": "Bose QuietComfort Earbuds Black 888507-0100"
+    },
+    {
+      "catalogueId": "pdf-20261202-6-13",
+      "url": "https://www.thegoodguys.com.au/amazon-echo-show-5-3rd-gen-charcoal-b09b2rl8cg",
+      "httpCheck": 200,
+      "pageTitle": "Amazon Echo Show 5 3rd Gen Charcoal (Black) B09B2RL8CG"
+    },
+    {
+      "catalogueId": "pdf-20261202-6-14",
+      "url": "https://www.thegoodguys.com.au/panasonic-series-500-3-blade-wetdry-shaver-3d-flex-head-plus-usb-c-es-rm3fxk541",
+      "httpCheck": 200,
+      "pageTitle": "Panasonic Series 500 3 Blade Wet/Dry Shaver ES-RM3FXK541"
+    },
+    {
+      "catalogueId": "pdf-20261202-6-17",
+      "url": "https://www.thegoodguys.com.au/sodastream-fresh-plus-sparkling-water-maker-black-1013811610",
+      "httpCheck": 200,
+      "pageTitle": "Sodastream Fresh Plus Sparkling Water Maker Black 1013811610"
+    },
+    {
+      "catalogueId": "pdf-20261202-6-19",
+      "url": "https://www.thegoodguys.com.au/sodastream-60-litre-gas-cylinder-new-1132261610",
+      "httpCheck": 200,
+      "pageTitle": "Sodastream Quick Connect 60L Gas Cylinder Pink 1132261610"
+    },
+    {
+      "catalogueId": "pdf-20261202-6-21",
+      "url": "https://www.thegoodguys.com.au/breville-the-infizz-fusion-sparkler-stainless-steel-bca800bss0zan1",
+      "httpCheck": 200,
+      "pageTitle": "Breville The InFizz Fusion Sparkler Stainless Steel (Silver) BCA800BSS0ZAN1"
+    },
+    {
+      "catalogueId": "pdf-20261202-6-22",
+      "url": "https://www.thegoodguys.com.au/breville-the-aquastation-hot-lwa200bss2ian1",
+      "httpCheck": 200,
+      "pageTitle": "Breville the AquaStation\u2122 Hot Brushed Stainless Steel (Silver) LWA200BSS2IAN1"
+    },
+    {
+      "catalogueId": "pdf-20261202-6-23",
+      "url": "https://www.thegoodguys.com.au/breville-the-aquastation-ultimate-lwa800bss2ian1",
+      "httpCheck": 200,
+      "pageTitle": "Breville The AquaStation Ultimate LWA800BSS2IAN1"
+    },
+    {
+      "catalogueId": "pdf-20261202-6-28",
+      "url": "https://www.thegoodguys.com.au/solt-2-litre-slushie-machine-frozen-drinks-maker-ggssms2tdc",
+      "httpCheck": 200,
+      "pageTitle": "Solt 2 Litre Slushie Machine Frozen Drinks Maker GGSSMS2TDC"
+    },
+    {
+      "catalogueId": "pdf-20261202-6-29",
+      "url": "https://www.thegoodguys.com.au/heller-popcorn-maker-hpm1100",
+      "httpCheck": 200,
+      "pageTitle": "Heller Popcorn Maker White HPM1100"
+    },
+    {
+      "catalogueId": "pdf-20261202-6-30",
+      "url": "https://www.thegoodguys.com.au/breville-milkshake-maker-ms400dcro",
+      "httpCheck": 200,
+      "pageTitle": "Breville Milkshake Maker Stainless Steel (Silver) MS400DCRO"
+    },
+    {
+      "catalogueId": "pdf-20261202-6-31",
+      "url": "https://www.thegoodguys.com.au/ninja-creami-ice-cream-maker-nc300",
+      "httpCheck": 200,
+      "pageTitle": "Ninja Creami Ice Cream Maker Cloud Silver NC300"
+    },
+    {
+      "catalogueId": "pdf-20261202-6-32",
+      "url": "https://www.thegoodguys.com.au/cuisinart-cool-combo-ice-cream-and-snow-cone-maker-ice-cmb10xa",
+      "httpCheck": 200,
+      "pageTitle": "Cuisinart Cool Combo Ice Cream &amp; Snow Cone Maker ICE-CMB10XA"
+    },
+    {
+      "catalogueId": "pdf-20261202-6-33",
+      "url": "https://www.thegoodguys.com.au/cuisinart-freeze-wand-xl-ice-fd50xa",
+      "httpCheck": 200,
+      "pageTitle": "Cuisinart Freeze Wand XL ICE-FD50XA"
+    },
+    {
+      "catalogueId": "pdf-20261202-6-34",
+      "url": "https://www.thegoodguys.com.au/breville-the-sweetheart-classic-waffle-maker-brushed-stainless-steel-lwm270bss2ian1",
+      "httpCheck": 200,
+      "pageTitle": "Breville The Sweetheart Classic Waffle Maker Brushed Stainless Steel LWM270BSS2IAN1"
+    },
+    {
+      "catalogueId": "pdf-20261202-6-35",
+      "url": "https://www.thegoodguys.com.au/kenwood-my-pizzeria-pizza-oven-kpo10000gy",
+      "httpCheck": 200,
+      "pageTitle": "Kenwood My Pizzeria Pizza Oven KPO10000GY"
+    },
+    {
+      "catalogueId": "pdf-20261202-6-36",
+      "url": "https://www.thegoodguys.com.au/kambrook-blitz2go-active-kbl63sil",
+      "httpCheck": 200,
+      "pageTitle": "Kambrook BLITZ2GO Active Blender Silver KBL63SIL"
+    },
+    {
+      "catalogueId": "pdf-20261202-6-37",
+      "url": "https://www.thegoodguys.com.au/sunbeam-auto-clean-glass-blender-pbt3000bk",
+      "httpCheck": 200,
+      "pageTitle": "Sunbeam Auto Clean Blender Black PBT3000BK"
+    },
+    {
+      "catalogueId": "pdf-20261202-6-38",
+      "url": "https://www.thegoodguys.com.au/ninja-blast-portable-blender-denim-blue-bc100nv",
+      "httpCheck": 200,
+      "pageTitle": "Ninja Blast Portable Blender Denim Blue BC100NV"
+    },
+    {
+      "catalogueId": "pdf-20261202-6-39",
+      "url": "https://www.thegoodguys.com.au/breville-the-fresh-and-furious-blender-sea-salt-bbl620sst4ian1",
+      "httpCheck": 200,
+      "pageTitle": "Breville The Fresh And Furious Blender Sea Salt BBL620SST4IAN1"
+    },
+    {
+      "catalogueId": "pdf-20261202-6-40",
+      "url": "https://www.thegoodguys.com.au/breville-the-kinetix-twist-blender-bbl405",
+      "httpCheck": 200,
+      "pageTitle": "Breville The Kinetix Twist Blender Stainless Steel (Silver) BBL405"
+    },
+    {
+      "catalogueId": "pdf-20261202-6-41",
+      "url": "https://www.thegoodguys.com.au/ninja-detect-power-blending-kitchen-system-tb401",
+      "httpCheck": 200,
+      "pageTitle": "Ninja Detect Power Blending Kitchen System Black TB401"
+    },
+    {
+      "catalogueId": "pdf-20261202-6-42",
+      "url": "https://www.thegoodguys.com.au/breville-the-juice-fountain-fresh-compact-bje220bss4ian1",
+      "httpCheck": 200,
+      "pageTitle": "Breville The Juice Fountain Fresh Compact BJE220BSS4IAN1"
+    },
+    {
+      "catalogueId": "pdf-20261202-6-43",
+      "url": "https://www.thegoodguys.com.au/ninja-neverclog-cold-press-juicer-jc151anz",
+      "httpCheck": 200,
+      "pageTitle": "Ninja NEVERCLOG Cold Press Juicer Machine Grey JC151ANZ"
+    },
+    {
+      "catalogueId": "pdf-20261202-6-48",
+      "url": "https://www.thegoodguys.com.au/nutribullet-700w-series-mineral-green-nb07150-0704mng",
+      "httpCheck": 200,
+      "pageTitle": "NUTRIBULLET 700W Series Mineral Green NB07150-0704MNG"
+    },
+    {
+      "catalogueId": "pdf-20261202-6-49",
+      "url": "https://www.thegoodguys.com.au/nutribullet-cold-press-batch-juicer-nbj07500ak",
+      "httpCheck": 200,
+      "pageTitle": "NUTRIBULLET Cold Press Batch Juicer NBJ07500AK"
+    },
+    {
+      "catalogueId": "pdf-20261202-2-0",
+      "url": "https://www.coles.com.au/product/coles-pavlova-1-pack-1534306",
+      "httpCheck": 200,
+      "pageTitle": ""
+    },
+    {
+      "catalogueId": "pdf-20261202-2-3",
+      "url": "https://www.coles.com.au/product/coles-beechwood-smoked-full-leg-ham-approx.-9kg-5850830",
+      "httpCheck": 200,
+      "pageTitle": ""
+    },
+    {
+      "catalogueId": "pdf-20261202-2-20",
+      "url": "https://www.coles.com.au/product/coles-mini-vol-au-vents-80g-5335695",
+      "httpCheck": 200,
+      "pageTitle": ""
+    },
+    {
+      "catalogueId": "pdf-20261202-2-22",
+      "url": "https://www.coles.com.au/product/coles-finest-balsamic-vinegar-of-modena-250ml-1503754",
+      "httpCheck": 200,
+      "pageTitle": ""
+    },
+    {
+      "catalogueId": "pdf-20261202-2-24",
+      "url": "https://www.coles.com.au/product/coles-charcuterie-christmas-wreath-600g-2024815",
+      "httpCheck": 200,
+      "pageTitle": ""
+    },
+    {
+      "catalogueId": "pdf-20261202-2-25",
+      "url": "https://www.coles.com.au/product/coles-finest-garlic-prawn-arancini-400g-2025625",
+      "httpCheck": 200,
+      "pageTitle": ""
+    },
+    {
+      "catalogueId": "pdf-20261202-2-30",
+      "url": "https://www.coles.com.au/product/coles-christmas-brandy-baskets-96g-8094529",
+      "httpCheck": 200,
+      "pageTitle": ""
+    },
+    {
+      "catalogueId": "pdf-20261202-2-31",
+      "url": "https://www.coles.com.au/product/coles-made-easy-slow-cooked-honey-bbq-beef-bites-500g-1048749",
+      "httpCheck": 200,
+      "pageTitle": ""
+    },
+    {
+      "catalogueId": "pdf-20261202-2-32",
+      "url": "https://www.coles.com.au/product/coles-made-easy-slow-cooked-lamb-shoulder-with-garlic-and-herb-550g-7085602",
+      "httpCheck": 200,
+      "pageTitle": ""
+    },
+    {
+      "catalogueId": "pdf-20261202-2-33",
+      "url": "https://www.coles.com.au/product/coles-made-easy-beef-stroganoff-with-creamy-sauce-500g-6413681",
+      "httpCheck": 200,
+      "pageTitle": ""
+    },
+    {
+      "catalogueId": "pdf-20261202-2-34",
+      "url": "https://www.coles.com.au/product/coles-made-easy-slow-cooked-beef-brisket-700g-6413660",
+      "httpCheck": 200,
+      "pageTitle": ""
+    },
+    {
+      "catalogueId": "pdf-20261202-2-35",
+      "url": "https://www.coles.com.au/product/coles-made-easy-slow-cooked-texan-bbq-pork-rib-rack-900g-1747952",
+      "httpCheck": 200,
+      "pageTitle": ""
+    },
+    {
+      "catalogueId": "pdf-20261202-2-28",
+      "url": "https://www.coles.com.au/product/the-riverina-dairy-haloumi-truffle-160g-2031785",
+      "httpCheck": 200,
+      "pageTitle": ""
+    },
+    {
+      "catalogueId": "pdf-20261202-2-36",
+      "url": "https://www.coles.com.au/product/coles-beechwood-smoked-half-leg-ham-approx.-4.5kg-5850895",
+      "httpCheck": 200,
+      "pageTitle": ""
+    },
+    {
+      "catalogueId": "pdf-20261202-2-37",
+      "url": "https://www.coles.com.au/product/coles-beechwood-double-smoked-half-leg-ham-approx.-5kg-9956355",
+      "httpCheck": 200,
+      "pageTitle": ""
+    },
+    {
+      "catalogueId": "pdf-20261202-2-38",
+      "url": "https://www.coles.com.au/product/coles-finest-free-range-triple-smoked-half-leg-ham-approx.-4kg-6085742",
+      "httpCheck": 200,
+      "pageTitle": ""
+    },
+    {
+      "catalogueId": "pdf-20261202-3-28",
+      "url": "https://www.kmart.com.au/product/1.82m-%286ft.%29-kingston-prelit-christmas-tree-43750634/",
+      "httpCheck": 403
+    },
+    {
+      "catalogueId": "pdf-20261202-3-30",
+      "url": "https://www.kmart.com.au/product/2.13m-%287ft.%29-snowy-prelit-christmas-tree-43750672/",
+      "httpCheck": "not-retried-after-retailer-block"
+    },
+    {
+      "catalogueId": "pdf-20261202-5-0",
+      "url": "https://www.supercheapauto.com.au/p/toolpro-toolpro-automotive-tool-kit-138-piece-series-ii/697977.html",
+      "httpCheck": 200,
+      "pageTitle": "ToolPRO Automotive Tool Kit 138 Piece Series II | Supercheap Auto"
+    },
+    {
+      "catalogueId": "pdf-20261202-5-9",
+      "url": "https://www.supercheapauto.com.au/p/ctek-ctek-battery-charger-12v-5-amp-8-stage---mxs5.0/740668.html",
+      "httpCheck": 200,
+      "pageTitle": "CTEK Battery Charger 12V 5 Amp 8 Stage - MXS5.0 | Supercheap Auto"
+    },
+    {
+      "catalogueId": "pdf-20261119-128-3",
+      "url": "https://www.officeworks.com.au/shop/officeworks/p/pago-ash-chair-black-paashbk",
+      "httpCheck": 200,
+      "pageTitle": "Pago Ash Office Chair Black | Officeworks"
+    }
+  ],
+  "additionalPrimaryPages": [
+    {
+      "catalogueId": "pdf-20261202-3-29",
+      "url": "https://www.kmart.com.au/product/1.82m-%286ft.%29-pine-prelit-christmas-tree-43750641/",
+      "verification": "Official retailer web retrieval or indexed product page"
+    },
+    {
+      "catalogueId": "pdf-20261202-4-0",
+      "url": "https://www.target.com.au/p/anko-giant-bow-tree-topper-red/72952320",
+      "verification": "Official retailer web retrieval or indexed product page"
+    },
+    {
+      "catalogueId": "pdf-20261202-4-13",
+      "url": "https://www.target.com.au/p/anko-battery-operated-led-light-up-star-tree-topper/72952399",
+      "verification": "Official retailer web retrieval or indexed product page"
+    }
+  ]
+}
