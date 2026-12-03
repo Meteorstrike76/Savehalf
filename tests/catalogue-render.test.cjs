@@ -1,6 +1,6 @@
 const test=require('node:test'),assert=require('node:assert/strict'),vm=require('node:vm');
 const {JSDOM}=require('jsdom'),React=require('react'),{createRoot}=require('react-dom/client');
-const code=require('esbuild').buildSync({entryPoints:['src/components/CatalogueAdvertisements.tsx'],tsconfig:'tsconfig.app.json',bundle:true,write:false,platform:'node',format:'cjs',external:['react','react/*']}).outputFiles[0].text;
+const code=require('esbuild').buildSync({entryPoints:['src/components/CatalogueAdvertisements.tsx'],tsconfig:'tsconfig.app.json',bundle:true,write:false,loader:{'.css':'empty'},platform:'node',format:'cjs',external:['react','react/*','react-dom','react-dom/*']}).outputFiles[0].text;
 test('actual catalogue component renders attributed source prices and hides expired rows while open',async()=>{
  const dom=new JSDOM('<div id="root"></div>',{url:'https://savehalf.test',pretendToBeVisual:true});
  const saved={window:global.window,document:global.document,IS_REACT_ACT_ENVIRONMENT:global.IS_REACT_ACT_ENVIRONMENT};
