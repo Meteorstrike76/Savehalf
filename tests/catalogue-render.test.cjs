@@ -9,7 +9,7 @@ test('actual catalogue component renders attributed source prices and hides expi
  class Clock extends Date{static now(){return now;}}
  const ad={id:'Coles:123',store:'Coles',name:'Source product fixture',advertised_price:'15.00',price_text:'$15.00',image_url:null,source_url:'https://www.catalogueoffers.com.au/view/offers/coles-catalogue-1?offer=123#page=2',reference_price_text:'$22.00',region:null,valid_from_date:'2026-11-11',valid_through_date:'2026-11-17',visible_from:'2026-11-11T12:00:00Z',expires_at:'2026-11-17T10:00:00Z',checked_at:'2026-11-14T11:00:00Z',notice:'Confirm the price at checkout.'};
  const m={exports:{}};
- vm.runInNewContext(code,{module:m,exports:m.exports,require,Date:Clock,Number,URL,Set,AbortController,window:dom.window,document:dom.window.document,setTimeout,clearTimeout,setInterval:fn=>{tick=fn;return 1;},clearInterval(){},fetch:async()=>({ok:true,headers:new Headers(),text:async()=>JSON.stringify({schema_version:1,source:'CatalogueOffers',ads:[ad]})})});
+ vm.runInNewContext(code,{module:m,exports:m.exports,require,Date:Clock,Number,URL,URLSearchParams,Set,AbortController,window:dom.window,document:dom.window.document,setTimeout,clearTimeout,setInterval:fn=>{tick=fn;return 1;},clearInterval(){},fetch:async()=>({ok:true,headers:new Headers(),text:async()=>JSON.stringify({schema_version:1,source:'CatalogueOffers',ads:[ad]})})});
  const root=createRoot(dom.window.document.getElementById('root'));
  try{
   await React.act(async()=>{root.render(React.createElement(m.exports.default));await new Promise(resolve=>setTimeout(resolve,0));});
