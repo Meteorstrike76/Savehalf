@@ -5,3 +5,16 @@
 @media(prefers-reduced-motion:reduce){.weekly-meal-plan *{scroll-behavior:auto;transition:none!important}}
 
 @media(max-width:760px){.planner-summary{display:block;order:-1;padding:12px 16px}.planner-summary dl{display:flex;gap:32px}.planner-summary dl>div{border:0;padding:0}.planner-summary dl>div:nth-child(n+3),.planner-summary h4,.planner-summary>.planner-kicker,.planner-summary-note,.planner-target,.planner-summary-status{display:none}.planner-summary dd{font-size:18px;margin-top:2px}.planner-summary dt{font-size:12px}}
+/* The planner has its own roomy surface, including when launched from chat. */
+[data-modal-title="Plan my week"]{width:min(1120px,100%);max-width:1120px!important;scrollbar-gutter:stable}
+.weekly-meal-plan{container-type:inline-size;min-width:0}
+.weekly-meal-plan .weekly-days{grid-template-columns:repeat(2,minmax(0,1fr));align-items:start}
+.weekly-meal-plan .weekly-days>li{min-width:0;overflow-wrap:anywhere;padding:12px}
+.weekly-meal-plan .recipe-illustration{display:block;margin:0 0 12px}
+.weekly-meal-plan .recipe-illustration img{display:block;float:none;width:100%;height:auto;aspect-ratio: 4 / 3;object-fit:cover;border-radius:10px;margin:0}
+.weekly-meal-plan .recipe-illustration>span{display:block;color:#526057;font-size:11px;font-weight:400;margin-top:5px;line-height:1.4}
+.weekly-meal-plan .weekly-days details{border:0;padding:0}
+.weekly-meal-plan .weekly-days details>ol{padding-left:24px;list-style:decimal}
+.weekly-meal-plan .weekly-days details>ul{padding-left:20px;list-style:disc}
+@container(max-width:760px){.planner-layout{grid-template-columns:minmax(0,1fr)}.planner-summary{order:-1}.weekly-meal-plan .weekly-days{grid-template-columns:minmax(0,1fr)}}
+@media(max-width:400px){.weekly-meal-plan .planner-hero{padding-right:0}.weekly-meal-plan .planner-summary dl{gap:16px}}
