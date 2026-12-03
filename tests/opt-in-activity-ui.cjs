@@ -11,6 +11,7 @@ const product={id:'11111111-1111-4111-8111-111111111111',title:'Fixture Headphon
 function boot(url='https://savehalf.vercel.app/?utm_source=private-value',dnt=false){
  const calls=[];
  const dom=new JSDOM(html,{url, runScripts:'dangerously',pretendToBeVisual:true,virtualConsole:new VirtualConsole(),beforeParse(w){
+  w.IntersectionObserver=class{observe(){}unobserve(){}disconnect(){}};
   Object.assign(w,{Headers,Request,Response,AbortSignal,fetch:async(input,init)=>{
    const endpoint=new URL(String(input));
    let data=[];
@@ -35,7 +36,7 @@ function boot(url='https://savehalf.vercel.app/?utm_source=private-value',dnt=fa
   assert.equal(s.calls.length,0);
   s.button('Share anonymous counts').click();
   await waitFor(()=>s.calls.some(batch=>batch.events.some(e=>e.event==='page_view')),'opted-in page view');
-  assert(!s.button('Share anonymous counts'));
+  await waitFor(()=>!s.button('Share anonymous counts'),'consent prompt dismissed');
   await waitFor(()=>s.doc.querySelector('[aria-label="View Fixture Headphones"]'),'collected product');
   s.doc.querySelector('[aria-label="View Fixture Headphones"]').click();
   await waitFor(()=>s.doc.querySelector('[data-modal-title="Product details"] a[href*="bigw.com.au"]'),'product retailer link');
