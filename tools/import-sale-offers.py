@@ -53,7 +53,7 @@ def compile_batch(directory, observed_at):
             return
         if previous is not None and (not isinstance(previous, (int, float)) or not price < previous <= 10000):
             return
-        candidates.append(dict(id='sale-' + hashlib.sha256((store + '|' + (item_url or title_key(name))).encode()).hexdigest()[:20], store=store, name=name, price=price, referencePrice=previous, referenceLabel=reference_label, imageUrl=image, productUrl=item_url, evidence=source, sourceLabel=source_name, sourceKind='web', validFrom=start or checked.date().isoformat(), validTo=end, checkedAt=source_observed_at, region='Unverified', unit='each', bucket=bucket, notice='Source-reported sale price. Confirm exact pack, local stock, eligibility and checkout price with the retailer. ' + ('Reference price is as reported by the source; its historical basis is not independently verified.' if previous else 'No previous price is asserted.')))
+        candidates.append(dict(id='sale-' + hashlib.sha256((store + '|' + (item_url or title_key(name))).encode()).hexdigest()[:20], store=store, name=name, price=price, referencePrice=previous, referenceLabel=reference_label, imageUrl=image, productUrl=item_url, evidence=source, sourceLabel=source_name, sourceKind='web', validFrom=start or checked.date().isoformat(), validTo=end, checkedAt=source_observed_at, region='Unverified', unit='advertised', bucket=bucket, notice='Source-reported sale price. Confirm exact pack, local stock, eligibility and checkout price with the retailer. ' + ('Reference price is as reported by the source; its historical basis is not independently verified.' if previous else 'No previous price is asserted.')))
 
     def read(name, url):
         nonlocal source_observed_at

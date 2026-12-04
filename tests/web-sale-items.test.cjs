@@ -3,7 +3,7 @@ const batch=require('../src/data/webSaleItems.json');
 const m={exports:{}};vm.runInNewContext(esbuild.buildSync({entryPoints:['src/lib/uploadedCatalogues.ts'],bundle:true,write:false,format:'cjs',platform:'node'}).outputFiles[0].text,{module:m,exports:m.exports,require,Date,Number,Intl,URL});
 const current=m.exports.uploadedCatalogueCurrent;
 test('420 new sale observations have five retailers, source links and target categories',()=>{
- assert.equal(batch.rows.length,420);assert.equal(new Set(batch.rows.map(p=>p.id)).size,420);assert(new Set(batch.rows.map(p=>p.name.toLowerCase())).size>=300);
+ assert.equal(batch.rows.length,420);assert(m.exports.uploadedCatalogueItems.filter(p=>p.sourceKind==='web').every(p=>p.unit==='advertised'));assert.equal(new Set(batch.rows.map(p=>p.id)).size,420);assert(new Set(batch.rows.map(p=>p.name.toLowerCase())).size>=300);
  assert.equal(new Set(batch.rows.map(p=>p.store)).size,5);assert(!batch.rows.some(p=>/aldi/i.test(p.store)));
  assert(batch.rows.filter(p=>p.bucket==='ice cream').length>=5);assert(batch.rows.filter(p=>p.bucket==='toothpaste').length>=5);assert(batch.rows.filter(p=>/shampoo/i.test(p.name)).length>=5);
  assert.equal(batch.rejected.already_in_live_provider_feed,100);assert.equal(batch.rejected.duplicate_in_batch,2);

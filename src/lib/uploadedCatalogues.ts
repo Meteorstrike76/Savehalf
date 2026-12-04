@@ -3,7 +3,7 @@ import webSales from '../data/webSaleItems.json';
 type Common={bucket?:string;priceLabel?:string;edition?:string;endDateBasis?:string;startDateBasis?:string;conditionEvidence?:string;sourceKind?:string;sourceLabel?:string;referencePrice?:number|null;referenceLabel?:string|null;imageUrl?:string|null;productUrl?:string|null};
 type WebSale=(typeof webSales.rows)[number]&{page?:undefined;box?:undefined};
 export type UploadedCatalogueItem = ((typeof batch.rows)[number]|WebSale)&Common;
-export const uploadedCatalogueItems:UploadedCatalogueItem[] = [...batch.rows,...webSales.rows];
+export const uploadedCatalogueItems:UploadedCatalogueItem[] = [...batch.rows,...webSales.rows.map(p=>({...p,unit:'advertised'}))];
 function webSourceValid(row:UploadedCatalogueItem){
  if(row.sourceKind!=='web')return true;
  if(!Number.isFinite(row.price)||row.price<=0||row.price>5000||row.referencePrice!=null&&(!Number.isFinite(row.referencePrice)||row.referencePrice<=row.price))return false;
