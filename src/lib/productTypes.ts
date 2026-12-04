@@ -4,7 +4,7 @@ export type ProductType=(typeof PRODUCT_TYPES)[number];
 export function productTypes(title:string):ProductType[]{
  const t=title.toLowerCase(),tags:ProductType[]=[];
  if(/dishwash|laundry|detergent|toilet|fabric conditioner|disinfectant|cleaner|sanitiser|\bbref\b|\bomo\b/.test(t))return ['Household'];
- if(/razor|cleansing|cleanser|moisturiser|body (?:milk|lotion)|pimple|wax strips|revitalift|gentle wash|voltaren|metamucil|shampoo|toothpaste|makeup|suncare/.test(t))return ['Health & beauty'];
+ if(/razor|cleansing|cleanser|moisturiser|body (?:milk|lotion)|pimple|wax strips|revitalift|gentle wash|voltaren|metamucil|shampoo|conditioner|haircare|hair care|deodorant|oral care|toothbrush|toothpaste|body wash|makeup|suncare/.test(t))return ['Health & beauty'];
  if(/printer|monitor|laptop|notebook|tablet|smartphone|galaxy|television|\btv\b|headphones|speaker/.test(t)&&!/tv unit|tv cabinet|tv stand/.test(t))return ['Tech'];
  if(/cabinet|bookcase|curtain|shelving|trolley|sofa|chair|table|stool|bed frame|frying pan|buffet|tv unit|tv cabinet|tv stand/.test(t))return ['Home'];
  const frozen=/frozen|ice cream|ice blocks|water ice|zooper dooper|magnum sticks|paddle pop|drumstick|maxibon|calippo|cyclone|party pies|sausage rolls/.test(t);

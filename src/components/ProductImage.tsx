@@ -31,8 +31,9 @@ export function CatalogueProductVisual({item}:{item:UploadedCatalogueItem}){
  const id=useId().replace(/:/g,'');
  const [failed,setFailed]=useState(false);
  const [w,h]=((sizes as Record<string,number[]>)[item.evidence]||(sizes as Record<string,number[]>)[`page-${item.page}.jpg`])||[0,0];
- const [x0,y0,x1,y1]=item.box;
+ const [x0,y0,x1,y1]=item.box||[];
  const crop= w>0&&h>0&&x0>=0&&y0>=0&&x1<=1&&y1<=1&&x1>x0&&y1>y0&&(x1-x0<1||y1-y0<1);
+ if(item.sourceKind==='web')return <ImageState title={item.name} store={item.store} source={item.imageUrl||null}/>;
  return <div className="product-photo">{crop&&!failed?
  <svg role="img" aria-label={`Catalogue image: ${item.name}`} viewBox={`${x0*w} ${y0*h} ${(x1-x0)*w} ${(y1-y0)*h}`} preserveAspectRatio="xMidYMid meet" style={{width:'90%',height:'90%'}}><defs><clipPath id={id} clipPathUnits="userSpaceOnUse"><rect x={x0*w} y={y0*h} width={(x1-x0)*w} height={(y1-y0)*h}/></clipPath></defs><image href={item.evidence} width={w} height={h} clipPath={`url(#${id})`} onError={()=>setFailed(true)}/></svg>
  :<Fallback title={item.name} store={item.store} label={failed?'Catalogue image unavailable':'Product illustration'}/>}</div>;
